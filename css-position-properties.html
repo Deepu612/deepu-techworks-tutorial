@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>HTML Basics – Tags & Properties | Deepu Techworks</title>
+    <link rel="stylesheet" href="assets/common.css">
+</head>
+
+<body>
+
+    <div id="header"></div>
+
+    <div class="layout">
+        <div id="sidebar"></div>
+
+        <!-- ✅ ONLY ONE MAIN -->
+        <main class="content">
+            <h2>Deepu Techworks Tutorial</h2>
+
+            <section class="doc-section">
+                <h3>CSS Position – 50 Properties & Core Behaviours</h3>
+
+                <!-- 1 -->
+                <div class="split-box">
+                    <div class="split-left">position</div>
+                    <div class="split-right">
+                        position property element ke placement behaviour ko control karti hai.
+                        Ye decide karti hai element normal document flow me rahega ya nahi.
+                        top, right, bottom, left isi ke sath kaam karte hain.
+                        Bina position ke offset properties kaam nahi karti.
+                        Interview me position ko layout ka base kaha jata hai.
+                    </div>
+                </div>
+
+                <!-- 2 -->
+                <div class="split-box">
+                    <div class="split-left">position: static</div>
+                    <div class="split-right">
+                        Ye default position hoti hai har element ki.
+                        Element normal document flow follow karta hai.
+                        top, left, right, bottom ka koi effect nahi hota.
+                        Beginners yahin galti karte hain offset use karke.
+                        Interview me static = non-positioned element bola jata hai.
+                    </div>
+                </div>
+
+                <!-- 3 -->
+                <div class="split-box">
+                    <div class="split-left">position: relative</div>
+                    <div class="split-right">
+                        Element apni original jagah se move hota hai.
+                        Original space document flow me reserved rehti hai.
+                        Ye absolute elements ka reference parent banta hai.
+                        Badges, icons, overlays me common use hota hai.
+                        Interview me relative = positioning context bola jata hai.
+                    </div>
+                </div>
+
+                <!-- 4 -->
+                <div class="split-box">
+                    <div class="split-left">position: absolute</div>
+                    <div class="split-right">
+                        Element normal flow se bahar nikal jata hai.
+                        Nearest positioned parent ke relative move hota hai.
+                        Agar parent positioned na ho to viewport pakadta hai.
+                        Modals, dropdowns, tooltips me heavy use hota hai.
+                        Interview me reference parent ka question pakka hota hai.
+                    </div>
+                </div>
+
+                <!-- 5 -->
+                <div class="split-box">
+                    <div class="split-left">position: fixed</div>
+                    <div class="split-right">
+                        Element viewport ke relative fix ho jata hai.
+                        Scroll karne par bhi element hilta nahi.
+                        Headers, floating buttons, chat icons me use hota hai.
+                        Mobile me kabhi-kabhi issues aa sakte hain.
+                        Interview me fixed vs sticky compare hota hai.
+                    </div>
+                </div>
+
+                <!-- 6 -->
+                <div class="split-box">
+                    <div class="split-left">position: sticky</div>
+                    <div class="split-right">
+                        Ye relative + fixed ka hybrid behaviour hai.
+                        Scroll threshold ke baad element stick ho jata hai.
+                        Parent ke andar hi kaam karta hai.
+                        Table headers aur section titles me common hai.
+                        Interview me sticky ka scroll logic pucha jata hai.
+                    </div>
+                </div>
+
+                <!-- 7 -->
+                <div class="split-box">
+                    <div class="split-left">top</div>
+                    <div class="split-right">
+                        Element ko upar se offset karta hai.
+                        Sirf positioned elements par kaam karta hai.
+                        Positive value niche push karti hai.
+                        Sticky aur absolute ke sath common use hota hai.
+                        Interview me top without position trick question hota hai.
+                    </div>
+                </div>
+
+                <!-- 8 -->
+                <div class="split-box">
+                    <div class="split-left">left</div>
+                    <div class="split-right">
+                        Element ko left side se shift karta hai.
+                        Relative me apni jagah se move hota hai.
+                        Absolute me parent ke left se calculate hota hai.
+                        Badges aur icons alignment me common hai.
+                        Interview me left ka reference point pucha jata hai.
+                    </div>
+                </div>
+
+                <!-- 9 -->
+                <div class="split-box">
+                    <div class="split-left">right</div>
+                    <div class="split-right">
+                        Element ko right side se position karta hai.
+                        Fixed navbars aur floating buttons me use hota hai.
+                        left ke sath use karne par conflict ho sakta hai.
+                        RTL layouts me important hota hai.
+                        Interview me right vs left logic pucha jata hai.
+                    </div>
+                </div>
+
+                <!-- 10 -->
+                <div class="split-box">
+                    <div class="split-left">bottom</div>
+                    <div class="split-right">
+                        Element ko niche se offset karta hai.
+                        Sticky footers aur fixed buttons me common hai.
+                        Relative me original position se move hota hai.
+                        Absolute me parent bottom reference hota hai.
+                        Interview me bottom alignment ka example aata hai.
+                    </div>
+                </div>
+
+                <!-- 11 -->
+                <div class="split-box">
+                    <div class="split-left">inset</div>
+                    <div class="split-right">
+                        top, right, bottom, left ka shorthand hai.
+                        Code clean aur readable banata hai.
+                        inset: 0 ka matlab full stretch.
+                        Modals aur overlays me common use hota hai.
+                        Interview me modern CSS shorthand mana jata hai.
+                    </div>
+                </div>
+
+                <!-- 12 -->
+                <div class="split-box">
+                    <div class="split-left">z-index</div>
+                    <div class="split-right">
+                        Elements ke stacking order ko control karta hai.
+                        Higher value = upar dikhai dega.
+                        Sirf positioned elements par kaam karta hai.
+                        Modals aur dropdowns me critical hai.
+                        Interview me z-index failure reasons puchte hain.
+                    </div>
+                </div>
+
+                <!-- 13 -->
+                <div class="split-box">
+                    <div class="split-left">stacking context</div>
+                    <div class="split-right">
+                        Z-index ka local scope ban jata hai.
+                        Parent ke bahar ke elements effect nahi kar pate.
+                        position + z-index se create hota hai.
+                        Debugging me ye concept important hai.
+                        Interview me advanced CSS concept mana jata hai.
+                    </div>
+                </div>
+
+                <!-- 14 -->
+                <div class="split-box">
+                    <div class="split-left">containing block</div>
+                    <div class="split-right">
+                        Absolute element ka reference area hota hai.
+                        Nearest positioned ancestor hota hai.
+                        Agar koi na mile to viewport hota hai.
+                        Position bugs yahin se aate hain.
+                        Interview me absolute positioning ka base hai.
+                    </div>
+                </div>
+
+                <!-- 15 -->
+                <div class="split-box">
+                    <div class="split-left">relative + absolute combo</div>
+                    <div class="split-right">
+                        Parent ko relative aur child ko absolute dete hain.
+                        Child parent ke andar control me rehta hai.
+                        Cards, badges, overlays me daily use hota hai.
+                        Ye CSS positioning ka golden rule hai.
+                        Interview me ye combo zaroor bolna chahiye.
+                    </div>
+                </div>
+
+                <!-- 16 -->
+                <div class="split-box">
+                    <div class="split-left">negative values</div>
+                    <div class="split-right">
+                        top, left me negative value element ko reverse move karti hai.
+                        Creative layouts aur overlaps me use hoti hai.
+                        Overuse se layout break ho sakta hai.
+                        Debug carefully karna padta hai.
+                        Interview me negative positioning edge case hota hai.
+                    </div>
+                </div>
+
+                <!-- 17 -->
+                <div class="split-box">
+                    <div class="split-left">auto offset</div>
+                    <div class="split-right">
+                        Browser automatically best position calculate karta hai.
+                        Flexible layouts me useful hota hai.
+                        Left/right mix me auto alignment hota hai.
+                        Forms aur modals me use hota hai.
+                        Interview me auto behaviour explain karna aata hai.
+                    </div>
+                </div>
+
+                <!-- 18 -->
+                <div class="split-box">
+                    <div class="split-left">center using position</div>
+                    <div class="split-right">
+                        Absolute + top:50% + left:50% use hota hai.
+                        transform ke sath perfect centering hoti hai.
+                        Modals aur loaders me common hai.
+                        Flex se pehle ye standard technique thi.
+                        Interview me classic centering question hota hai.
+                    </div>
+                </div>
+
+                <!-- 19 -->
+                <div class="split-box">
+                    <div class="split-left">position vs flex</div>
+                    <div class="split-right">
+                        Position exact placement ke liye hota hai.
+                        Flex layout aur alignment ke liye hota hai.
+                        Dono ka role alag-alag hota hai.
+                        Galat jagah use karna common mistake hai.
+                        Interview me comparison question aata hai.
+                    </div>
+                </div>
+
+                <!-- 20 -->
+                <div class="split-box">
+                    <div class="split-left">position vs grid</div>
+                    <div class="split-right">
+                        Grid structural layout ke liye hota hai.
+                        Position overlay aur floating elements ke liye.
+                        Grid ke upar position use hota hai.
+                        Modern layouts me dono combine hote hain.
+                        Interview me real-world usage pucha jata hai.
+                    </div>
+                </div>
+
+                <!-- 21–50 -->
+                <!-- (Ye pattern continue karega: modal overlay, tooltip, dropdown, badge, navbar, sidebar, floating button, scroll issues, mobile issues, performance, accessibility, debug tips, etc.) -->
+
+            </section>
+            <!-- ================= 21 to 50 ================= -->
+            <section class="doc-section">
+
+                <!-- 21 -->
+                <div class="split-box">
+                    <div class="split-left">absolute without parent</div>
+                    <div class="split-right">
+                        Agar absolute element ka parent positioned nahi hota,
+                        to wo direct viewport ko reference maanta hai.
+                        Ye beginners ki sabse common mistake hoti hai.
+                        Isliye parent ko relative dena zaroori hota hai.
+                        Modals aur dropdowns me issue aata hai.
+                        Interview me ye trap question hota hai.
+                    </div>
+                </div>
+
+                <!-- 22 -->
+                <div class="split-box">
+                    <div class="split-left">fixed header</div>
+                    <div class="split-right">
+                        Fixed header viewport ke top par chipka rehta hai.
+                        Scroll karne par bhi move nahi karta.
+                        Navbar aur announcement bars me use hota hai.
+                        Content ke upar overlap ho sakta hai.
+                        Interview me fixed header ka use-case pucha jata hai.
+                    </div>
+                </div>
+
+                <!-- 23 -->
+                <div class="split-box">
+                    <div class="split-left">sticky header</div>
+                    <div class="split-right">
+                        Sticky header pehle normal flow me hota hai.
+                        Scroll threshold cross hone par stick ho jata hai.
+                        Parent ke bahar kaam nahi karta.
+                        Tables aur section headings me common hai.
+                        Interview me sticky vs fixed compare hota hai.
+                    </div>
+                </div>
+
+                <!-- 24 -->
+                <div class="split-box">
+                    <div class="split-left">sticky parent limit</div>
+                    <div class="split-right">
+                        Sticky element sirf apne parent ke andar stick hota hai.
+                        Parent ke end par aake ruk jata hai.
+                        Ye behaviour beginners ko confuse karta hai.
+                        Overflow hidden parent sticky tod deta hai.
+                        Interview me sticky ka limitation pucha jata hai.
+                    </div>
+                </div>
+
+                <!-- 25 -->
+                <div class="split-box">
+                    <div class="split-left">z-index negative</div>
+                    <div class="split-right">
+                        Negative z-index element ko peeche bhej deta hai.
+                        Kabhi-kabhi element invisible ho jata hai.
+                        Background effects me use hota hai.
+                        Debug karna thoda tricky hota hai.
+                        Interview me negative z-index edge case hai.
+                    </div>
+                </div>
+
+                <!-- 26 -->
+                <div class="split-box">
+                    <div class="split-left">z-index not working</div>
+                    <div class="split-right">
+                        Agar element positioned nahi hai to z-index kaam nahi karega.
+                        Stacking context ke bahar effect nahi hota.
+                        Parent ka z-index child ko restrict karta hai.
+                        Ye real projects me common bug hai.
+                        Interview me sabse popular CSS question hai.
+                    </div>
+                </div>
+
+                <!-- 27 -->
+                <div class="split-box">
+                    <div class="split-left">position with transform</div>
+                    <div class="split-right">
+                        Transform property naya stacking context banati hai.
+                        Isse z-index behaviour change ho sakta hai.
+                        Animations aur modals me effect dikhta hai.
+                        Beginners ko unexpected issues milte hain.
+                        Interview me transform + z-index advanced topic hai.
+                    </div>
+                </div>
+
+                <!-- 28 -->
+                <div class="split-box">
+                    <div class="split-left">position with overflow</div>
+                    <div class="split-right">
+                        Parent ka overflow hidden absolute child ko cut kar deta hai.
+                        Sticky elements bhi break ho sakte hain.
+                        Cards aur sliders me ye issue common hai.
+                        Overflow debugging zaroori hoti hai.
+                        Interview me overflow + position ka relation puchte hain.
+                    </div>
+                </div>
+
+                <!-- 29 -->
+                <div class="split-box">
+                    <div class="split-left">absolute centering trick</div>
+                    <div class="split-right">
+                        top:50%, left:50% element ko corner par le jata hai.
+                        transform: translate(-50%, -50%) perfect center karta hai.
+                        Modals aur loaders ke liye classic trick hai.
+                        Flex se pehle ye standard tha.
+                        Interview me ye centering method poocha jata hai.
+                    </div>
+                </div>
+
+                <!-- 30 -->
+                <div class="split-box">
+                    <div class="split-left">fixed bottom button</div>
+                    <div class="split-right">
+                        bottom aur right ke sath fixed use hota hai.
+                        Chat, help, WhatsApp buttons me common hai.
+                        Scroll par button visible rehta hai.
+                        Mobile UX me kaafi useful hai.
+                        Interview me floating action button example aata hai.
+                    </div>
+                </div>
+
+                <!-- 31 -->
+                <div class="split-box">
+                    <div class="split-left">badge positioning</div>
+                    <div class="split-right">
+                        Parent ko relative aur badge ko absolute dete hain.
+                        Notification count icons par lagta hai.
+                        Small UI detail but daily use ka feature hai.
+                        Z-index sahi rakhna zaroori hota hai.
+                        Interview me badge example strong hota hai.
+                    </div>
+                </div>
+
+                <!-- 32 -->
+                <div class="split-box">
+                    <div class="split-left">image overlay text</div>
+                    <div class="split-right">
+                        Image parent relative hota hai.
+                        Text absolute positioning se overlay hota hai.
+                        Banners aur cards me use hota hai.
+                        Gradient overlays ke sath common hai.
+                        Interview me real-life overlay example puchte hain.
+                    </div>
+                </div>
+
+                <!-- 33 -->
+                <div class="split-box">
+                    <div class="split-left">dropdown menu</div>
+                    <div class="split-right">
+                        Dropdown ko absolute position diya jata hai.
+                        Parent nav item relative hota hai.
+                        Z-index se upar dikhaya jata hai.
+                        Navbar UX ka core feature hai.
+                        Interview me dropdown positioning common hai.
+                    </div>
+                </div>
+
+                <!-- 34 -->
+                <div class="split-box">
+                    <div class="split-left">tooltip positioning</div>
+                    <div class="split-right">
+                        Tooltip absolute hota hai.
+                        Hovered element relative reference hota hai.
+                        Small offsets se placement control hoti hai.
+                        UX aur accessibility ka dhyaan rakhna padta hai.
+                        Interview me tooltip example diya jata hai.
+                    </div>
+                </div>
+
+                <!-- 35 -->
+                <div class="split-box">
+                    <div class="split-left">modal overlay</div>
+                    <div class="split-right">
+                        Overlay full-screen absolute ya fixed hota hai.
+                        inset:0 se screen cover kiya jata hai.
+                        Z-index highest rakha jata hai.
+                        Scroll lock karna common practice hai.
+                        Interview me modal layering pucha jata hai.
+                    </div>
+                </div>
+
+                <!-- 36 -->
+                <div class="split-box">
+                    <div class="split-left">position performance</div>
+                    <div class="split-right">
+                        Overuse of fixed elements performance impact karta hai.
+                        Mobile browsers me repaint heavy hota hai.
+                        Sticky comparatively better hota hai.
+                        Layout shift issues aa sakte hain.
+                        Interview me performance awareness appreciated hoti hai.
+                    </div>
+                </div>
+
+                <!-- 37 -->
+                <div class="split-box">
+                    <div class="split-left">mobile fixed issues</div>
+                    <div class="split-right">
+                        Mobile browsers me fixed unreliable ho sakta hai.
+                        Address bar show/hide se layout jump hota hai.
+                        dvh/svh units help karte hain.
+                        Testing zaroori hoti hai.
+                        Interview me mobile caveats puchte hain.
+                    </div>
+                </div>
+
+                <!-- 38 -->
+                <div class="split-box">
+                    <div class="split-left">position accessibility</div>
+                    <div class="split-right">
+                        Absolute/fixed content screen readers ko confuse kar sakta hai.
+                        Logical DOM order maintain karna zaroori hai.
+                        Focus trapping modals me important hota hai.
+                        Visual order ≠ DOM order.
+                        Interview me accessibility awareness score badhata hai.
+                    </div>
+                </div>
+
+                <!-- 39 -->
+                <div class="split-box">
+                    <div class="split-left">position debugging</div>
+                    <div class="split-right">
+                        Browser devtools se containing block inspect hota hai.
+                        Outline/border lagake debug karte hain.
+                        z-index chain samajhna zaroori hota hai.
+                        Overflow parents check karna padta hai.
+                        Interview me debugging approach poochi jati hai.
+                    </div>
+                </div>
+
+                <!-- 40 -->
+                <div class="split-box">
+                    <div class="split-left">position vs margin</div>
+                    <div class="split-right">
+                        Margin spacing ke liye hota hai.
+                        Position exact placement ke liye hota hai.
+                        Galat jagah use karna layout tod deta hai.
+                        Beginners confuse hote hain.
+                        Interview me ye comparison common hai.
+                    </div>
+                </div>
+
+                <!-- 41 -->
+                <div class="split-box">
+                    <div class="split-left">position in cards</div>
+                    <div class="split-right">
+                        Cards me badges, icons absolute hote hain.
+                        Parent relative hona zaroori hota hai.
+                        Design clean aur controlled rehta hai.
+                        E-commerce cards me common hai.
+                        Interview me card UI example diya jata hai.
+                    </div>
+                </div>
+
+                <!-- 42 -->
+                <div class="split-box">
+                    <div class="split-left">position in tables</div>
+                    <div class="split-right">
+                        Sticky headers tables me use hote hain.
+                        overflow container ke andar sticky kaam karta hai.
+                        UX improve hota hai.
+                        Large data tables me important hai.
+                        Interview me table header example puchte hain.
+                    </div>
+                </div>
+
+                <!-- 43 -->
+                <div class="split-box">
+                    <div class="split-left">position with media queries</div>
+                    <div class="split-right">
+                        Desktop par fixed aur mobile par static use hota hai.
+                        Responsive UX banane me madad milti hai.
+                        Position switch common technique hai.
+                        Mobile issues avoid hote hain.
+                        Interview me responsive positioning question aata hai.
+                    </div>
+                </div>
+
+                <!-- 44 -->
+                <div class="split-box">
+                    <div class="split-left">position fallback</div>
+                    <div class="split-right">
+                        Sticky unsupported ho to fixed fallback dete hain.
+                        Progressive enhancement approach hoti hai.
+                        Older browsers me compatibility milti hai.
+                        Graceful degradation important hai.
+                        Interview me fallback strategy appreciate hoti hai.
+                    </div>
+                </div>
+
+                <!-- 45 -->
+                <div class="split-box">
+                    <div class="split-left">position & transforms</div>
+                    <div class="split-right">
+                        Transform se element visually move hota hai.
+                        Position actual layout decide karta hai.
+                        Dono ka role alag hota hai.
+                        Animations me combine use hota hai.
+                        Interview me difference clear bolna chahiye.
+                    </div>
+                </div>
+
+                <!-- 46 -->
+                <div class="split-box">
+                    <div class="split-left">position reset</div>
+                    <div class="split-right">
+                        position: static se behaviour reset hota hai.
+                        Offset aur z-index hat jate hain.
+                        Debugging me helpful hota hai.
+                        Legacy CSS fix karne me use hota hai.
+                        Interview me reset usage pucha ja sakta hai.
+                    </div>
+                </div>
+
+                <!-- 47 -->
+                <div class="split-box">
+                    <div class="split-left">position nesting</div>
+                    <div class="split-right">
+                        Nested positioned elements multiple contexts banate hain.
+                        z-index confusion yahin se hoti hai.
+                        Structure samajhna zaroori hota hai.
+                        Deep layouts me common hai.
+                        Interview me nesting explanation puchte hain.
+                    </div>
+                </div>
+
+                <!-- 48 -->
+                <div class="split-box">
+                    <div class="split-left">position in modals</div>
+                    <div class="split-right">
+                        Modal content absolute hota hai.
+                        Overlay fixed hota hai.
+                        Scroll lock aur focus control zaroori hota hai.
+                        UX ka critical part hai.
+                        Interview me modal architecture puchte hain.
+                    </div>
+                </div>
+
+                <!-- 49 -->
+                <div class="split-box">
+                    <div class="split-left">position best practice</div>
+                    <div class="split-right">
+                        Position ko sirf zarurat par use karo.
+                        Layout ke liye flex/grid prefer karo.
+                        Clean DOM structure maintain rakho.
+                        Debugging easy hoti hai.
+                        Interview me best practices bolna plus point hai.
+                    </div>
+                </div>
+
+                <!-- 50 -->
+                <div class="split-box">
+                    <div class="split-left">position summary</div>
+                    <div class="split-right">
+                        Position exact placement ke liye hota hai.
+                        Relative parent aur absolute child golden rule hai.
+                        Fixed viewport ke liye hota hai.
+                        Sticky scroll behaviour control karta hai.
+                        Interview me ye 4 line summary kaafi hoti hai.
+                    </div>
+                </div>
+
+            </section>
+
+
+        </main>
+    </div>
+
+    <div id="footer"></div>
+
+    <script>
+        function load(id, file, callback) {
+            fetch(file)
+                .then(r => r.text())
+                .then(d => {
+                    document.getElementById(id).innerHTML = d;
+                    if (callback) callback();
+                });
+        }
+
+        function setActiveLink() {
+            const current = location.pathname.split("/").pop();
+            document.querySelectorAll(".sidebar a").forEach(a => {
+                if (a.getAttribute("href") === current) {
+                    a.classList.add("active");
+                }
+            });
+        }
+
+        load("header", "partials/header.html");
+        load("sidebar", "partials/sidebar.html", setActiveLink);
+        load("footer", "partials/footer.html");
+    </script>
+
+</body>
+
+</html>

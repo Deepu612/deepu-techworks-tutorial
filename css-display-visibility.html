@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Deepu Techworks Tutorial</title>
+    <link rel="stylesheet" href="assets/common.css">
+</head>
+
+<body>
+
+    <div id="header"></div>
+
+    <div class="layout">
+        <div id="sidebar"></div>
+
+        <main class="content">
+            <h2>Welcome to Deepu Techworks Tutorial</h2>
+            <section class="doc-section">
+                <h2>CSS Display & Visibility – Complete A to Z Guide</h2>
+
+                <p class="lead">
+                    CSS <strong>display</strong> aur <strong>visibility</strong> properties
+                    decide karti hain ki element page par
+                    <strong>kaise dikhai dega</strong>,
+                    <strong>kitni space lega</strong>
+                    aur <strong>layout ko kaise affect karega</strong>.
+                </p>
+
+                <div class="note">
+                    👉 display = element ka behaviour
+                    👉 visibility = element dikh raha hai ya nahi
+                    👉 Interview + real layout dono ke liye critical
+                </div>
+            </section>
+
+            <section class="doc-section">
+                <h3>CSS Display & Visibility – 50 Properties / Values</h3>
+
+                <!-- DISPLAY CORE -->
+                <div class="split-box">
+                    <div class="split-left">display</div>
+                    <div class="split-right">Element ka display behaviour set karta hai</div>
+                </div>
+                <div class="split-box">
+                    <div class="split-left">display: block</div>
+                    <div class="split-right">New line leta hai, full width</div>
+                </div>
+                <div class="split-box">
+                    <div class="split-left">display: inline</div>
+                    <div class="split-right">Same line me rehta hai</div>
+                </div>
+                <div class="split-box">
+                    <div class="split-left">display: inline-block</div>
+                    <div class="split-right">Inline rehkar width/height support</div>
+                </div>
+                <div class="split-box">
+                    <div class="split-left">display: none</div>
+                    <div class="split-right">Element aur space dono remove</div>
+                </div>
+
+                <!-- FLEX / GRID -->
+                <div class="split-box">
+                    <div class="split-left">display: flex</div>
+                    <div class="split-right">1-D flexible layout system</div>
+                </div>
+                <div class="split-box">
+                    <div class="split-left">display: inline-flex</div>
+                    <div class="split-right">Inline flex container</div>
+                </div>
+                <div class="split-box">
+                    <div class="split-left">display: grid</div>
+                    <div class="split-right">2-D grid layout system</div>
+                </div>
+                <div class="split-box">
+                    <div class="split-left">display: inline-grid</div>
+                    <div class="split-right">Inline grid container</div>
+                </div>
+
+                <!-- TABLE DISPLAY -->
+                <div class="split-box">
+                    <div class="split-left">display: table</div>
+                    <div class="split-right">Table jaisa behaviour</div>
+                </div>
+                <div class="split-box">
+                    <div class="split-left">display: table-row</div>
+                    <div class="split-right">Table row jaisa behave</div>
+                </div>
+                <div class="split-box">
+                    <div class="split-left">display: table-cell</div>
+                    <div class="split-right">Table cell jaisa behave</div>
+                </div>
+                <div class="split-box">
+                    <div class="split-left">display: table-header-group</div>
+                    <div class="split-right">Table header group</div>
+                </div>
+                <div class="split-box">
+                    <div class="split-left">display: table-footer-group</div>
+                    <div class="split-right">Table footer group</div>
+                </div>
+
+                <!-- VISIBILITY -->
+                <div class="split-box">
+                    <div class="split-left">visibility</div>
+                    <div class="split-right">Element visible hai ya nahi</div>
+                </div>
+                <div class="split-box">
+                    <div class="split-left">visibility: visible</div>
+                    <div class="split-right">Element visible (default)</div>
+                </div>
+                <div class="split-box">
+                    <div class="split-left">visibility: hidden</div>
+                    <div class="split-right">Invisible but space preserved</div>
+                </div>
+                <div class="split-box">
+                    <div class="split-left">visibility: collapse</div>
+                    <div class="split-right">Table rows/columns collapse</div>
+                </div>
+
+                <!-- OPACITY & INTERACTION -->
+                <div class="split-box">
+                    <div class="split-left">opacity</div>
+                    <div class="split-right">Transparency control</div>
+                </div>
+                <div class="split-box">
+                    <div class="split-left">pointer-events</div>
+                    <div class="split-right">Mouse interaction enable/disable</div>
+                </div>
+                <div class="split-box">
+                    <div class="split-left">pointer-events: none</div>
+                    <div class="split-right">Clicks disable karta hai</div>
+                </div>
+
+                <!-- OVERFLOW -->
+                <div class="split-box">
+                    <div class="split-left">overflow</div>
+                    <div class="split-right">Extra content handling</div>
+                </div>
+                <div class="split-box">
+                    <div class="split-left">overflow: visible</div>
+                    <div class="split-right">Default overflow behaviour</div>
+                </div>
+                <div class="split-box">
+                    <div class="split-left">overflow: hidden</div>
+                    <div class="split-right">Overflow content hide</div>
+                </div>
+                <div class="split-box">
+                    <div class="split-left">overflow: scroll</div>
+                    <div class="split-right">Scrollbar force</div>
+                </div>
+                <div class="split-box">
+                    <div class="split-left">overflow: auto</div>
+                    <div class="split-right">Zarurat par scrollbar</div>
+                </div>
+
+                <!-- TEXT / LINE CONTROL -->
+                <div class="split-box">
+                    <div class="split-left">white-space</div>
+                    <div class="split-right">Line break behaviour</div>
+                </div>
+                <div class="split-box">
+                    <div class="split-left">white-space: nowrap</div>
+                    <div class="split-right">Line wrap disable</div>
+                </div>
+                <div class="split-box">
+                    <div class="split-left">text-overflow</div>
+                    <div class="split-right">Overflow text handling</div>
+                </div>
+                <div class="split-box">
+                    <div class="split-left">text-overflow: ellipsis</div>
+                    <div class="split-right">Text truncate with ...</div>
+                </div>
+
+                <!-- OLD LAYOUT HELPERS -->
+                <div class="split-box">
+                    <div class="split-left">float</div>
+                    <div class="split-right">Old layout flow system</div>
+                </div>
+                <div class="split-box">
+                    <div class="split-left">float: left</div>
+                    <div class="split-right">Element left float</div>
+                </div>
+                <div class="split-box">
+                    <div class="split-left">float: right</div>
+                    <div class="split-right">Element right float</div>
+                </div>
+                <div class="split-box">
+                    <div class="split-left">clear</div>
+                    <div class="split-right">Float clear karta hai</div>
+                </div>
+
+                <!-- ADVANCED VISIBILITY -->
+                <div class="split-box">
+                    <div class="split-left">clip-path</div>
+                    <div class="split-right">Element ka visible area cut karta hai</div>
+                </div>
+                <div class="split-box">
+                    <div class="split-left">content-visibility</div>
+                    <div class="split-right">Performance based rendering</div>
+                </div>
+                <div class="split-box">
+                    <div class="split-left">contain</div>
+                    <div class="split-right">Layout/paint isolation</div>
+                </div>
+
+                <!-- FINAL COUNT -->
+                <div class="split-box">
+                    <div class="split-left">isolation</div>
+                    <div class="split-right">Stacking context isolate karta hai</div>
+                </div>
+            </section>
+
+            <section class="doc-section">
+                <h3>CSS Display & Visibility – 50 Real-Life Examples</h3>
+
+                <ul class="long-list">
+                    <li>Navbar links inline</li>
+                    <li>Sidebar as block</li>
+                    <li>Hide login modal (display:none)</li>
+                    <li>Show modal (display:block)</li>
+                    <li>Inline icons with text</li>
+                    <li>Buttons with inline-block</li>
+                    <li>Product cards grid</li>
+                    <li>Dashboard flex layout</li>
+                    <li>Mobile menu toggle</li>
+                    <li>Dropdown hide/show</li>
+
+                    <li>Tooltip visibility hidden</li>
+                    <li>Form validation message hide</li>
+                    <li>Disabled section opacity</li>
+                    <li>Table layout using display:table</li>
+                    <li>Table cell alignment</li>
+                    <li>Card hover show actions</li>
+                    <li>FAQ accordion toggle</li>
+                    <li>Notification bar hide</li>
+                    <li>OTP field inline</li>
+                    <li>Chat messages inline-block</li>
+
+                    <li>Skeleton loader visibility</li>
+                    <li>Image gallery grid</li>
+                    <li>Flexbox center align</li>
+                    <li>Grid dashboard widgets</li>
+                    <li>Show/hide password</li>
+                    <li>Cookie banner toggle</li>
+                    <li>Error message hide/show</li>
+                    <li>Profile menu dropdown</li>
+                    <li>Admin panel sections</li>
+                    <li>Pricing cards flex</li>
+
+                    <li>Mobile vs desktop layout</li>
+                    <li>Lazy content visibility</li>
+                    <li>Overlay disable clicks</li>
+                    <li>Hide scrollbar content</li>
+                    <li>Table rows collapse</li>
+                    <li>Conditional UI rendering</li>
+                    <li>Multi-step form steps</li>
+                    <li>Image captions toggle</li>
+                    <li>Search results hide</li>
+                    <li>Sidebar collapse</li>
+
+                    <li>Banner show once</li>
+                    <li>Video overlay toggle</li>
+                    <li>Ad container hide</li>
+                    <li>Promo section toggle</li>
+                    <li>Filter panel show</li>
+                    <li>Sort dropdown hide</li>
+                    <li>Mobile tab content</li>
+                    <li>Accessibility hide text</li>
+                    <li>Debug layout blocks</li>
+                    <li>Landing page sections</li>
+                </ul>
+            </section>
+            <section class="doc-section">
+                <h3>CSS Display & Visibility – 50 Interview Questions & Answers</h3>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q1. display property kya karti hai?</div>
+                    <div class="qa-answer">Element ka layout behaviour define karti hai.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q2. block aur inline me difference kya hai?</div>
+                    <div class="qa-answer">Block new line leta hai, inline same line me rehta hai.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q3. inline-block ka fayda kya hai?</div>
+                    <div class="qa-answer">Inline rehkar width aur height support karta hai.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q4. display:none kya karta hai?</div>
+                    <div class="qa-answer">Element aur uski occupied space dono hata deta hai.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q5. visibility:hidden kya karta hai?</div>
+                    <div class="qa-answer">Element invisible hota hai lekin space bana rehta hai.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q6. display:none aur visibility:hidden me difference?</div>
+                    <div class="qa-answer">display:none space remove karta hai, visibility:hidden nahi.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q7. opacity:0 kya karta hai?</div>
+                    <div class="qa-answer">Element invisible hota hai lekin clickable rehta hai.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q8. opacity:0 aur visibility:hidden me difference?</div>
+                    <div class="qa-answer">opacity me element clickable rehta hai, visibility:hidden me nahi.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q9. display:flex ka use kab hota hai?</div>
+                    <div class="qa-answer">1-dimensional layout (row/column) banane ke liye.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q10. display:grid ka use kab hota hai?</div>
+                    <div class="qa-answer">2-dimensional layout (rows + columns) ke liye.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q11. display:flex ka default direction kya hota hai?</div>
+                    <div class="qa-answer">row.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q12. inline element par width/height kaam karta hai?</div>
+                    <div class="qa-answer">Nahi, sirf inline-block ya block par karta hai.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q13. inline-block element kis tarah behave karta hai?</div>
+                    <div class="qa-answer">Inline ki tarah line me rehta hai aur block ki tarah size leta hai.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q14. visibility:collapse ka use kaha hota hai?</div>
+                    <div class="qa-answer">Table rows ya columns ko hide karne me.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q15. display:table ka use kyu hota hai?</div>
+                    <div class="qa-answer">HTML table jaisa layout banane ke liye.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q16. display:table-cell ka use?</div>
+                    <div class="qa-answer">Table ke cell jaisa behaviour lane ke liye.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q17. overflow property ka display se relation?</div>
+                    <div class="qa-answer">Overflow visible/hide/scroll content ko control karta hai.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q18. overflow:hidden ka use kab karte hain?</div>
+                    <div class="qa-answer">Extra content ko chhupane ke liye.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q19. overflow:auto ka behaviour kya hota hai?</div>
+                    <div class="qa-answer">Zarurat hone par hi scrollbar dikhata hai.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q20. pointer-events:none ka kya use hai?</div>
+                    <div class="qa-answer">Element par mouse interaction disable karta hai.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q21. display:none SEO ko affect karta hai?</div>
+                    <div class="qa-answer">Hidden content SEO ke liye ignore ho sakta hai.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q22. visibility:hidden SEO ko affect karta hai?</div>
+                    <div class="qa-answer">Content DOM me rehta hai, par UX ke liye hidden hota hai.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q23. white-space property ka use?</div>
+                    <div class="qa-answer">Text wrapping aur spacing control karne ke liye.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q24. white-space:nowrap kya karta hai?</div>
+                    <div class="qa-answer">Text ko ek hi line me rakhta hai.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q25. text-overflow:ellipsis ka use?</div>
+                    <div class="qa-answer">Overflow text ko ... ke sath cut karta hai.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q26. float property ka role kya hai?</div>
+                    <div class="qa-answer">Old layout system jisme element left/right flow karta hai.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q27. clear property ka use?</div>
+                    <div class="qa-answer">Float ke effect ko clear karne ke liye.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q28. display:none JS se toggle kyu karte hain?</div>
+                    <div class="qa-answer">Dynamic UI hide/show ke liye.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q29. opacity aur visibility me UX difference?</div>
+                    <div class="qa-answer">Opacity transparent UX deta hai, visibility pure hide.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q30. display:flex aur grid me main difference?</div>
+                    <div class="qa-answer">Flex 1-D hai, Grid 2-D hai.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q31. inline-flex kya hota hai?</div>
+                    <div class="qa-answer">Inline element jo flex container ho.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q32. inline-grid kya hota hai?</div>
+                    <div class="qa-answer">Inline element jo grid container ho.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q33. content-visibility property ka use?</div>
+                    <div class="qa-answer">Performance improve karne ke liye offscreen content skip karta hai.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q34. clip-path ka role kya hai?</div>
+                    <div class="qa-answer">Element ka visible area shape define karta hai.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q35. display:none accessibility issue create kar sakta hai?</div>
+                    <div class="qa-answer">Haan, screen readers content skip kar dete hain.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q36. visibility:hidden accessibility me kaise behave karta hai?</div>
+                    <div class="qa-answer">Content DOM me rehta hai par hidden hota hai.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q37. z-index ka display se relation?</div>
+                    <div class="qa-answer">z-index sirf positioned/flex/grid elements par kaam karta hai.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q38. display:block kab use karte hain?</div>
+                    <div class="qa-answer">Full width sections, divs, layouts ke liye.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q39. inline elements ka best use?</div>
+                    <div class="qa-answer">Text ke andar small elements jaise span.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q40. inline-block buttons kyu use karte hain?</div>
+                    <div class="qa-answer">Width/height ke sath inline alignment ke liye.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q41. display:none animation kyu nahi hoti?</div>
+                    <div class="qa-answer">Kyuki element DOM se remove ho jata hai.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q42. visibility:hidden par animation possible hai?</div>
+                    <div class="qa-answer">Haan, opacity ke sath use kar sakte hain.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q43. opacity:0 ke nuksaan?</div>
+                    <div class="qa-answer">Invisible element accidental clicks capture kar sakta hai.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q44. display property interview me kyu important hai?</div>
+                    <div class="qa-answer">Layout aur UI behaviour ka base concept hai.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q45. visibility aur display me core difference?</div>
+                    <div class="qa-answer">Display layout control karta hai, visibility sirf show/hide.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q46. Hidden element memory me rehta hai?</div>
+                    <div class="qa-answer">visibility hidden me rehta hai, display none me nahi.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q47. Responsive design me display ka role?</div>
+                    <div class="qa-answer">Mobile/desktop layouts switch karne me use hota hai.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q48. Conditional rendering ke liye best property?</div>
+                    <div class="qa-answer">display:none ya visibility hidden (use-case based).</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q49. display & visibility debugging kaise?</div>
+                    <div class="qa-answer">Browser DevTools ke computed styles se.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q50. display & visibility ek line me explain karo.</div>
+                    <div class="qa-answer">Display element ka layout batata hai, visibility uska dikhna.</div>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <div id="footer"></div>
+
+    <script>
+        function load(id, file, callback) {
+            fetch(file)
+                .then(res => res.text())
+                .then(data => {
+                    document.getElementById(id).innerHTML = data;
+                    if (callback) callback();
+                });
+        }
+
+        function setActiveLink() {
+            const currentPage = window.location.pathname.split("/").pop();
+
+            const links = document.querySelectorAll(".sidebar a");
+
+            links.forEach(link => {
+                const linkPage = link.getAttribute("href");
+
+                if (linkPage === currentPage ||
+                    (linkPage === "index.html" && currentPage === "")) {
+                    link.classList.add("active");
+                }
+            });
+        }
+
+        load("header", "partials/header.html");
+        load("sidebar", "partials/sidebar.html", setActiveLink);
+        load("footer", "partials/footer.html");
+    </script>
+
+
+</body>
+
+</html>

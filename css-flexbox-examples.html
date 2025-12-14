@@ -1,0 +1,918 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>HTML Basics – Tags & Properties | Deepu Techworks</title>
+    <link rel="stylesheet" href="assets/common.css">
+</head>
+
+<body>
+
+    <div id="header"></div>
+
+    <div class="layout">
+        <div id="sidebar"></div>
+
+        <main class="content">
+            <section class="doc-section">
+                <h3>CSS Flexbox – 50 Real-Life Layout Examples (In-Depth)</h3>
+
+                <!-- 1 -->
+                <div class="example-card">
+                    <h4>1. Website Header with Logo & Menu</h4>
+                    <p>
+                        Header me left side logo aur right side menu hota hai.
+                        Flexbox row direction default deta hai.
+                        justify-content: space-between se logo aur menu alag ends par chale jate hain.
+                        align-items: center se vertical alignment perfect hota hai.
+                        Responsive me menu wrap ya collapse ho sakta hai.
+                        Fixed header ke sath flex common combination hai.
+                        Beginners margin se ye layout banane ki galti karte hain.
+                        Flexbox isko clean aur maintainable banata hai.
+                        Ye real production header ka base layout hai.
+                        Interview me ye example almost guaranteed hota hai.
+                    </p>
+                </div>
+
+                <!-- 2 -->
+                <div class="example-card">
+                    <h4>2. Navigation Bar with Equal Spacing</h4>
+                    <p>
+                        Navbar me multiple links equal gap ke sath chahiye hote hain.
+                        justify-content: space-evenly perfect solution deta hai.
+                        Margin hacks ki zarurat nahi padti.
+                        Responsive me links wrap ho sakte hain.
+                        align-items center text ko vertically align karta hai.
+                        RTL languages me direction property effect karti hai.
+                        Flexbox se spacing predictable rehti hai.
+                        Ye navbar CSS interviews ka favourite example hai.
+                        Mobile ke liye column direction switch hoti hai.
+                        Production me ye pattern har site par hota hai.
+                    </p>
+                </div>
+
+                <!-- 3 -->
+                <div class="example-card">
+                    <h4>3. Sidebar + Main Content Layout</h4>
+                    <p>
+                        Dashboard layouts me sidebar aur content common hote hain.
+                        Parent ko display:flex dena sabse easy solution hai.
+                        Sidebar ko fixed width aur content ko flex:1 diya jata hai.
+                        Isse content remaining space le leta hai.
+                        Responsive me sidebar collapse ya order change hota hai.
+                        Absolute positioning yahan galat hoti hai.
+                        Flexbox natural resize behaviour deta hai.
+                        Sticky sidebar ke sath flex perfect kaam karta hai.
+                        Beginners yahan float use karte hain jo galat hai.
+                        Interview me ye classic layout question hai.
+                    </p>
+                </div>
+
+                <!-- 4 -->
+                <div class="example-card">
+                    <h4>4. Card Grid Layout (Products / Blogs)</h4>
+                    <p>
+                        Cards ko grid jaisa dikhana bahut common requirement hai.
+                        Flexbox me flex-wrap: wrap use hota hai.
+                        Har card ko fixed basis ya percentage di jati hai.
+                        gap property se clean spacing milti hai.
+                        Equal height cards align-items: stretch se milte hain.
+                        Responsive me cards automatically next row me chale jate hain.
+                        CSS Grid ke bina bhi clean grid ban jata hai.
+                        Mobile par 1 column aur desktop par multi-column hota hai.
+                        E-commerce websites ka ye base layout hai.
+                        Interview me wrap + gap ka use pucha jata hai.
+                    </p>
+                </div>
+
+                <!-- 5 -->
+                <div class="example-card">
+                    <h4>5. Centered Login / Signup Form</h4>
+                    <p>
+                        Login page me form ko screen ke center me rakhna hota hai.
+                        Parent ko display:flex dena hota hai.
+                        justify-content: center horizontal centering karta hai.
+                        align-items: center vertical centering karta hai.
+                        min-height: 100vh use hota hai full height ke liye.
+                        Old hacks jaise position absolute avoid hote hain.
+                        Responsive me bhi ye layout stable rehta hai.
+                        Mobile keyboards ke liye height adjust karni padti hai.
+                        Ye flexbox ka sabse popular demo example hai.
+                        Interview me ye almost expected hota hai.
+                    </p>
+                </div>
+
+                <!-- 6 -->
+                <div class="example-card">
+                    <h4>6. Footer with Multiple Columns</h4>
+                    <p>
+                        Footer me links multiple columns me hote hain.
+                        Flexbox se columns easily ban jate hain.
+                        flex-wrap se small screens par stacking hoti hai.
+                        gap se spacing maintain hoti hai.
+                        align-items flex-start se uneven height issue solve hota hai.
+                        Responsive footer banana easy ho jata hai.
+                        Fixed footer ke bajay flex-based footer zyada safe hota hai.
+                        Content readable rehta hai.
+                        Production sites me ye common pattern hai.
+                        Interview me footer layout discuss hota hai.
+                    </p>
+                </div>
+
+                <!-- 7 -->
+                <div class="example-card">
+                    <h4>7. Sticky Footer Layout (Short Page Problem)</h4>
+                    <p>
+                        Short content pages par footer bottom me chipakna chahiye.
+                        Flexbox is problem ka best solution deta hai.
+                        Body ko flex container aur column direction diya jata hai.
+                        Main content ko flex:1 diya jata hai.
+                        Footer naturally bottom me push ho jata hai.
+                        Position fixed ki zarurat nahi padti.
+                        Long pages par footer normally scroll ke baad aata hai.
+                        Ye layout beginners ko confuse karta hai.
+                        Interview me sticky footer ka concept pucha jata hai.
+                        Flexbox yahan hero ban jata hai.
+                    </p>
+                </div>
+
+                <!-- 8 -->
+                <div class="example-card">
+                    <h4>8. Media Object (Image + Text)</h4>
+                    <p>
+                        Image left aur text right common UI pattern hai.
+                        Flexbox row direction iske liye perfect hai.
+                        align-items flex-start text ko natural alignment deta hai.
+                        Image ko flex-shrink:0 dena zaroori hota hai.
+                        Text automatically wrap hota hai.
+                        Responsive me column direction switch hoti hai.
+                        Social feeds aur comments me ye use hota hai.
+                        Old float-based pattern ab obsolete hai.
+                        Flexbox code simple aur readable hota hai.
+                        Interview me media object example famous hai.
+                    </p>
+                </div>
+
+                <!-- 9 -->
+                <div class="example-card">
+                    <h4>9. Button Group Alignment</h4>
+                    <p>
+                        Multiple buttons ek row me align karne hote hain.
+                        Flexbox gap se equal spacing milti hai.
+                        justify-content flex-end se buttons right align ho jate hain.
+                        align-items center se height mismatch solve hota hai.
+                        Responsive me buttons stack ho sakte hain.
+                        Margin hacks se better approach hai.
+                        Forms aur modals me ye pattern common hai.
+                        CTA sections me use hota hai.
+                        Accessibility ke liye DOM order same rehta hai.
+                        Interview me button alignment example pucha jata hai.
+                    </p>
+                </div>
+
+                <!-- 10 -->
+                <div class="example-card">
+                    <h4>10. Dashboard Stats Cards</h4>
+                    <p>
+                        Dashboard me multiple stat cards ek row me hote hain.
+                        Flexbox se equal width cards mil jate hain.
+                        flex:1 har card ko equal space deta hai.
+                        gap spacing consistent rakhta hai.
+                        Responsive me cards wrap ho jate hain.
+                        Height alignment align-items: stretch se hoti hai.
+                        Mobile par cards column me aa jate hain.
+                        Performance wise flexbox lightweight hota hai.
+                        Admin panels me ye daily-use layout hai.
+                        Interview me dashboard layout discuss hota hai.
+                    </p>
+                </div>
+
+                <!-- NOTE -->
+
+
+            </section>
+
+            <section class="doc-section">
+                <h3>CSS Flexbox – Real-Life Layout Examples (11–25)</h3>
+
+                <!-- 11 -->
+                <div class="example-card">
+                    <h4>11. Responsive Header (Desktop Row → Mobile Column)</h4>
+                    <p>
+                        Desktop par header me logo aur menu row me hote hain.
+                        Mobile par wahi elements column me stack ho jate hain.
+                        Flexbox me sirf flex-direction change karke ye ho jata hai.
+                        Media query me row se column switch karna easy hota hai.
+                        align-items desktop par center aur mobile par stretch hota hai.
+                        Margin hacks ya position ki zarurat nahi padti.
+                        Hamburger menu ke sath flex perfect kaam karta hai.
+                        Ye pattern har modern website me hota hai.
+                        Beginners isme zyada CSS likh dete hain.
+                        Interview me responsive header approach puchi jati hai.
+                    </p>
+                </div>
+
+                <!-- 12 -->
+                <div class="example-card">
+                    <h4>12. Pricing Cards (Equal Height Problem)</h4>
+                    <p>
+                        Pricing sections me multiple cards hote hain.
+                        Content length har card me different hoti hai.
+                        Normal CSS me heights mismatch ho jati hain.
+                        Flexbox align-items: stretch se cards equal height ho jate hain.
+                        CTA buttons sab cards me same baseline par aa jate hain.
+                        Visual consistency improve hoti hai.
+                        Responsive me cards wrap ho jate hain.
+                        CSS Grid ke bina bhi ye problem solve hoti hai.
+                        SaaS websites ka ye common layout hai.
+                        Interview me equal height cards example aata hai.
+                    </p>
+                </div>
+
+                <!-- 13 -->
+                <div class="example-card">
+                    <h4>13. Profile Card (Avatar + Details)</h4>
+                    <p>
+                        Profile card me left side image aur right side text hota hai.
+                        Flexbox row direction iske liye ideal hai.
+                        Avatar ko flex-shrink: 0 diya jata hai.
+                        Isse image chhoti nahi hoti.
+                        Text area flex:1 lekar remaining space use karta hai.
+                        align-items center se avatar vertically align hota hai.
+                        Mobile par column direction switch hoti hai.
+                        Social apps me ye pattern daily use hota hai.
+                        Old float approach yahan fail hoti hai.
+                        Interview me profile card layout pucha jata hai.
+                    </p>
+                </div>
+
+                <!-- 14 -->
+                <div class="example-card">
+                    <h4>14. Form Layout (Label + Input Alignment)</h4>
+                    <p>
+                        Forms me label aur input ko ek line me align karna hota hai.
+                        Flexbox row direction perfect alignment deta hai.
+                        Label ko fixed width aur input ko flex:1 diya jata hai.
+                        Isse inputs equal width lete hain.
+                        align-items center se vertical misalignment solve hota hai.
+                        Mobile par form column me convert hota hai.
+                        Accessibility ke liye DOM order same rehta hai.
+                        Table based forms ab obsolete hain.
+                        Flexbox se form CSS simple hoti hai.
+                        Interview me form layout example common hai.
+                    </p>
+                </div>
+
+                <!-- 15 -->
+                <div class="example-card">
+                    <h4>15. Notification / Alert Bar</h4>
+                    <p>
+                        Alert bar me left icon, center text aur right close button hota hai.
+                        Flexbox space-between se ye layout easy ho jata hai.
+                        align-items center se icon aur text align hota hai.
+                        Close button ko align-self se adjust kiya ja sakta hai.
+                        Content length badhne par layout break nahi hota.
+                        Responsive me alert full width rehta hai.
+                        Position absolute ke bina clean solution milta hai.
+                        UX ke liye ye layout important hota hai.
+                        Production apps me alerts common hote hain.
+                        Interview me alert bar layout pucha ja sakta hai.
+                    </p>
+                </div>
+
+                <!-- 16 -->
+                <div class="example-card">
+                    <h4>16. Search Bar with Button</h4>
+                    <p>
+                        Search bar me input aur button ek line me hote hain.
+                        Flexbox se input flex:1 lekar button ko push karta hai.
+                        Button fixed width rehta hai.
+                        align-items center se height mismatch solve hota hai.
+                        Mobile par button neeche shift ho sakta hai.
+                        Old inline-block spacing issues nahi aate.
+                        Responsive search layouts me flexbox best hai.
+                        Header search me ye common pattern hai.
+                        CSS maintainable aur readable hoti hai.
+                        Interview me search bar layout aata hai.
+                    </p>
+                </div>
+
+                <!-- 17 -->
+                <div class="example-card">
+                    <h4>17. Icon + Text List (Feature List)</h4>
+                    <p>
+                        Feature lists me icon aur text side by side hote hain.
+                        Flexbox media-object pattern follow karta hai.
+                        Icon ko flex-shrink:0 dena zaroori hota hai.
+                        Text automatically wrap hota hai.
+                        align-items flex-start se multi-line text align hota hai.
+                        Mobile par column direction use hoti hai.
+                        Bullet lists se zyada modern feel milti hai.
+                        Landing pages me ye layout common hai.
+                        Flexbox code minimal hota hai.
+                        Interview me feature list example aata hai.
+                    </p>
+                </div>
+
+                <!-- 18 -->
+                <div class="example-card">
+                    <h4>18. Modal Footer Buttons Alignment</h4>
+                    <p>
+                        Modal ke footer me multiple buttons hote hain.
+                        Flexbox se buttons right align kiye jate hain.
+                        justify-content flex-end common choice hoti hai.
+                        gap se equal spacing milti hai.
+                        align-items center se vertical alignment perfect hota hai.
+                        Mobile par buttons full width stack ho sakte hain.
+                        Old float based solutions fragile hote hain.
+                        Flexbox se modal footer clean banta hai.
+                        UX consistency maintain hoti hai.
+                        Interview me modal layout discuss hota hai.
+                    </p>
+                </div>
+
+                <!-- 19 -->
+                <div class="example-card">
+                    <h4>19. Top Bar with User Profile & Actions</h4>
+                    <p>
+                        Top bar me left title aur right user profile hota hai.
+                        Flexbox space-between se ye layout ban jata hai.
+                        Profile section khud ek flex container hota hai.
+                        Avatar aur username align-items center se align hote hain.
+                        Notifications aur dropdown easily add ho jate hain.
+                        Responsive me profile text hide ho sakta hai.
+                        Position absolute ke bina scalable solution milta hai.
+                        Admin dashboards me ye pattern common hai.
+                        Nested flexbox ka best example hai.
+                        Interview me nested flex question pucha jata hai.
+                    </p>
+                </div>
+
+                <!-- 20 -->
+                <div class="example-card">
+                    <h4>20. Breadcrumb Navigation</h4>
+                    <p>
+                        Breadcrumb me multiple links ek row me hote hain.
+                        Flexbox se items naturally align ho jate hain.
+                        Separator icons ko flex ke sath manage kiya jata hai.
+                        Long paths wrap hone par layout stable rehta hai.
+                        align-items center se text baseline match hoti hai.
+                        Mobile par breadcrumb scrollable ban sakta hai.
+                        Overflow handling yahan important hoti hai.
+                        SEO aur UX dono ke liye ye layout critical hai.
+                        Float based breadcrumbs fragile hote hain.
+                        Interview me breadcrumb example aata hai.
+                    </p>
+                </div>
+
+                <!-- 21 -->
+                <div class="example-card">
+                    <h4>21. Image Gallery with Uneven Image Sizes</h4>
+                    <p>
+                        Gallery me images ka size different hota hai.
+                        Flexbox wrap ke sath responsive gallery ban jati hai.
+                        Images ko equal width ya basis di jati hai.
+                        Height auto rehti hai to distortion nahi hota.
+                        gap property clean spacing deta hai.
+                        Grid ke bina simple gallery ban jati hai.
+                        Mobile par images single column me aa jati hain.
+                        Performance wise flexbox lightweight hota hai.
+                        Portfolio sites me ye common layout hai.
+                        Interview me gallery layout pucha jata hai.
+                    </p>
+                </div>
+
+                <!-- 22 -->
+                <div class="example-card">
+                    <h4>22. Stats Row (Icon + Number + Label)</h4>
+                    <p>
+                        Dashboard stats me icon, number aur label hota hai.
+                        Flexbox column direction se vertical alignment hoti hai.
+                        align-items center se sab content center me aata hai.
+                        Multiple stats cards row me align hote hain.
+                        Equal spacing gap se maintain hoti hai.
+                        Responsive me stats wrap ho jate hain.
+                        Visual hierarchy flex se control hoti hai.
+                        KPI dashboards me ye layout common hai.
+                        CSS simple aur scalable rehti hai.
+                        Interview me stats layout example aata hai.
+                    </p>
+                </div>
+
+                <!-- 23 -->
+                <div class="example-card">
+                    <h4>23. Horizontal Scroll List (Mobile)</h4>
+                    <p>
+                        Mobile apps me horizontal scroll lists common hain.
+                        Flexbox row direction ke sath overflow-x auto use hota hai.
+                        Items ek row me rehte hain aur scroll karte hain.
+                        flex-shrink:0 items ko squeeze hone se bachata hai.
+                        Touch-friendly UX milta hai.
+                        Desktop par scroll disable kiya ja sakta hai.
+                        Carousels ke liye JS ki zarurat kam ho jati hai.
+                        Performance wise ye lightweight solution hai.
+                        Product lists me ye pattern popular hai.
+                        Interview me mobile UX example pucha jata hai.
+                    </p>
+                </div>
+
+                <!-- 24 -->
+                <div class="example-card">
+                    <h4>24. Settings Page Layout</h4>
+                    <p>
+                        Settings page me left labels aur right controls hote hain.
+                        Flexbox se two-column layout easily ban jata hai.
+                        Label fixed width aur control flex:1 hota hai.
+                        Rows ke beech spacing gap se milti hai.
+                        Mobile par layout column me switch hota hai.
+                        Forms aur toggles alignment consistent rehti hai.
+                        Table-based layouts avoid kiye jate hain.
+                        UX clean aur readable hota hai.
+                        Apps me ye layout bahut common hai.
+                        Interview me settings layout example aata hai.
+                    </p>
+                </div>
+
+                <!-- 25 -->
+                <div class="example-card">
+                    <h4>25. Chat Message Layout</h4>
+                    <p>
+                        Chat messages left aur right aligned hote hain.
+                        Flexbox row-reverse se sender/receiver alignment hoti hai.
+                        Message bubble max-width ke sath responsive hoti hai.
+                        align-items flex-end se bottom alignment milti hai.
+                        Timestamp ko align-self se adjust kiya jata hai.
+                        Mobile-first design me ye pattern ideal hai.
+                        Absolute positioning yahan problematic hoti hai.
+                        Real-time apps me ye layout standard hai.
+                        Nested flex containers common hote hain.
+                        Interview me chat UI layout question pucha jata hai.
+                    </p>
+                </div>
+
+            </section>
+
+            <section class="doc-section">
+                <h3>CSS Flexbox – Real-Life Layout Examples (26–50)</h3>
+
+                <!-- 26 -->
+                <div class="example-card">
+                    <h4>26. Full Page Layout (Header + Content + Footer)</h4>
+                    <p>
+                        Full page layout me header top par aur footer bottom par hota hai.
+                        Content area height ke hisab se expand hona chahiye.
+                        Flexbox me body ko column direction diya jata hai.
+                        Header aur footer fixed height lete hain.
+                        Main content ko flex:1 diya jata hai.
+                        Short pages me footer neeche chipak jata hai.
+                        Long pages me footer scroll ke baad dikhta hai.
+                        Position fixed ka use avoid hota hai.
+                        Ye layout beginners ko sabse zyada confuse karta hai.
+                        Flexbox yahan sabse clean solution deta hai.
+                    </p>
+                </div>
+
+                <!-- 27 -->
+                <div class="example-card">
+                    <h4>27. Fixed Sidebar + Scrollable Content</h4>
+                    <p>
+                        Desktop apps me sidebar fixed aur content scrollable hota hai.
+                        Parent ko display:flex diya jata hai.
+                        Sidebar ko fixed width milta hai.
+                        Content ko flex:1 diya jata hai.
+                        Content ke andar overflow:auto lagaya jata hai.
+                        Isse sirf content scroll hota hai.
+                        Sidebar hamesha visible rehta hai.
+                        Position fixed ke bina ye achieve hota hai.
+                        Mobile par sidebar collapse hota hai.
+                        Admin panels me ye layout daily use hota hai.
+                    </p>
+                </div>
+
+                <!-- 28 -->
+                <div class="example-card">
+                    <h4>28. Header Fixed + Content Scroll + Footer Visible</h4>
+                    <p>
+                        Kuch layouts me header fixed rehta hai.
+                        Content scroll hota hai.
+                        Footer tab dikhta hai jab content khatam ho.
+                        Body ko column flex container banaya jata hai.
+                        Header ko fixed height milta hai.
+                        Main ko flex:1 + overflow:auto diya jata hai.
+                        Footer normal flow me rehta hai.
+                        Beginners yahan position fixed use karke galti karte hain.
+                        Flexbox scroll behaviour ko clean rakhta hai.
+                        Real dashboards me ye pattern common hai.
+                    </p>
+                </div>
+
+                <!-- 29 -->
+                <div class="example-card">
+                    <h4>29. Responsive Two Column → One Column Layout</h4>
+                    <p>
+                        Desktop par content two columns me hota hai.
+                        Mobile par same content ek column me aa jata hai.
+                        Flexbox row direction desktop par use hoti hai.
+                        Media query me column direction switch hoti hai.
+                        Content order same rehta hai.
+                        Accessibility better hoti hai.
+                        Float based layouts yahan fail hote hain.
+                        CSS kam likhna padta hai.
+                        Ye responsive design ka core pattern hai.
+                        Interview me ye question common hai.
+                    </p>
+                </div>
+
+                <!-- 30 -->
+                <div class="example-card">
+                    <h4>30. Equal Width Columns (Unknown Count)</h4>
+                    <p>
+                        Kabhi columns ki exact count pata nahi hoti.
+                        Flexbox me sab children ko flex:1 diya jata hai.
+                        Isse sab equal width le lete hain.
+                        Gap se spacing maintain hoti hai.
+                        Content badhne par bhi layout stable rehta hai.
+                        Grid ke bina ye achieve ho jata hai.
+                        CMS driven layouts me ye useful hai.
+                        Mobile par columns wrap ho jate hain.
+                        Production layouts me ye common pattern hai.
+                        Interview me dynamic columns ka example aata hai.
+                    </p>
+                </div>
+
+                <!-- 31 -->
+                <div class="example-card">
+                    <h4>31. Card Footer Always at Bottom</h4>
+                    <p>
+                        Card me content ki length different hoti hai.
+                        Footer (button) hamesha bottom par hona chahiye.
+                        Card ko column flex container banaya jata hai.
+                        Content area ko flex:1 diya jata hai.
+                        Footer naturally bottom me push ho jata hai.
+                        Absolute positioning ki zarurat nahi hoti.
+                        Responsive me bhi layout break nahi hota.
+                        Pricing cards me ye bahut common hai.
+                        Beginners isme position ka misuse karte hain.
+                        Flexbox yahan best solution deta hai.
+                    </p>
+                </div>
+
+                <!-- 32 -->
+                <div class="example-card">
+                    <h4>32. Navbar with Center Logo</h4>
+                    <p>
+                        Kuch designs me logo center me hota hai.
+                        Left aur right menus hote hain.
+                        Flexbox me space-between ke sath nested flex use hota hai.
+                        Center logo ko alag flex container me rakha jata hai.
+                        Alignment responsive rehta hai.
+                        Absolute positioning se better approach hai.
+                        Mobile par layout simplify hota hai.
+                        Branding focused sites me ye pattern hota hai.
+                        CSS readable aur scalable hoti hai.
+                        Interview me ye advanced navbar question hota hai.
+                    </p>
+                </div>
+
+                <!-- 33 -->
+                <div class="example-card">
+                    <h4>33. Image + Button Overlay Layout</h4>
+                    <p>
+                        Card image ke neeche CTA button hota hai.
+                        Card ko column flex banaya jata hai.
+                        Image top par aur button bottom par hota hai.
+                        Content ko flex:1 diya jata hai.
+                        Button consistent position me rehta hai.
+                        Absolute positioning avoid hoti hai.
+                        Responsive behaviour predictable hota hai.
+                        E-commerce cards me ye common hai.
+                        Beginners overlay me galti karte hain.
+                        Flexbox clean solution deta hai.
+                    </p>
+                </div>
+
+                <!-- 34 -->
+                <div class="example-card">
+                    <h4>34. Timeline Layout (Left / Right)</h4>
+                    <p>
+                        Timeline me items left aur right alternate hote hain.
+                        Flexbox se row-reverse use karke ye hota hai.
+                        DOM same rehta hai, sirf direction change hoti hai.
+                        Alignment simple aur maintainable hoti hai.
+                        Mobile par sab items ek column me aa jate hain.
+                        Absolute positioning yahan complex ho jati hai.
+                        Flexbox se CSS kam likhna padta hai.
+                        Portfolio sites me ye layout hota hai.
+                        UX clear rehta hai.
+                        Interview me timeline example pucha jata hai.
+                    </p>
+                </div>
+
+                <!-- 35 -->
+                <div class="example-card">
+                    <h4>35. Table-Like Layout without Table</h4>
+                    <p>
+                        Kabhi table use karna allowed nahi hota.
+                        Flexbox se row based layout banaya jata hai.
+                        Har row flex container hoti hai.
+                        Columns ko fixed ya flexible width milti hai.
+                        Responsive me rows stack ho sakti hain.
+                        Accessibility table se better hoti hai.
+                        Mobile friendly layout milta hai.
+                        Admin panels me ye use hota hai.
+                        CSS maintainable rehti hai.
+                        Interview me non-table layout pucha jata hai.
+                    </p>
+                </div>
+
+                <!-- 36 -->
+                <div class="example-card">
+                    <h4>36. Mobile Bottom Navigation</h4>
+                    <p>
+                        Mobile apps me bottom navigation common hai.
+                        Flexbox se icons equal spacing me hote hain.
+                        justify-content space-around use hota hai.
+                        align-items center se icon + text align hota hai.
+                        Fixed height maintain hoti hai.
+                        Responsive behaviour smooth hota hai.
+                        Touch friendly UX milta hai.
+                        Position fixed ke sath flexbox use hota hai.
+                        Beginners spacing me confuse hote hain.
+                        Flexbox yahan best approach hai.
+                    </p>
+                </div>
+
+                <!-- 37 -->
+                <div class="example-card">
+                    <h4>37. Responsive CTA Section</h4>
+                    <p>
+                        CTA section me text aur button hote hain.
+                        Desktop par side-by-side dikhte hain.
+                        Mobile par column layout me aa jate hain.
+                        Flexbox direction switch se ye hota hai.
+                        Button alignment consistent rehti hai.
+                        Visual hierarchy improve hoti hai.
+                        Marketing pages me ye common hai.
+                        CSS minimal rehti hai.
+                        Accessibility maintain hoti hai.
+                        Interview me CTA layout discuss hota hai.
+                    </p>
+                </div>
+
+                <!-- 38 -->
+                <div class="example-card">
+                    <h4>38. Multi-Row Toolbar</h4>
+                    <p>
+                        Toolbars me icons multiple rows me wrap hote hain.
+                        Flexbox wrap property use hoti hai.
+                        Icons responsive size ke sath adjust hote hain.
+                        Gap se spacing consistent rehti hai.
+                        Overflow issues nahi aate.
+                        Mobile par fewer icons per row hote hain.
+                        UX clean rehta hai.
+                        Design systems me ye layout common hai.
+                        CSS readable rehti hai.
+                        Interview me toolbar layout pucha jata hai.
+                    </p>
+                </div>
+
+                <!-- 39 -->
+                <div class="example-card">
+                    <h4>39. Responsive Image + Text Hero</h4>
+                    <p>
+                        Hero section me image aur text side by side hote hain.
+                        Flexbox se equal height layout milta hai.
+                        Image shrink nahi hoti using flex-shrink:0.
+                        Mobile par column layout me convert hota hai.
+                        Content priority maintain hoti hai.
+                        Absolute positioning ki zarurat nahi hoti.
+                        Marketing pages me ye standard hai.
+                        UX predictable hota hai.
+                        CSS maintainable rehti hai.
+                        Interview me hero layout example pucha jata hai.
+                    </p>
+                </div>
+
+                <!-- 40 -->
+                <div class="example-card">
+                    <h4>40. Notification List Layout</h4>
+                    <p>
+                        Notifications me icon, text aur time hota hai.
+                        Flexbox row alignment se clean layout milta hai.
+                        Text wrap hone par layout break nahi hota.
+                        align-items flex-start multi-line text handle karta hai.
+                        Mobile friendly behaviour milta hai.
+                        List scalable rehti hai.
+                        UX readable hota hai.
+                        Apps me ye daily use pattern hai.
+                        CSS simple rehti hai.
+                        Interview me list layout example aata hai.
+                    </p>
+                </div>
+
+                <!-- 41 -->
+                <div class="example-card">
+                    <h4>41. Form Action Bar (Save / Cancel)</h4>
+                    <p>
+                        Forms ke bottom me action buttons hote hain.
+                        Flexbox se buttons right align hote hain.
+                        Gap se spacing maintain hoti hai.
+                        Mobile par buttons full width ho sakte hain.
+                        Accessibility ke liye order same rehta hai.
+                        UX clean hota hai.
+                        Forms me ye common pattern hai.
+                        CSS maintainable hoti hai.
+                        Position absolute avoid hoti hai.
+                        Interview me form action layout pucha jata hai.
+                    </p>
+                </div>
+
+                <!-- 42 -->
+                <div class="example-card">
+                    <h4>42. Sidebar Menu with Icons</h4>
+                    <p>
+                        Sidebar menu me icon aur label hote hain.
+                        Flexbox se horizontal alignment hoti hai.
+                        Icon ko fixed width di jati hai.
+                        Text flex:1 le leta hai.
+                        Hover effects smooth hote hain.
+                        Responsive me labels hide ho sakte hain.
+                        UX clean hota hai.
+                        Admin panels me ye common hai.
+                        CSS readable rehti hai.
+                        Interview me sidebar layout pucha jata hai.
+                    </p>
+                </div>
+
+                <!-- 43 -->
+                <div class="example-card">
+                    <h4>43. Avatar Stack (Overlapping)</h4>
+                    <p>
+                        Team avatars overlapping dikhaye jate hain.
+                        Flexbox row direction use hoti hai.
+                        Negative margin ke sath stacking hoti hai.
+                        Order control se z-index manage hota hai.
+                        Responsive behaviour predictable hota hai.
+                        UX visually appealing hota hai.
+                        Collaboration apps me ye pattern hota hai.
+                        CSS controlled rehti hai.
+                        Absolute positioning ki zarurat nahi hoti.
+                        Interview me avatar stack example aata hai.
+                    </p>
+                </div>
+
+                <!-- 44 -->
+                <div class="example-card">
+                    <h4>44. Multi-Step Progress Bar</h4>
+                    <p>
+                        Progress bar me steps equally spaced hote hain.
+                        Flexbox se equal distribution hota hai.
+                        Active aur completed states manage hoti hain.
+                        Labels align properly hote hain.
+                        Responsive me steps compress hote hain.
+                        UX clear hota hai.
+                        Forms me ye pattern common hai.
+                        CSS maintainable hoti hai.
+                        Grid ki zarurat nahi hoti.
+                        Interview me progress bar layout pucha jata hai.
+                    </p>
+                </div>
+
+                <!-- 45 -->
+                <div class="example-card">
+                    <h4>45. Mobile App Card Stack</h4>
+                    <p>
+                        Cards vertical stack me dikhte hain.
+                        Flexbox column direction use hoti hai.
+                        Gap property se spacing maintain hoti hai.
+                        Scroll smooth hota hai.
+                        Card heights auto adjust hoti hain.
+                        UX clean hota hai.
+                        Mobile first apps me ye pattern hota hai.
+                        CSS simple rehti hai.
+                        Absolute positioning avoid hoti hai.
+                        Interview me card stack example aata hai.
+                    </p>
+                </div>
+
+                <!-- 46 -->
+                <div class="example-card">
+                    <h4>46. Toolbar with Left / Center / Right Sections</h4>
+                    <p>
+                        Toolbar me teen logical sections hote hain.
+                        Flexbox nested containers se layout banata hai.
+                        Center content truly center me rehta hai.
+                        Left/right independent rehte hain.
+                        Responsive behaviour stable hota hai.
+                        UX predictable hota hai.
+                        Design systems me ye common hai.
+                        CSS scalable hoti hai.
+                        Position absolute avoid hoti hai.
+                        Interview me ye advanced question hota hai.
+                    </p>
+                </div>
+
+                <!-- 47 -->
+                <div class="example-card">
+                    <h4>47. Comment Section Layout</h4>
+                    <p>
+                        Comment me avatar, text aur actions hote hain.
+                        Flexbox se alignment clean hoti hai.
+                        Text wrap hone par layout stable rehta hai.
+                        Actions align-self se adjust hote hain.
+                        Nested comments me indentation easy hota hai.
+                        Mobile friendly behaviour milta hai.
+                        Social platforms me ye daily pattern hai.
+                        CSS maintainable rehti hai.
+                        Absolute positioning avoid hoti hai.
+                        Interview me comment layout pucha jata hai.
+                    </p>
+                </div>
+
+                <!-- 48 -->
+                <div class="example-card">
+                    <h4>48. Split Screen Layout</h4>
+                    <p>
+                        Screen do equal parts me split hoti hai.
+                        Flexbox row direction se ye hota hai.
+                        Each side flex:1 le leti hai.
+                        Content independent rehta hai.
+                        Responsive me stacking hoti hai.
+                        UX clean hota hai.
+                        Auth pages me ye common hai.
+                        CSS minimal hoti hai.
+                        Grid ki zarurat nahi hoti.
+                        Interview me split layout example pucha jata hai.
+                    </p>
+                </div>
+
+                <!-- 49 -->
+                <div class="example-card">
+                    <h4>49. Scrollable Tabs Row</h4>
+                    <p>
+                        Tabs ek row me hote hain.
+                        Flexbox ke sath overflow-x auto use hota hai.
+                        Active tab highlight hota hai.
+                        Mobile friendly scrolling milta hai.
+                        JS complexity kam hoti hai.
+                        UX smooth hota hai.
+                        SaaS dashboards me ye pattern hota hai.
+                        CSS simple rehti hai.
+                        Absolute positioning avoid hoti hai.
+                        Interview me tabs layout pucha jata hai.
+                    </p>
+                </div>
+
+                <!-- 50 -->
+                <div class="example-card">
+                    <h4>50. Complete Dashboard Layout</h4>
+                    <p>
+                        Dashboard me header, sidebar, content aur footer hote hain.
+                        Sab flexbox se combined layout banate hain.
+                        Nested flex containers use hote hain.
+                        Scroll behaviour controlled hota hai.
+                        Responsive breakpoints easily handle hote hain.
+                        Position bugs avoid hote hain.
+                        Production ready scalable layout milta hai.
+                        Ye flexbox ka real power example hai.
+                        Beginners yahan sabse zyada seekhte hain.
+                        Interview me ye full-layout question hota hai.
+                    </p>
+                </div>
+
+            </section>
+
+
+        </main>
+    </div>
+
+    <div id="footer"></div>
+
+    <script>
+        function load(id, file, callback) {
+            fetch(file)
+                .then(r => r.text())
+                .then(d => {
+                    document.getElementById(id).innerHTML = d;
+                    if (callback) callback();
+                });
+        }
+
+        function setActiveLink() {
+            const current = location.pathname.split("/").pop();
+            document.querySelectorAll(".sidebar a").forEach(a => {
+                if (a.getAttribute("href") === current) {
+                    a.classList.add("active");
+                }
+            });
+        }
+
+        load("header", "partials/header.html");
+        load("sidebar", "partials/sidebar.html", setActiveLink);
+        load("footer", "partials/footer.html");
+    </script>
+
+</body>
+
+</html>

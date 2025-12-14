@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Deepu Techworks Tutorial</title>
+  <link rel="stylesheet" href="assets/common.css">
+</head>
+
+<body>
+
+  <div id="header"></div>
+
+  <div class="layout">
+    <div id="sidebar"></div>
+
+    <main class="content">
+      <h2>Welcome to Deepu Techworks Tutorial</h2>
+
+      <p>
+        <strong>Deepu Techworks Tutorial</strong> ek complete learning platform hai
+        jo specially <strong>HTML & CSS Web Designer interview preparation</strong> ke liye
+        design kiya gaya hai.
+        Yahan aap sirf theory nahi, balki <strong>real-world practical examples</strong>
+        ke sath har concept ko deep level par samajhte ho.
+      </p>
+
+      <p>
+        Agar aap <strong>Fresher</strong> ho, <strong>Student</strong> ho,
+        ya phir <strong>1–2 saal experience</strong> ke baad interview face kar rahe ho,
+        toh ye website aapke liye perfect hai.
+      </p>
+
+      <hr>
+
+      <h3>📘 What This Website Covers</h3>
+
+      <ul>
+        <li>HTML Basics se le kar Advanced Semantic Structure</li>
+        <li>CSS ka complete foundation (Box Model, Display, Units)</li>
+        <li>Layout systems – Position, Flexbox aur Grid (Deep Detail)</li>
+        <li>Responsive Web Design (Mobile, Tablet, Desktop)</li>
+        <li>Modern UI concepts – Animations, Transitions, Effects</li>
+        <li>Accessibility (A11Y) aur best practices</li>
+      </ul>
+
+      <hr>
+
+      <h3>🔥 50+ Practical Examples for Every Topic</h3>
+
+      <p>
+        Hum har ek HTML aur CSS property ke liye
+        <strong>50+ real-world examples</strong> provide karte hain
+        taaki aap sirf yaad na karein,
+        balki ye bhi samajh sakein ki:
+      </p>
+
+      <ul>
+        <li>Ye property <strong>real website me kahan use hoti hai</strong></li>
+        <li>Kaunsa option <strong>best practice</strong> maana jata hai</li>
+        <li>Galat use karne par kya problem aati hai</li>
+      </ul>
+
+      <p>
+        Examples aise banaye gaye hain jaise
+        <strong>Navbar, Card Layout, Form, Modal, Dashboard, Product Grid</strong>
+        — jo interviews me directly pooche jaate hain.
+      </p>
+
+      <hr>
+
+      <h3>🎯 Interview Preparation (Student Focused)</h3>
+
+      <p>
+        Har topic ke end me aapko milte hain:
+      </p>
+
+      <ul>
+        <li><strong>50+ Interview Questions</strong> (Basic → Advanced)</li>
+        <li>Most commonly asked <strong>real interview questions</strong></li>
+        <li>Clear explanation ke sath answers</li>
+        <li>Tricky questions jo interview me fasate hain</li>
+      </ul>
+
+      <p>
+        Isse aap:
+        <strong>HTML & CSS interviews confidently crack</strong>
+        kar paoge.
+      </p>
+
+      <hr>
+
+      <h3>🧠 How This Tutorial Helps You</h3>
+
+      <ul>
+        <li>Strong HTML & CSS foundation build hoti hai</li>
+        <li>Interview confidence increase hota hai</li>
+        <li>Real-world website layouts banana seekhte ho</li>
+        <li>Professional developer mindset develop hota hai</li>
+      </ul>
+
+      <hr>
+
+      <h3>🚀 Who Should Use This Website?</h3>
+
+      <ul>
+        <li>Web Designing Students</li>
+        <li>HTML / CSS Freshers</li>
+        <li>Frontend Beginners</li>
+        <li>Interview Preparation kar rahe candidates</li>
+      </ul>
+
+      <hr>
+
+      <p>
+        👉 Left side menu se koi bhi topic select karo
+        aur <strong>step-by-step deep learning</strong> start karo.
+      </p>
+
+      <p>
+        <strong>Happy Learning!</strong><br>
+        — Deepu Techworks
+      </p>
+
+    </main>
+  </div>
+
+  <div id="footer"></div>
+
+  <script>
+    function load(id, file, callback) {
+      fetch(file)
+        .then(res => res.text())
+        .then(data => {
+          document.getElementById(id).innerHTML = data;
+          if (callback) callback();
+        });
+    }
+
+    function setActiveLink() {
+      const currentPage = window.location.pathname.split("/").pop();
+
+      const links = document.querySelectorAll(".sidebar a");
+
+      links.forEach(link => {
+        const linkPage = link.getAttribute("href");
+
+        if (linkPage === currentPage ||
+          (linkPage === "index.html" && currentPage === "")) {
+          link.classList.add("active");
+        }
+      });
+    }
+
+    load("header", "partials/header.html");
+    load("sidebar", "partials/sidebar.html", setActiveLink);
+    load("footer", "partials/footer.html");
+  </script>
+
+
+</body>
+
+</html>

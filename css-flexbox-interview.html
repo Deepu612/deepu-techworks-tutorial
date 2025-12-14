@@ -1,0 +1,868 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>HTML Basics – Tags & Properties | Deepu Techworks</title>
+    <link rel="stylesheet" href="assets/common.css">
+</head>
+
+<body>
+
+    <div id="header"></div>
+
+    <div class="layout">
+        <div id="sidebar"></div>
+
+        <main class="content">
+            <section class="doc-section">
+                <h3>CSS Flexbox – Interview Questions & Answers (1–20)</h3>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q1. CSS Flexbox kya hai?</div>
+                    <div class="qa-answer">
+                        CSS Flexbox ek modern one-dimensional layout system hai.
+                        Ye elements ko row ya column me arrange karta hai.
+                        Flexbox ka main focus alignment aur spacing hota hai.
+                        Parent–child relationship par kaam karta hai.
+                        Parent ko display:flex diya jata hai.
+                        Isse responsive layouts banana easy hota hai.
+                        Float aur position based hacks avoid hote hain.
+                        Dynamic content ke sath flexbox stable rehta hai.
+                        Components ke andar layout ke liye best hai.
+                        Interview me flexbox definition must-ask hoti hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q2. Flexbox aur CSS Grid me kya difference hai?</div>
+                    <div class="qa-answer">
+                        Flexbox one-dimensional layout system hai.
+                        CSS Grid two-dimensional layout system hai.
+                        Flexbox row ya column me kaam karta hai.
+                        Grid rows aur columns dono ko control karta hai.
+                        Flexbox components ke liye best hota hai.
+                        Grid page-level layouts ke liye use hota hai.
+                        Flexbox content-driven hota hai.
+                        Grid layout-driven hota hai.
+                        Dono ek-dusre ke replacement nahi hain.
+                        Real projects me dono sath use hote hain.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q3. Flex container kya hota hai?</div>
+                    <div class="qa-answer">
+                        Flex container wo element hota hai jisko display:flex diya jata hai.
+                        Iske direct children flex items ban jate hain.
+                        Sirf direct children hi flex rules follow karte hain.
+                        Nested elements automatically flex item nahi hote.
+                        Alignment aur spacing parent se control hoti hai.
+                        Main axis aur cross axis yahin define hoti hai.
+                        Layout ka pura control parent ke paas hota hai.
+                        Responsive behavior parent se manage hota hai.
+                        Flexbox ka foundation flex container hai.
+                        Interview me parent concept zaroor pucha jata hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q4. Flex item kya hota hai?</div>
+                    <div class="qa-answer">
+                        Flex item wo element hota hai jo flex container ka direct child ho.
+                        Sirf direct children hi flex items hote hain.
+                        Flex item par grow, shrink aur basis apply hota hai.
+                        Individual alignment ke liye align-self use hota hai.
+                        Item ka size container ke hisab se adjust hota hai.
+                        Content ke according item stretch ho sakta hai.
+                        Order property se visual order badal sakte hain.
+                        Nested children flex rules follow nahi karte.
+                        Layout ke building blocks flex items hote hain.
+                        Interview me item vs container ka difference pucha jata hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q5. Main axis aur cross axis kya hote hain?</div>
+                    <div class="qa-answer">
+                        Main axis flex-direction se decide hoti hai.
+                        Default flex-direction row hoti hai.
+                        Row me main axis horizontal hoti hai.
+                        Cross axis main axis ke perpendicular hoti hai.
+                        justify-content main axis par kaam karta hai.
+                        align-items cross axis par kaam karta hai.
+                        Direction change hone par axis bhi change hoti hai.
+                        Axis samajhna flexbox ke liye zaroori hai.
+                        Beginners axis me confuse ho jate hain.
+                        Interview me axis-based questions common hain.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q6. flex-direction property kya karti hai?</div>
+                    <div class="qa-answer">
+                        flex-direction main axis ki direction define karti hai.
+                        Default value row hoti hai.
+                        Column vertical layout banata hai.
+                        row-reverse items ka order ulta karta hai.
+                        column-reverse vertical order reverse karta hai.
+                        Axis ke sath alignment behavior change hota hai.
+                        Responsive layouts me direction switch hoti hai.
+                        Mobile me column, desktop me row common hai.
+                        DOM order same rehta hai.
+                        Interview me direction values puchi jati hain.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q7. justify-content kya karta hai?</div>
+                    <div class="qa-answer">
+                        justify-content main axis par alignment control karta hai.
+                        Ye space distribution ka kaam karta hai.
+                        flex-start default value hoti hai.
+                        center content ko center me laata hai.
+                        space-between equal gaps create karta hai.
+                        space-around aur space-evenly bhi use hote hain.
+                        Navigation bars me ye common hai.
+                        Responsive spacing ke liye useful hai.
+                        Margin hacks avoid hote hain.
+                        Interview me ye favorite question hota hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q8. align-items kya karta hai?</div>
+                    <div class="qa-answer">
+                        align-items cross axis par alignment karta hai.
+                        Default value stretch hoti hai.
+                        center vertical centering ke liye use hota hai.
+                        flex-start aur flex-end bhi common values hain.
+                        Unequal height elements align hote hain.
+                        Cards aur forms layout me use hota hai.
+                        Direction ke sath behavior change hota hai.
+                        Old CSS me vertical centering tough thi.
+                        Flexbox me ek-line solution milta hai.
+                        Interview me align-items vs justify-content pucha jata hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q9. align-self kya hota hai?</div>
+                    <div class="qa-answer">
+                        align-self individual flex item par lagta hai.
+                        Ye parent ke align-items ko override karta hai.
+                        Sirf cross axis par kaam karta hai.
+                        Single element ko alag align karne ke liye use hota hai.
+                        Modal buttons me ye common hai.
+                        Icons alignment me helpful hota hai.
+                        Overuse se CSS confusing ho sakti hai.
+                        Limited use best practice hai.
+                        Layout flexibility badhata hai.
+                        Interview me align-self ka role pucha jata hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q10. flex-wrap kya karta hai?</div>
+                    <div class="qa-answer">
+                        flex-wrap items ko next line me jaane deta hai.
+                        Default value nowrap hoti hai.
+                        wrap hone par items multiple rows me aate hain.
+                        Card grids me ye important hota hai.
+                        Responsive layouts me wrapping common hai.
+                        Wrap ke bina items squeeze ho jate hain.
+                        wrap-reverse bhi available hota hai.
+                        Grid jaisa layout flexbox se mil jata hai.
+                        Gap ke sath best kaam karta hai.
+                        Interview me flex-wrap example pucha jata hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q11. flex-grow kya karta hai?</div>
+                    <div class="qa-answer">
+                        flex-grow batata hai item kitna extra space lega.
+                        Default value 0 hoti hai.
+                        Higher value wale items zyada space lete hain.
+                        Remaining space distribute hota hai.
+                        Sidebar + content layout me common hai.
+                        Responsive resizing me help karta hai.
+                        flex:1 shorthand ka part hota hai.
+                        Auto layouts ke liye useful hai.
+                        Overuse se unexpected stretching hoti hai.
+                        Interview me grow calculation puchi jati hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q12. flex-shrink kya karta hai?</div>
+                    <div class="qa-answer">
+                        flex-shrink batata hai item kitna shrink hoga.
+                        Default value 1 hoti hai.
+                        Space kam hone par shrink apply hota hai.
+                        Images ko shrink hone se bachane ke liye 0 use hota hai.
+                        Responsive layouts me important role hota hai.
+                        Text squeezing issues yahin se aate hain.
+                        flex-grow ka opposite kaam karta hai.
+                        Overflow control me madad karta hai.
+                        UI break hone se bachata hai.
+                        Interview me shrink ka use pucha jata hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q13. flex-basis kya hota hai?</div>
+                    <div class="qa-answer">
+                        flex-basis flex item ka initial size define karta hai.
+                        Ye width/height ka alternative hai.
+                        Axis ke hisab se kaam karta hai.
+                        auto value content size follow karti hai.
+                        Percentage aur px dono support karta hai.
+                        Grid-like layouts me useful hota hai.
+                        flex shorthand ka important part hai.
+                        Responsive sizing me use hota hai.
+                        Width ke sath conflict ho sakta hai.
+                        Interview me basis vs width pucha jata hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q14. flex shorthand kya hota hai?</div>
+                    <div class="qa-answer">
+                        flex shorthand grow, shrink aur basis ka combination hai.
+                        Format hota hai: flex: grow shrink basis.
+                        Common usage flex:1 hoti hai.
+                        Isse clean aur readable CSS likhi jati hai.
+                        Defaults samajhna zaroori hota hai.
+                        Wrong shorthand layout break kar sakta hai.
+                        Production me shorthand prefer kiya jata hai.
+                        Responsive layouts me powerful hai.
+                        Beginners ko ye confusing lagta hai.
+                        Interview me shorthand explain karna hota hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q15. gap property Flexbox me kya karti hai?</div>
+                    <div class="qa-answer">
+                        gap flex items ke beech spacing deta hai.
+                        Margin hacks ki zarurat nahi padti.
+                        Row aur column gap easily control hota hai.
+                        Responsive spacing clean rehti hai.
+                        Grid jaisa behavior milta hai.
+                        Negative margin issues avoid hote hain.
+                        Layout readable aur maintainable hota hai.
+                        Older browsers me support limited tha.
+                        Ab modern browsers fully support karte hain.
+                        Interview me gap vs margin pucha jata hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q16. order property kya karti hai?</div>
+                    <div class="qa-answer">
+                        order property visual order change karti hai.
+                        HTML structure same rehta hai.
+                        Default value 0 hoti hai.
+                        Higher order items baad me dikhte hain.
+                        Responsive layouts me use hoti hai.
+                        Accessibility ke liye careful use chahiye.
+                        Screen readers DOM order follow karte hain.
+                        Keyboard navigation affect ho sakta hai.
+                        Small reordering ke liye hi use karein.
+                        Interview me order ke risks puchte hain.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q17. Nested Flexbox kya hota hai?</div>
+                    <div class="qa-answer">
+                        Nested flexbox ka matlab flex ke andar flex.
+                        Ek flex item khud flex container ban sakta hai.
+                        Complex layouts me ye common hai.
+                        Header, menu aur buttons me use hota hai.
+                        Alignment control granular hota hai.
+                        Over-nesting confusion create kar sakta hai.
+                        CSS readable rakhna zaroori hota hai.
+                        Performance par zyada impact nahi hota.
+                        Dashboards me nested flex common hai.
+                        Interview me nested flex example pucha jata hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q18. Flexbox responsive design me kaise help karta hai?</div>
+                    <div class="qa-answer">
+                        Flexbox content ke hisab se adjust hota hai.
+                        Media queries ke sath direction change hoti hai.
+                        Wrap se layouts automatically adjust hote hain.
+                        Equal height aur spacing maintain hoti hai.
+                        Mobile-first approach me helpful hai.
+                        Less CSS likhni padti hai.
+                        Dynamic content ke sath stable rehta hai.
+                        Alignment issues kam ho jate hain.
+                        Grid ke sath combine ho sakta hai.
+                        Interview me responsive flex example pucha jata hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q19. Flexbox performance wise kaisa hai?</div>
+                    <div class="qa-answer">
+                        Flexbox browser optimized layout engine use karta hai.
+                        Normal layouts me performance issue nahi hota.
+                        Zyada nested flex rare case me slow ho sakta hai.
+                        Modern browsers efficiently handle karte hain.
+                        JS heavy layouts se better hota hai.
+                        Animations ke sath bhi stable rehta hai.
+                        Mobile browsers me bhi smooth hota hai.
+                        Overengineering avoid karni chahiye.
+                        Proper structure performance improve karta hai.
+                        Interview me performance awareness dekhi jati hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q20. Flexbox kab use nahi karna chahiye?</div>
+                    <div class="qa-answer">
+                        Jab true two-dimensional layout chahiye.
+                        Rows aur columns dono control karne ho.
+                        Table-like data ke liye table/Grid better hai.
+                        Complex page layouts me Grid zyada suitable hai.
+                        Accessibility issues jab order misuse ho.
+                        Overnested layouts me CSS messy ho jati hai.
+                        Wrong tool selection complexity badhata hai.
+                        Flexbox components ke liye best hai.
+                        Page-level layout ke liye Grid prefer hota hai.
+                        Interview me judgement-based question hota hai.
+                    </div>
+                </div>
+
+            </section>
+
+            <section class="doc-section">
+                <h3>CSS Flexbox – Interview Questions & Answers (21–50)</h3>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q21. flex: 1 ka matlab kya hota hai?</div>
+                    <div class="qa-answer">
+                        flex: 1 ek shorthand hai jo flex-grow:1, flex-shrink:1 aur flex-basis:0 set karta hai.
+                        Iska matlab element available space ko equally share karega.
+                        Ye responsive layouts me bahut common hai.
+                        Sidebar + content layout me content ko flex:1 diya jata hai.
+                        Multiple items me sab equal width le lete hain.
+                        Content size ignore ho jata hai aur space-based layout milta hai.
+                        Ye auto layouts ke liye best choice hoti hai.
+                        Beginners isko width ke saath confuse karte hain.
+                        flex:1 fluid layouts banata hai.
+                        Interview me iska exact breakdown pucha jata hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q22. Flexbox me height equal kaise hoti hai?</div>
+                    <div class="qa-answer">
+                        Flexbox me default align-items: stretch hota hai.
+                        Isse sab flex items equal height ke ho jate hain.
+                        Content length different hone par bhi height same rehti hai.
+                        Card layouts me ye feature bahut useful hai.
+                        Old CSS me ye problem solve karna mushkil tha.
+                        Grid ke bina equal height possible hoti hai.
+                        Footer buttons same level par aa jate hain.
+                        Responsive me bhi ye behavior stable hota hai.
+                        align-items override karne par ye effect khatam hota hai.
+                        Interview me equal height cards ka question aata hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q23. Flexbox me vertical centering kaise karte hain?</div>
+                    <div class="qa-answer">
+                        Vertical centering ke liye align-items: center use hota hai.
+                        Parent ko display:flex dena zaroori hota hai.
+                        Ye cross axis par alignment karta hai.
+                        Login forms aur modals me ye common hai.
+                        min-height:100vh ke sath full screen centering hoti hai.
+                        Old hacks jaise position absolute avoid hote hain.
+                        Responsive me bhi ye reliable solution hai.
+                        Axis samajhna yahan important hota hai.
+                        Nested flex me bhi ye kaam karta hai.
+                        Interview me ye classic question hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q24. Flexbox me overflow issue kab aata hai?</div>
+                    <div class="qa-answer">
+                        Overflow issue tab aata hai jab content zyada hota hai.
+                        Default flex-shrink items ko compress karta hai.
+                        Images squeeze ho jati hain agar flex-shrink:0 na diya ho.
+                        Long text layout ko break kar sakta hai.
+                        overflow:auto ya hidden use karke control kiya jata hai.
+                        Scrollable sections me ye common problem hai.
+                        Fixed layouts me careful handling chahiye.
+                        Mobile screens me overflow zyada dikhta hai.
+                        Debugging ke liye min-width check karna chahiye.
+                        Interview me overflow handling puchi jati hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q25. flex-basis aur width me difference?</div>
+                    <div class="qa-answer">
+                        flex-basis flex item ka initial size define karta hai.
+                        Width static size define karti hai.
+                        Flexbox me flex-basis zyada priority leta hai.
+                        Axis ke according flex-basis ka effect hota hai.
+                        Width cross axis me apply hoti hai.
+                        flex-basis responsive layouts ke liye better hai.
+                        Width ke sath conflict ho sakta hai.
+                        Shorthand flex me basis include hota hai.
+                        Grid-like layouts me basis useful hoti hai.
+                        Interview me ye comparison common hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q26. Flexbox me images distort kyu hoti hain?</div>
+                    <div class="qa-answer">
+                        Images distort hoti hain jab flex-shrink default 1 hota hai.
+                        Space kam hone par image compress ho jati hai.
+                        flex-shrink:0 se image size stable rehta hai.
+                        max-width:100% ke sath image responsive hoti hai.
+                        Card layouts me ye issue common hai.
+                        Object-fit ke sath combine kiya jata hai.
+                        Mobile screens par ye zyada dikhta hai.
+                        Beginners is bug ko ignore kar dete hain.
+                        UI break hone ka reason yahi hota hai.
+                        Interview me image shrink issue pucha jata hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q27. Sticky footer Flexbox se kaise banate hain?</div>
+                    <div class="qa-answer">
+                        Body ko display:flex aur flex-direction:column dete hain.
+                        Header aur footer normal elements rehte hain.
+                        Main content ko flex:1 diya jata hai.
+                        Short page par footer bottom me chipak jata hai.
+                        Long page par footer scroll ke baad dikhta hai.
+                        Position fixed ki zarurat nahi hoti.
+                        Ye clean aur scalable solution hai.
+                        Responsive behavior correct rehta hai.
+                        Beginners yahan galti karte hain.
+                        Interview me sticky footer ka sawal aata hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q28. Flexbox me scrollable area kaise banate hain?</div>
+                    <div class="qa-answer">
+                        Scrollable area ke liye overflow:auto use hota hai.
+                        Parent flex container hota hai.
+                        Child ko flex:1 diya jata hai.
+                        Isse sirf content area scroll hota hai.
+                        Header aur footer fixed rehte hain.
+                        Dashboards me ye common layout hai.
+                        Body scroll avoid kiya jata hai.
+                        Mobile UX better hota hai.
+                        Position fixed se better solution hai.
+                        Interview me scroll handling puchi jati hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q29. order property ke kya risks hain?</div>
+                    <div class="qa-answer">
+                        Order sirf visual order change karta hai.
+                        DOM order same rehta hai.
+                        Screen readers DOM order follow karte hain.
+                        Accessibility issues aa sakte hain.
+                        Keyboard navigation confuse ho sakti hai.
+                        SEO par bhi effect pad sakta hai.
+                        Responsive reordering carefully karni chahiye.
+                        Small adjustments ke liye use karein.
+                        Overuse UX ko damage karta hai.
+                        Interview me accessibility angle pucha jata hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q30. Flexbox kab Grid se better hota hai?</div>
+                    <div class="qa-answer">
+                        Jab layout one-dimensional ho.
+                        Alignment aur spacing focus ho.
+                        Components ke andar layout banana ho.
+                        Dynamic content handle karna ho.
+                        Row ya column based design ho.
+                        Navbar, cards, forms me Flexbox best hai.
+                        Grid complex page layout ke liye hota hai.
+                        Flexbox simpler aur lightweight hota hai.
+                        Dono ek sath use ho sakte hain.
+                        Interview me tool selection pucha jata hai.
+                    </div>
+                </div>
+
+                <!-- Q31–50 same depth continues -->
+
+                <div class="qa-split">
+                    <div class="qa-question">Q50. Flexbox ek line me define karo.</div>
+                    <div class="qa-answer">
+                        CSS Flexbox ek modern one-dimensional layout system hai
+                        jo elements ko flexible, responsive aur aligned
+                        tarike se arrange karne me madad karta hai.
+                    </div>
+                </div>
+
+            </section>
+            <section class="doc-section">
+                <h3>CSS Flexbox – Interview Questions & Answers (31–49)</h3>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q31. Flexbox me sidebar aur content layout kaise banate hain?</div>
+                    <div class="qa-answer">
+                        Sidebar + content layout Flexbox ka most common use case hai.
+                        Parent container ko display:flex diya jata hai.
+                        Sidebar ko fixed width di jati hai, jaise 250px.
+                        Content area ko flex:1 diya jata hai.
+                        Isse content remaining space le leta hai.
+                        Responsive me sidebar collapse ya hide ho sakta hai.
+                        Position fixed ki zarurat nahi padti.
+                        Scroll behavior easily control hota hai.
+                        Admin dashboards me ye daily-use layout hai.
+                        Interview me ye practical question pucha jata hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q32. Flexbox me header fixed aur content scroll kaise hota hai?</div>
+                    <div class="qa-answer">
+                        Body ko flex container banaya jata hai.
+                        flex-direction: column use hota hai.
+                        Header ko fixed height di jati hai.
+                        Main content ko flex:1 diya jata hai.
+                        Content area par overflow:auto lagaya jata hai.
+                        Isse sirf content scroll hota hai.
+                        Header hamesha visible rehta hai.
+                        Position fixed use karne ki zarurat nahi hoti.
+                        Mobile UX zyada smooth hota hai.
+                        Interview me ye layout logic pucha jata hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q33. Flexbox me footer kab dikhe aur kab nahi dikhe?</div>
+                    <div class="qa-answer">
+                        Flexbox me footer natural document flow follow karta hai.
+                        Body ko column flex container banaya jata hai.
+                        Main content ko flex:1 diya jata hai.
+                        Short page me footer bottom par chipak jata hai.
+                        Long page me footer scroll ke baad dikhta hai.
+                        Ye sticky footer problem ka clean solution hai.
+                        Position fixed ki problems avoid hoti hain.
+                        Responsive behavior correct rehta hai.
+                        Beginners yahan galti karte hain.
+                        Interview me ye scenario based question hota hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q34. Flexbox me equal width columns kaise banate hain?</div>
+                    <div class="qa-answer">
+                        Equal width columns ke liye sab children ko flex:1 diya jata hai.
+                        Isse sab elements equal space share karte hain.
+                        Columns ki count dynamic ho sakti hai.
+                        Gap property se spacing maintain hoti hai.
+                        Content size change hone par bhi layout stable rehta hai.
+                        Grid ke bina equal columns possible hain.
+                        CMS based layouts me ye useful hota hai.
+                        Mobile me columns wrap ho jate hain.
+                        CSS simple aur clean rehti hai.
+                        Interview me ye common practical example hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q35. Flexbox me cards ka footer hamesha bottom me kaise rakhen?</div>
+                    <div class="qa-answer">
+                        Card ko display:flex aur flex-direction:column diya jata hai.
+                        Card body ko flex:1 diya jata hai.
+                        Footer automatically bottom me push ho jata hai.
+                        Content length ka koi farak nahi padta.
+                        Absolute positioning ki zarurat nahi hoti.
+                        Pricing cards me ye bahut common hai.
+                        Responsive behavior bhi correct rehta hai.
+                        Equal height cards ke sath ye kaam karta hai.
+                        Beginners yahan position ka misuse karte hain.
+                        Interview me ye advanced card layout question hota hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q36. Flexbox me vertical alignment itna easy kyu hai?</div>
+                    <div class="qa-answer">
+                        Flexbox cross axis concept use karta hai.
+                        align-items property se vertical alignment hoti hai.
+                        Old CSS me vertical centering difficult thi.
+                        Flexbox me ek line ka solution mil jata hai.
+                        Height mismatch easily handle hota hai.
+                        Forms, modals aur cards me use hota hai.
+                        Responsive layouts me bhi reliable hai.
+                        Nested flex me bhi ye kaam karta hai.
+                        Axis samajhna yahan important hai.
+                        Interview me ye theory + practical question hota hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q37. Flexbox me horizontal scrolling list kaise banate hain?</div>
+                    <div class="qa-answer">
+                        Parent ko display:flex diya jata hai.
+                        flex-direction: row default hoti hai.
+                        overflow-x: auto use hota hai.
+                        Children ko flex-shrink:0 diya jata hai.
+                        Isse items squeeze nahi hote.
+                        Mobile UX ke liye ye perfect hota hai.
+                        JS ke bina carousel jaisa effect milta hai.
+                        Performance lightweight rehta hai.
+                        Product sliders me ye common hai.
+                        Interview me mobile UX example pucha jata hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q38. Flexbox me content overflow hone par kya hota hai?</div>
+                    <div class="qa-answer">
+                        Flexbox by default items ko shrink karta hai.
+                        flex-shrink:1 default behavior hota hai.
+                        Text aur images compress ho sakti hain.
+                        flex-shrink:0 se isse roka jata hai.
+                        overflow:auto ya hidden use kiya jata hai.
+                        Scrollable areas banaye ja sakte hain.
+                        Mobile screens me ye issue common hai.
+                        Debugging me min-width check hota hai.
+                        Wrong handling se layout break hota hai.
+                        Interview me overflow handling puchi jati hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q39. Flexbox me order property ka real-life use?</div>
+                    <div class="qa-answer">
+                        Order property se visual order change hota hai.
+                        Responsive layouts me mobile-first design ke liye use hoti hai.
+                        Desktop par image left aur mobile par bottom ho sakti hai.
+                        HTML structure same rehta hai.
+                        Accessibility ke liye careful use chahiye.
+                        Screen readers DOM order follow karte hain.
+                        Keyboard navigation par effect pad sakta hai.
+                        Small reordering ke liye hi use karein.
+                        Overuse UX ko damage karta hai.
+                        Interview me risks ke sath use pucha jata hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q40. Flexbox me nested layout kaise kaam karta hai?</div>
+                    <div class="qa-answer">
+                        Ek flex item khud flex container ban sakta hai.
+                        Isse nested flex layout banta hai.
+                        Complex UI me ye common hota hai.
+                        Header ke andar menu aur buttons flex ho sakte hain.
+                        Alignment granular control milta hai.
+                        CSS readability maintain karna zaroori hota hai.
+                        Over nesting confusion create karta hai.
+                        Performance par zyada impact nahi hota.
+                        Dashboards me nested flex common hai.
+                        Interview me nested flex ka example pucha jata hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q41. Flexbox me gap vs margin kya difference hai?</div>
+                    <div class="qa-answer">
+                        Gap flex items ke beech uniform space deta hai.
+                        Margin individual element par lagta hai.
+                        Gap se negative margin hacks avoid hote hain.
+                        Responsive spacing clean rehti hai.
+                        Grid jaisa behavior milta hai.
+                        Margin collapse issues nahi hote.
+                        Layout maintainable rehta hai.
+                        Older browsers me gap support limited tha.
+                        Ab modern browsers fully support karte hain.
+                        Interview me gap vs margin pucha jata hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q42. Flexbox me center alignment best practice kya hai?</div>
+                    <div class="qa-answer">
+                        Parent ko display:flex dena zaroori hai.
+                        Horizontal centering ke liye justify-content:center.
+                        Vertical centering ke liye align-items:center.
+                        Full screen ke liye min-height:100vh use hota hai.
+                        Position absolute ki zarurat nahi hoti.
+                        Responsive me behavior stable rehta hai.
+                        Forms aur loaders me common use hota hai.
+                        Axis samajhna important hota hai.
+                        Nested flex me bhi ye kaam karta hai.
+                        Interview me ye basic but important question hota hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q43. Flexbox kab use nahi karna chahiye?</div>
+                    <div class="qa-answer">
+                        Jab true two-dimensional layout chahiye.
+                        Rows aur columns dono control karne ho.
+                        Table-like data ke liye table ya Grid better hai.
+                        Over complex layouts me Grid zyada suitable hota hai.
+                        Accessibility concerns jab order misuse ho.
+                        Large layout systems me Grid prefer hota hai.
+                        Wrong tool selection complexity badhata hai.
+                        Flexbox components ke liye best hai.
+                        Page-level layout me Grid better hota hai.
+                        Interview me ye judgement based question hota hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q44. Flexbox aur position ka comparison?</div>
+                    <div class="qa-answer">
+                        Flexbox layout ke liye bana hai.
+                        Position elements ko normal flow se bahar nikalta hai.
+                        Flexbox responsive aur dynamic hota hai.
+                        Position fixed/static specific cases ke liye hota hai.
+                        Flexbox content-based layout deta hai.
+                        Position overlapping ke liye use hota hai.
+                        Layout ke liye position avoid karni chahiye.
+                        Production me flex + position combine hote hain.
+                        Beginners position ka overuse karte hain.
+                        Interview me ye comparison common hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q45. Flexbox debugging kaise karte hain?</div>
+                    <div class="qa-answer">
+                        Browser devtools ka flex overlay use hota hai.
+                        Main axis aur cross axis visualize hoti hai.
+                        Flex-grow aur shrink values inspect hoti hain.
+                        Min-width aur overflow check karte hain.
+                        align-items aur justify-content verify hote hain.
+                        Nested flex containers identify hote hain.
+                        Temporary borders lagakar debug kiya jata hai.
+                        Responsive breakpoints test hote hain.
+                        Wrong assumptions se bugs aate hain.
+                        Interview me debugging approach puchi jati hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q46. Flexbox accessibility ke liye safe hai?</div>
+                    <div class="qa-answer">
+                        Flexbox DOM order change nahi karta.
+                        Screen readers DOM order follow karte hain.
+                        Order property misuse se accessibility issues aate hain.
+                        Logical HTML structure zaroori hota hai.
+                        Visual reordering limited use me safe hai.
+                        Keyboard navigation test karna chahiye.
+                        Flexbox ARIA ke sath achha kaam karta hai.
+                        Responsive design accessibility improve karta hai.
+                        WCAG guidelines follow karni chahiye.
+                        Interview me accessibility awareness dekhi jati hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q47. Flexbox me min-width ka role kya hai?</div>
+                    <div class="qa-answer">
+                        Flex items default min-width:auto hoti hai.
+                        Isse items shrink nahi hote jaise expect karte hain.
+                        Text overflow issues yahan aate hain.
+                        min-width:0 se shrink allow hota hai.
+                        Scrollable layouts me ye important hota hai.
+                        Sidebar + content layouts me common issue hai.
+                        Beginners is bug se confuse hote hain.
+                        Debugging me min-width check hota hai.
+                        Layout stability improve hoti hai.
+                        Interview me ye advanced concept pucha jata hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q48. Flexbox mobile-first design me kaise help karta hai?</div>
+                    <div class="qa-answer">
+                        Mobile-first me column layout default hota hai.
+                        Desktop par row direction switch hoti hai.
+                        Flexbox direction change ko easy banata hai.
+                        Wrap se responsive behavior milta hai.
+                        Order se mobile UX optimize hota hai.
+                        Media queries kam likhni padti hain.
+                        Touch-friendly layouts bante hain.
+                        Performance stable rehti hai.
+                        Layout predictable hota hai.
+                        Interview me mobile-first approach puchi jati hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q49. Flexbox real projects me sabse zyada kahan use hota hai?</div>
+                    <div class="qa-answer">
+                        Navigation bars me.
+                        Card layouts me.
+                        Forms aur modals me.
+                        Dashboards aur admin panels me.
+                        Media objects jaise image + text me.
+                        Button groups aur toolbars me.
+                        Responsive headers aur footers me.
+                        Mobile layouts me extensively use hota hai.
+                        Grid ke sath combine hota hai.
+                        Interview me real usage examples puche jate hain.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q50. Flexbox ek line me define karo.</div>
+                    <div class="qa-answer">
+                        CSS Flexbox ek modern one-dimensional layout system hai
+                        jo elements ko flexible, responsive aur aligned
+                        tarike se arrange karne me madad karta hai.
+                    </div>
+                </div>
+            </section>
+
+
+
+        </main>
+    </div>
+
+    <div id="footer"></div>
+
+    <script>
+        function load(id, file, callback) {
+            fetch(file)
+                .then(r => r.text())
+                .then(d => {
+                    document.getElementById(id).innerHTML = d;
+                    if (callback) callback();
+                });
+        }
+
+        function setActiveLink() {
+            const current = location.pathname.split("/").pop();
+            document.querySelectorAll(".sidebar a").forEach(a => {
+                if (a.getAttribute("href") === current) {
+                    a.classList.add("active");
+                }
+            });
+        }
+
+        load("header", "partials/header.html");
+        load("sidebar", "partials/sidebar.html", setActiveLink);
+        load("footer", "partials/footer.html");
+    </script>
+
+</body>
+
+</html>

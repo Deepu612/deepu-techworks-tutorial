@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>HTML Basics – Tags & Properties | Deepu Techworks</title>
+    <link rel="stylesheet" href="assets/common.css">
+</head>
+
+<body>
+
+    <div id="header"></div>
+
+    <div class="layout">
+        <div id="sidebar"></div>
+
+        <main class="content">
+            <section class="doc-section">
+                <h3>CSS Grid – 50 Important Properties (Detailed Guide)</h3>
+
+                <!-- GRID BASICS -->
+                <div class="split-box">
+                    <div class="split-left">display: grid</div>
+                    <div class="split-right">
+                        Grid layout activate karta hai.
+                        Element grid container ban jata hai.
+                        Iske direct children grid items ban jaate hain.
+                        Rows aur columns define karne ka base hai.
+                        Modern layouts ke liye primary entry point hai.
+                    </div>
+                </div>
+
+                <div class="split-box">
+                    <div class="split-left">display: inline-grid</div>
+                    <div class="split-right">
+                        Grid container inline behave karta hai.
+                        Content ke size ke according width leta hai.
+                        Buttons aur small components me use hota hai.
+                        Block space full width nahi leta.
+                        Rare but useful property hai.
+                    </div>
+                </div>
+
+                <!-- COLUMNS -->
+                <div class="split-box">
+                    <div class="split-left">grid-template-columns</div>
+                    <div class="split-right">
+                        Columns ka structure define karta hai.
+                        fr, px, %, auto sab support karta hai.
+                        Page layout ka backbone hota hai.
+                        Responsive design me major role hota hai.
+                        Sidebar + content layout isi se banta hai.
+                    </div>
+                </div>
+
+                <div class="split-box">
+                    <div class="split-left">grid-template-rows</div>
+                    <div class="split-right">
+                        Rows ka height structure set karta hai.
+                        Header, content, footer rows define hoti hain.
+                        Auto height content ke hisab se adjust hoti hai.
+                        Fixed aur flexible dono layouts possible hain.
+                        Vertical page layout me important hai.
+                    </div>
+                </div>
+
+                <div class="split-box">
+                    <div class="split-left">grid-template-areas</div>
+                    <div class="split-right">
+                        Layout ko names ke through define karta hai.
+                        Readable aur maintainable grid banata hai.
+                        Header, sidebar, footer clearly define ho jate hain.
+                        Responsive layout banana easy hota hai.
+                        Interview favorite semantic grid feature hai.
+                    </div>
+                </div>
+
+                <!-- GAP -->
+                <div class="split-box">
+                    <div class="split-left">gap</div>
+                    <div class="split-right">
+                        Rows aur columns ke beech spacing deta hai.
+                        Margin hacks ki zarurat nahi hoti.
+                        Clean aur predictable spacing milti hai.
+                        Flexbox aur Grid dono me kaam karta hai.
+                        Modern CSS ka best feature hai.
+                    </div>
+                </div>
+
+                <div class="split-box">
+                    <div class="split-left">row-gap</div>
+                    <div class="split-right">
+                        Sirf rows ke beech gap control karta hai.
+                        Vertical spacing ke liye use hota hai.
+                        Grid readability improve karta hai.
+                        Separate row control deta hai.
+                        Responsive spacing me helpful hai.
+                    </div>
+                </div>
+
+                <div class="split-box">
+                    <div class="split-left">column-gap</div>
+                    <div class="split-right">
+                        Sirf columns ke beech gap control karta hai.
+                        Horizontal spacing manage hoti hai.
+                        Card grids me common hai.
+                        Layout consistent rehta hai.
+                        Margin se better approach hai.
+                    </div>
+                </div>
+
+                <!-- AUTO -->
+                <div class="split-box">
+                    <div class="split-left">grid-auto-rows</div>
+                    <div class="split-right">
+                        Automatically created rows ka size set karta hai.
+                        Unknown content ke liye useful hai.
+                        Dynamic layouts me kaam aata hai.
+                        Masonry style layout me use hota hai.
+                        Overflow issues reduce karta hai.
+                    </div>
+                </div>
+
+                <div class="split-box">
+                    <div class="split-left">grid-auto-columns</div>
+                    <div class="split-right">
+                        Automatically generated columns ka size set karta hai.
+                        Horizontal overflow layouts me use hota hai.
+                        Auto placement ke sath kaam karta hai.
+                        Rare but powerful feature hai.
+                        Grid behavior predictable hota hai.
+                    </div>
+                </div>
+
+                <div class="split-box">
+                    <div class="split-left">grid-auto-flow</div>
+                    <div class="split-right">
+                        Items ka placement direction decide karta hai.
+                        Row default behavior hota hai.
+                        Column flow bhi possible hai.
+                        Dense value gaps fill karta hai.
+                        Masonry-like effect milta hai.
+                    </div>
+                </div>
+
+                <!-- ALIGNMENT -->
+                <div class="split-box">
+                    <div class="split-left">justify-items</div>
+                    <div class="split-right">
+                        Grid items ko horizontally align karta hai.
+                        Cell ke andar alignment hoti hai.
+                        Default stretch hota hai.
+                        Center, start, end supported hain.
+                        UI alignment ke liye important hai.
+                    </div>
+                </div>
+
+                <div class="split-box">
+                    <div class="split-left">align-items</div>
+                    <div class="split-right">
+                        Grid items ko vertically align karta hai.
+                        Cell ke andar content adjust hota hai.
+                        Equal height issue solve karta hai.
+                        Cards aur media layouts me common hai.
+                        Flexbox jaisa behavior deta hai.
+                    </div>
+                </div>
+
+                <div class="split-box">
+                    <div class="split-left">place-items</div>
+                    <div class="split-right">
+                        align-items + justify-items shorthand hai.
+                        Ek line me alignment set hoti hai.
+                        Clean aur readable CSS milti hai.
+                        Rapid UI prototyping me helpful hai.
+                        Interview me shorthand pucha jata hai.
+                    </div>
+                </div>
+
+                <!-- CONTENT ALIGNMENT -->
+                <div class="split-box">
+                    <div class="split-left">justify-content</div>
+                    <div class="split-right">
+                        Grid tracks ko horizontally align karta hai.
+                        Extra space distribution hoti hai.
+                        Centered grid layouts bante hain.
+                        Page width kam hone par useful hai.
+                        Space-between jaisa behavior deta hai.
+                    </div>
+                </div>
+
+                <div class="split-box">
+                    <div class="split-left">align-content</div>
+                    <div class="split-right">
+                        Grid tracks ko vertically align karta hai.
+                        Extra height distribution control hota hai.
+                        Multi-row layouts me effective hai.
+                        Header-footer spacing me helpful hai.
+                        Single row me kaam nahi karta.
+                    </div>
+                </div>
+
+                <div class="split-box">
+                    <div class="split-left">place-content</div>
+                    <div class="split-right">
+                        justify-content + align-content shorthand hai.
+                        Grid container alignment ek saath control hoti hai.
+                        Complex layouts me CSS short ho jati hai.
+                        Responsive designs me helpful hai.
+                        Interview shorthand knowledge check hoti hai.
+                    </div>
+                </div>
+
+                <!-- ITEM CONTROL -->
+                <div class="split-box">
+                    <div class="split-left">grid-column</div>
+                    <div class="split-right">
+                        Item ko columns me span karata hai.
+                        Sidebar + main content banane me use hota hai.
+                        start / end define karta hai.
+                        Layout flexibility badhata hai.
+                        Grid ka core power feature hai.
+                    </div>
+                </div>
+
+                <div class="split-box">
+                    <div class="split-left">grid-row</div>
+                    <div class="split-right">
+                        Item ko rows me span karata hai.
+                        Header, footer placement me useful hai.
+                        Vertical control deta hai.
+                        Overlapping layouts possible hote hain.
+                        Visual hierarchy banata hai.
+                    </div>
+                </div>
+
+                <div class="split-box">
+                    <div class="split-left">grid-column-start</div>
+                    <div class="split-right">
+                        Column start line define karta hai.
+                        Precise placement milti hai.
+                        Manual layouts ke liye useful hai.
+                        Named lines ke sath kaam karta hai.
+                        Advanced grid control deta hai.
+                    </div>
+                </div>
+
+                <div class="split-box">
+                    <div class="split-left">grid-column-end</div>
+                    <div class="split-right">
+                        Column end line define karta hai.
+                        Span aur end positioning possible hai.
+                        Responsive layouts me flexible hota hai.
+                        Overlapping se bachne me help karta hai.
+                        Layout readable rehta hai.
+                    </div>
+                </div>
+
+                <div class="split-box">
+                    <div class="split-left">grid-row-start</div>
+                    <div class="split-right">
+                        Row start position set karta hai.
+                        Vertical layout control deta hai.
+                        Header-body-footer placement easy hoti hai.
+                        Line numbers ya names use hote hain.
+                        Advanced grid design ka base hai.
+                    </div>
+                </div>
+
+                <div class="split-box">
+                    <div class="split-left">grid-row-end</div>
+                    <div class="split-right">
+                        Row end line define karta hai.
+                        Height spanning control hota hai.
+                        Hero sections ke liye useful hai.
+                        Multi-row components banane me help karta hai.
+                        Grid flexibility badhata hai.
+                    </div>
+                </div>
+
+                <div class="split-box">
+                    <div class="split-left">grid-area</div>
+                    <div class="split-right">
+                        grid-row + grid-column shorthand hai.
+                        Named areas assign kar sakte hain.
+                        Code readability improve hoti hai.
+                        Layout semantic aur clear hota hai.
+                        Interview me favorite property hai.
+                    </div>
+                </div>
+
+            </section>
+
+            <section class="doc-section">
+                <h3>CSS Grid – Properties (26–50)</h3>
+
+                <div class="split-box">
+                    <div class="split-left">grid-template</div>
+                    <div class="split-right">
+                        Ye shorthand property hai grid-template-rows,
+                        grid-template-columns aur grid-template-areas ke liye.
+                        Ek hi line me pura grid define ho jata hai.
+                        Code readable aur short ho jata hai.
+                        Complex layouts ke liye useful hai.
+                        Interview me shorthand knowledge check hoti hai.
+                    </div>
+                </div>
+
+                <div class="split-box">
+                    <div class="split-left">grid</div>
+                    <div class="split-right">
+                        Ye sabse powerful shorthand hai Grid ka.
+                        Template + auto rows/columns sab ek sath set karta hai.
+                        Rarely use hota hai but advanced layouts me kaam aata hai.
+                        Beginners ke liye confusing hota hai.
+                        Senior level interview me pucha jata hai.
+                    </div>
+                </div>
+
+                <div class="split-box">
+                    <div class="split-left">justify-self</div>
+                    <div class="split-right">
+                        Individual grid item ko horizontally align karta hai.
+                        Parent ke justify-items ko override karta hai.
+                        start, center, end, stretch values support karta hai.
+                        Card ke andar button align karne me useful hai.
+                        Flexbox ke align-self jaisa kaam karta hai.
+                    </div>
+                </div>
+
+                <div class="split-box">
+                    <div class="split-left">align-self</div>
+                    <div class="split-right">
+                        Individual grid item ko vertically align karta hai.
+                        Cell ke andar content placement control hoti hai.
+                        Default stretch hota hai.
+                        Icons aur images alignment me helpful hai.
+                        Grid + Flex ke common concepts me se ek hai.
+                    </div>
+                </div>
+
+                <div class="split-box">
+                    <div class="split-left">place-self</div>
+                    <div class="split-right">
+                        justify-self aur align-self ka shorthand hai.
+                        Ek line me horizontal + vertical alignment ho jati hai.
+                        CSS clean aur readable banata hai.
+                        UI components me fast alignment ke liye best hai.
+                        Interview me shorthand ka example pucha jata hai.
+                    </div>
+                </div>
+
+                <div class="split-box">
+                    <div class="split-left">minmax()</div>
+                    <div class="split-right">
+                        Track ka minimum aur maximum size define karta hai.
+                        Responsive grids ka foundation hai.
+                        Columns ko flexible banata hai.
+                        Overflow issues kam karta hai.
+                        Auto-fit / auto-fill ke sath zyada use hota hai.
+                    </div>
+                </div>
+
+                <div class="split-box">
+                    <div class="split-left">repeat()</div>
+                    <div class="split-right">
+                        Repetitive columns/rows ko short syntax me define karta hai.
+                        CSS code duplication kam karta hai.
+                        Dynamic grids ke liye useful hai.
+                        Responsive layouts me common hai.
+                        Interview me repeat + fr combo pucha jata hai.
+                    </div>
+                </div>
+
+                <div class="split-box">
+                    <div class="split-left">auto-fit</div>
+                    <div class="split-right">
+                        Available space ke hisab se columns fit karta hai.
+                        Empty columns collapse ho jate hain.
+                        Responsive card grids ke liye best hai.
+                        Media query kam lagti hai.
+                        Beginners ke liye thoda tricky concept hai.
+                    </div>
+                </div>
+
+                <div class="split-box">
+                    <div class="split-left">auto-fill</div>
+                    <div class="split-right">
+                        Available columns ko preserve karta hai.
+                        Empty tracks maintain rehte hain.
+                        auto-fit se thoda different behavior hota hai.
+                        Skeleton layouts me useful hai.
+                        Interview me auto-fit vs auto-fill pucha jata hai.
+                    </div>
+                </div>
+
+                <div class="split-box">
+                    <div class="split-left">subgrid</div>
+                    <div class="split-right">
+                        Child grid parent ke grid tracks inherit karta hai.
+                        Nested layouts ke liye powerful feature hai.
+                        Firefox me pehle aaya tha.
+                        Complex UI systems me use hota hai.
+                        Advanced CSS Grid concept mana jata hai.
+                    </div>
+                </div>
+
+                <div class="split-box">
+                    <div class="split-left">grid-auto-flow: dense</div>
+                    <div class="split-right">
+                        Grid gaps ko automatically fill karta hai.
+                        Masonry jaisa effect deta hai.
+                        Items reorder ho sakte hain visually.
+                        Visual order DOM se alag ho sakta hai.
+                        Accessibility ke liye careful use chahiye.
+                    </div>
+                </div>
+
+                <div class="split-box">
+                    <div class="split-left">grid-column-gap</div>
+                    <div class="split-right">
+                        Columns ke beech gap set karta hai.
+                        Ab gap property se replace ho chuka hai.
+                        Legacy code me abhi bhi mil jata hai.
+                        Horizontal spacing control karta hai.
+                        Interview me old vs new syntax puchte hain.
+                    </div>
+                </div>
+
+                <div class="split-box">
+                    <div class="split-left">grid-row-gap</div>
+                    <div class="split-right">
+                        Rows ke beech spacing set karta hai.
+                        Vertical spacing manage hoti hai.
+                        gap property ka old version hai.
+                        Backward compatibility ke liye jana jata hai.
+                        Modern CSS me kam use hota hai.
+                    </div>
+                </div>
+
+                <div class="split-box">
+                    <div class="split-left">inline-size</div>
+                    <div class="split-right">
+                        Logical width define karta hai.
+                        Writing-mode ke sath kaam karta hai.
+                        Grid items ke size control me useful hai.
+                        Internationalization layouts me helpful hai.
+                        Advanced CSS concept mana jata hai.
+                    </div>
+                </div>
+
+                <div class="split-box">
+                    <div class="split-left">block-size</div>
+                    <div class="split-right">
+                        Logical height define karta hai.
+                        Traditional height ka modern alternative hai.
+                        Vertical grid layouts me use hota hai.
+                        Writing direction ke sath adapt hota hai.
+                        Future-proof CSS approach hai.
+                    </div>
+                </div>
+
+                <div class="split-box">
+                    <div class="split-left">aspect-ratio</div>
+                    <div class="split-right">
+                        Grid items ka width-height ratio maintain karta hai.
+                        Images aur cards ke liye perfect hai.
+                        Padding hacks ki zarurat khatam hoti hai.
+                        Responsive UI banane me help karta hai.
+                        Modern browsers me fully supported hai.
+                    </div>
+                </div>
+
+            </section>
+
+
+        </main>
+    </div>
+
+    <div id="footer"></div>
+
+    <script>
+        function load(id, file, callback) {
+            fetch(file)
+                .then(r => r.text())
+                .then(d => {
+                    document.getElementById(id).innerHTML = d;
+                    if (callback) callback();
+                });
+        }
+
+        function setActiveLink() {
+            const current = location.pathname.split("/").pop();
+            document.querySelectorAll(".sidebar a").forEach(a => {
+                if (a.getAttribute("href") === current) {
+                    a.classList.add("active");
+                }
+            });
+        }
+
+        load("header", "partials/header.html");
+        load("sidebar", "partials/sidebar.html", setActiveLink);
+        load("footer", "partials/footer.html");
+    </script>
+
+</body>
+
+</html>

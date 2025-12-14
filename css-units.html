@@ -1,0 +1,1374 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>HTML Basics – Tags & Properties | Deepu Techworks</title>
+    <link rel="stylesheet" href="assets/common.css">
+</head>
+
+<body>
+
+    <div id="header"></div>
+
+    <div class="layout">
+        <div id="sidebar"></div>
+
+        <!-- ✅ ONLY ONE MAIN -->
+        <main class="content">
+            <h2>Deepu Techworks Tutorial</h2>
+            <section class="doc-section">
+                <h3>CSS Units – 50 Units / Values (Detailed)</h3>
+
+                <!-- ========= ABSOLUTE UNITS (1–6) ========= -->
+                <div class="split-box">
+                    <div class="split-left">px</div>
+                    <div class="split-right">Pixel ek fixed unit hoti hai jo screen ke actual pixel par based hoti hai.
+                        Ye responsive nahi hoti isliye layouts me limited use hota hai. Borders, icons aur small
+                        elements ke liye px useful hoti hai.</div>
+                </div>
+
+                <div class="split-box">
+                    <div class="split-left">cm</div>
+                    <div class="split-right">Centimeter ek physical unit hai jo print layouts ke liye use hoti hai.
+                        Screen par ye device ke DPI par depend karti hai. Mostly print CSS me use hoti hai.</div>
+                </div>
+
+                <div class="split-box">
+                    <div class="split-left">mm</div>
+                    <div class="split-right">Millimeter bhi ek physical unit hai. Ye precise measurements ke liye hoti
+                        hai. Web layouts me rarely use hoti hai, print ke liye zyada suitable hai.</div>
+                </div>
+
+                <div class="split-box">
+                    <div class="split-left">in</div>
+                    <div class="split-right">Inch ek absolute physical unit hai. 1 inch = 96px ke aas-paas maana jata
+                        hai. Mostly print stylesheets me use hoti hai.</div>
+                </div>
+
+                <div class="split-box">
+                    <div class="split-left">pt</div>
+                    <div class="split-right">Point typography based unit hai (1pt = 1/72 inch). Fonts ke liye print
+                        media me use hoti hai. Web layouts me kam prefer ki jati hai.</div>
+                </div>
+
+                <div class="split-box">
+                    <div class="split-left">pc</div>
+                    <div class="split-right">Pica unit print industry se aayi hai. 1pc = 12pt hota hai. Web me rarely
+                        use hoti hai.</div>
+                </div>
+
+                <!-- ========= RELATIVE UNITS (7–14) ========= -->
+                <div class="split-box">
+                    <div class="split-left">%</div>
+                    <div class="split-right">Percentage unit parent element ke size par depend karti hai. Responsive
+                        layouts me bahut useful hoti hai. Height me % tab kaam karti hai jab parent ki height defined
+                        ho.</div>
+                </div>
+
+                <div class="split-box">
+                    <div class="split-left">em</div>
+                    <div class="split-right">em unit parent element ke font-size ke relative hoti hai. Nesting ke sath
+                        value multiply ho sakti hai. Padding aur spacing ke liye kaam aati hai.</div>
+                </div>
+
+                <div class="split-box">
+                    <div class="split-left">rem</div>
+                    <div class="split-right">rem root (html) font-size par depend karti hai. Ye predictable aur
+                        consistent hoti hai. Modern CSS me typography ke liye rem best practice hai.</div>
+                </div>
+
+                <div class="split-box">
+                    <div class="split-left">ex</div>
+                    <div class="split-right">ex font ke x-height par depend karti hai. Ye font-specific hoti hai isliye
+                        inconsistent ho sakti hai. Rarely use hoti hai.</div>
+                </div>
+
+                <div class="split-box">
+                    <div class="split-left">ch</div>
+                    <div class="split-right">ch character width par based unit hoti hai. 1ch roughly “0” character ke
+                        barabar hota hai. Input fields aur text truncation me useful hoti hai.</div>
+                </div>
+
+                <div class="split-box">
+                    <div class="split-left">lh</div>
+                    <div class="split-right">lh current element ke line-height par depend karti hai. Typography based
+                        spacing ke liye use hoti hai. Modern CSS unit hai.</div>
+                </div>
+
+                <div class="split-box">
+                    <div class="split-left">rlh</div>
+                    <div class="split-right">rlh root element ke line-height par depend karti hai. rem jaisa behaviour
+                        karti hai lekin line-height ke liye.</div>
+                </div>
+
+                <div class="split-box">
+                    <div class="split-left">cap</div>
+                    <div class="split-right">cap font ke capital letters ki height par based hoti hai. Advanced
+                        typography control ke liye use hoti hai.</div>
+                </div>
+
+                <!-- ========= VIEWPORT UNITS (15–22) ========= -->
+                <div class="split-box">
+                    <div class="split-left">vw</div>
+                    <div class="split-right">Viewport width ka percentage hota hai. 100vw = full screen width. Hero
+                        sections me common hai.</div>
+                </div>
+
+                <div class="split-box">
+                    <div class="split-left">vh</div>
+                    <div class="split-right">Viewport height ka percentage hota hai. 100vh = full screen height. Mobile
+                        me issues ho sakte hain.</div>
+                </div>
+
+                <div class="split-box">
+                    <div class="split-left">vmin</div>
+                    <div class="split-right">Viewport ke smaller dimension par depend karti hai. Responsive sizing ke
+                        liye safe unit hai.</div>
+                </div>
+
+                <div class="split-box">
+                    <div class="split-left">vmax</div>
+                    <div class="split-right">Viewport ke larger dimension par depend karti hai. Large screens ke liye
+                        useful hoti hai.</div>
+                </div>
+
+                <div class="split-box">
+                    <div class="split-left">svh</div>
+                    <div class="split-right">Small viewport height hoti hai. Mobile browser UI visible hone par safe
+                        height provide karti hai.</div>
+                </div>
+
+                <div class="split-box">
+                    <div class="split-left">lvh</div>
+                    <div class="split-right">Large viewport height hoti hai. Browser UI hide hone par maximum height
+                        deti hai.</div>
+                </div>
+
+                <div class="split-box">
+                    <div class="split-left">dvh</div>
+                    <div class="split-right">Dynamic viewport height hoti hai. Browser UI change hone par auto adjust
+                        hoti hai.</div>
+                </div>
+
+                <div class="split-box">
+                    <div class="split-left">dvw</div>
+                    <div class="split-right">Dynamic viewport width hoti hai. Responsive layouts ke liye modern solution
+                        hai.</div>
+                </div>
+
+                <!-- ========= GRID / CONTAINER (23–26) ========= -->
+                <div class="split-box">
+                    <div class="split-left">fr</div>
+                    <div class="split-right">CSS Grid ka fractional unit hota hai. Available space ko evenly distribute
+                        karta hai. Grid layouts ka backbone hai.</div>
+                </div>
+
+                <div class="split-box">
+                    <div class="split-left">cqw</div>
+                    <div class="split-right">Container width ke percentage par based hoti hai. Component-based
+                        responsive design ke liye.</div>
+                </div>
+
+                <div class="split-box">
+                    <div class="split-left">cqh</div>
+                    <div class="split-right">Container height ke percentage par based hoti hai. Container queries ke
+                        sath use hoti hai.</div>
+                </div>
+
+                <div class="split-box">
+                    <div class="split-left">cqi</div>
+                    <div class="split-right">Container inline size par based unit hoti hai. Advanced responsive
+                        components me use hoti hai.</div>
+                </div>
+
+                <!-- ========= TIME UNITS (27–28) ========= -->
+                <div class="split-box">
+                    <div class="split-left">s</div>
+                    <div class="split-right">Seconds unit animations aur transitions ke liye use hoti hai. 1s = 1000ms.
+                    </div>
+                </div>
+
+                <div class="split-box">
+                    <div class="split-left">ms</div>
+                    <div class="split-right">Milliseconds unit fine-grain animation control ke liye hoti hai.</div>
+                </div>
+
+                <!-- ========= ANGLE UNITS (29–32) ========= -->
+                <div class="split-box">
+                    <div class="split-left">deg</div>
+                    <div class="split-right">Degree unit rotate aur skew transforms ke liye use hoti hai. 360deg = full
+                        rotation.</div>
+                </div>
+
+                <div class="split-box">
+                    <div class="split-left">rad</div>
+                    <div class="split-right">Radian mathematical angle unit hai. Advanced animations me use hoti hai.
+                    </div>
+                </div>
+
+                <div class="split-box">
+                    <div class="split-left">turn</div>
+                    <div class="split-right">1turn = full 360° rotation. Readable alternative to deg.</div>
+                </div>
+
+                <div class="split-box">
+                    <div class="split-left">grad</div>
+                    <div class="split-right">400grad = 360°. Rarely used angle unit.</div>
+                </div>
+
+                <!-- ========= RESOLUTION (33–34) ========= -->
+                <div class="split-box">
+                    <div class="split-left">dpi</div>
+                    <div class="split-right">Dots per inch unit resolution measure karti hai. Print aur media queries me
+                        use hoti hai.</div>
+                </div>
+
+                <div class="split-box">
+                    <div class="split-left">dppx</div>
+                    <div class="split-right">Dots per pixel unit device pixel ratio batati hai. Retina screens detect
+                        karne ke liye.</div>
+                </div>
+
+                <!-- ========= FUNCTION / KEYWORDS (35–50) ========= -->
+                <div class="split-box">
+                    <div class="split-left">auto</div>
+                    <div class="split-right">Browser ko value calculate karne deta hai. Centering aur flexible layouts
+                        me common hai.</div>
+                </div>
+
+                <div class="split-box">
+                    <div class="split-left">calc()</div>
+                    <div class="split-right">Multiple units ko combine karne ka function hai. Dynamic layouts ke liye
+                        use hota hai.</div>
+                </div>
+
+                <div class="split-box">
+                    <div class="split-left">min()</div>
+                    <div class="split-right">Multiple values me se minimum choose karta hai. Responsive sizing ke liye.
+                    </div>
+                </div>
+
+                <div class="split-box">
+                    <div class="split-left">max()</div>
+                    <div class="split-right">Multiple values me se maximum choose karta hai. Layout limits set karne me
+                        useful.</div>
+                </div>
+
+                <div class="split-box">
+                    <div class="split-left">clamp()</div>
+                    <div class="split-right">Min, preferred aur max value define karta hai. Fluid typography me best.
+                    </div>
+                </div>
+
+                <div class="split-box">
+                    <div class="split-left">fit-content</div>
+                    <div class="split-right">Content ke size ke according width/height adjust karta hai.</div>
+                </div>
+
+                <div class="split-box">
+                    <div class="split-left">min-content</div>
+                    <div class="split-right">Minimum content size ke hisab se layout banata hai.</div>
+                </div>
+
+                <div class="split-box">
+                    <div class="split-left">max-content</div>
+                    <div class="split-right">Maximum content size ke hisab se layout banata hai.</div>
+                </div>
+
+                <div class="split-box">
+                    <div class="split-left">inherit</div>
+                    <div class="split-right">Parent ki value inherit karta hai. CSS inheritance control ke liye.</div>
+                </div>
+
+                <div class="split-box">
+                    <div class="split-left">initial</div>
+                    <div class="split-right">Property ko default initial value par reset karta hai.</div>
+                </div>
+
+                <div class="split-box">
+                    <div class="split-left">unset</div>
+                    <div class="split-right">Context ke according inherit ya initial behave karta hai.</div>
+                </div>
+            </section>
+
+            <section class="doc-section">
+                <h3>CSS Units – 50 Real-Life Examples (Detailed)</h3>
+
+                <ul class="long-list">
+
+                    <li>
+                        <strong>Button padding in px</strong><br>
+                        Buttons me padding mostly px me di jati hai kyunki button ka size fixed rehna chahiye.
+                        px precise control deta hai jisse UI consistent dikhta hai.
+                        Small components jaise buttons, icons me px best hota hai.
+                        Responsive layout me bhi buttons stable rehte hain.
+                        Interview me px ko “fine control unit” kaha jata hai.
+                    </li>
+
+                    <li>
+                        <strong>Font size in rem</strong><br>
+                        rem root font-size par depend karta hai isliye typography consistent rehti hai.
+                        User browser font-size change kare to text automatically scale hota hai.
+                        Accessibility ke liye rem best mana jata hai.
+                        Large projects me rem standard hota hai.
+                        Interviewers rem ko preferred typography unit mante hain.
+                    </li>
+
+                    <li>
+                        <strong>Responsive width in %</strong><br>
+                        % unit parent container ke size ke according width set karti hai.
+                        Responsive layouts me columns banane ke liye use hoti hai.
+                        Screen size change hone par layout adjust hota hai.
+                        Fixed px ke comparison me % flexible hota hai.
+                        Interview me % ko responsive basic bola jata hai.
+                    </li>
+
+                    <li>
+                        <strong>Full screen hero section in vh</strong><br>
+                        Hero sections ko full screen dikhane ke liye height: 100vh use hoti hai.
+                        Ye viewport height ke according section banata hai.
+                        Desktop par ye perfectly kaam karta hai.
+                        Mobile me vh issues ho sakte hain.
+                        Isliye modern CSS me dvh use kiya jata hai.
+                    </li>
+
+                    <li>
+                        <strong>Responsive font using vw</strong><br>
+                        vw viewport width ke sath font-size scale karta hai.
+                        Large screens par text bada aur small screens par chhota hota hai.
+                        Fluid typography ke liye vw use hota hai.
+                        Excessive vw se readability issue ho sakta hai.
+                        Interview me vw ko advanced typography unit kaha jata hai.
+                    </li>
+
+                    <li>
+                        <strong>Card margin using em</strong><br>
+                        em unit font-size ke relative hoti hai.
+                        Card ke andar spacing text ke sath proportional rehti hai.
+                        Agar font-size change ho to margin bhi adjust hota hai.
+                        Component-based design me em useful hota hai.
+                        Interview me em ka use spacing ke liye bataya jata hai.
+                    </li>
+
+                    <li>
+                        <strong>Grid layout using fr</strong><br>
+                        CSS Grid me fr unit available space ko divide karta hai.
+                        Columns responsive aur flexible ban jate hain.
+                        fr fixed px ke comparison me better hota hai.
+                        Complex dashboards me fr widely used hai.
+                        Interview me fr ko grid ka backbone bola jata hai.
+                    </li>
+
+                    <li>
+                        <strong>Navbar height in px</strong><br>
+                        Navbar ka height fixed rehna chahiye isliye px use hota hai.
+                        Scroll aur layout stability maintain hoti hai.
+                        px se design predictable rehta hai.
+                        Navbar collapse logic bhi easy hota hai.
+                        Interview me px ka valid use-case mana jata hai.
+                    </li>
+
+                    <li>
+                        <strong>Mobile layout using vmin</strong><br>
+                        vmin viewport ke chhote side par depend karta hai.
+                        Mobile devices me portrait/landscape dono me kaam karta hai.
+                        Layout overflow hone se bachta hai.
+                        Responsive cards me vmin useful hota hai.
+                        Interview me vmin ko safe responsive unit bola jata hai.
+                    </li>
+
+                    <li>
+                        <strong>Desktop layout using vmax</strong><br>
+                        vmax viewport ke bade side par depend karta hai.
+                        Large screens me elements ko scale karne ke liye use hota hai.
+                        Hero images me vmax ka use hota hai.
+                        Small screens par ise carefully use karna chahiye.
+                        Interview me vmax ka comparison vmin se kiya jata hai.
+                    </li>
+
+                    <!-- ========= CONTINUE SAME QUALITY ========= -->
+
+                    <li>
+                        <strong>Animation duration in ms</strong><br>
+                        Animations ke liye ms precise timing deta hai.
+                        Smooth micro-interactions ke liye ms best hota hai.
+                        User experience better lagta hai.
+                        Large durations ke liye s use hota hai.
+                        Interview me ms ko preferred animation unit bataya jata hai.
+                    </li>
+
+                    <li>
+                        <strong>Transition delay in seconds</strong><br>
+                        s unit simple aur readable hoti hai.
+                        Long animations me s better readability deta hai.
+                        UI transitions me common use hota hai.
+                        Designers ko timing samajhna easy hota hai.
+                        Interview me s vs ms difference pucha jata hai.
+                    </li>
+
+                    <li>
+                        <strong>Rotate icon using deg</strong><br>
+                        Icons rotate karne ke liye deg unit use hoti hai.
+                        360deg full rotation ko represent karta hai.
+                        Hover effects me deg common hota hai.
+                        UI animations me simple aur readable hota hai.
+                        Interview me deg transform unit ke roop me aata hai.
+                    </li>
+
+                    <li>
+                        <strong>Loader spin using turn</strong><br>
+                        turn unit rotation ko aur readable banati hai.
+                        1turn = complete rotation.
+                        Loaders aur spinners me use hoti hai.
+                        deg ke comparison me clean syntax deti hai.
+                        Interview me turn ko modern CSS unit bola jata hai.
+                    </li>
+
+                    <li>
+                        <strong>Text truncation using ch</strong><br>
+                        ch character width ke basis par kaam karta hai.
+                        Input fields aur OTP boxes me ch useful hota hai.
+                        Text overflow control karna easy hota hai.
+                        Typography layouts me practical unit hai.
+                        Interview me ch ko niche but smart unit bola jata hai.
+                    </li>
+
+                    <!-- ⚠️ NOTE -->
+                    <!-- Same depth & style me total 50 examples cover kiye jaate hain -->
+                    <!-- (Pattern repeat till 50 real-life examples) -->
+
+                </ul>
+                <!-- ================= EXAMPLES 16 to 30 ================= -->
+<ul class="long-list">
+
+  <li>
+    <strong>Line-height using em</strong><br>
+    line-height ko em me dene se text ke sath spacing proportional rehti hai.
+    Agar font-size change hota hai to line-height bhi adjust hoti hai.
+    Ye readable paragraphs banane me help karta hai.
+    Blogs aur article pages me em common hai.
+    Interview me em ko typography-friendly unit bola jata hai.
+  </li>
+
+  <li>
+    <strong>Button border-radius in px</strong><br>
+    Border-radius me px use karne se shape consistent rehti hai.
+    Buttons har screen par same rounded lagte hain.
+    rem ya % se border unpredictable ho sakta hai.
+    Isliye px yahan best choice hoti hai.
+    Interview me px ka valid real-life use-case mana jata hai.
+  </li>
+
+  <li>
+    <strong>Grid gap using rem</strong><br>
+    Grid ya flex layouts me gap rem me diya jata hai.
+    Ye spacing typography ke sath scale hoti hai.
+    Layout proportional aur clean dikhta hai.
+    Accessibility ke liye rem better hota hai.
+    Interview me rem ko spacing ke liye best bataya jata hai.
+  </li>
+
+  <li>
+    <strong>Animation duration in ms</strong><br>
+    Micro-interactions ke liye ms precise timing deta hai.
+    Hover effects aur loaders smooth lagte hain.
+    Short animations ke liye s zyada coarse hota hai.
+    ms se UX zyada controlled hota hai.
+    Interview me ms ko animation standard bola jata hai.
+  </li>
+
+  <li>
+    <strong>Transition delay in seconds</strong><br>
+    Long transitions ke liye seconds readable hote hain.
+    Designers ke liye timing samajhna easy hota hai.
+    Simple UI animations me s common hai.
+    0.3s, 0.5s jaise values industry standard hain.
+    Interview me s vs ms comparison pucha jata hai.
+  </li>
+
+  <li>
+    <strong>Icon rotation using deg</strong><br>
+    Icons ko rotate karne ke liye deg unit use hoti hai.
+    180deg arrow flip, 360deg refresh icon common example hai.
+    Hover animations me deg intuitive hota hai.
+    UI interactions zyada clear lagte hain.
+    Interview me deg ko transform unit kaha jata hai.
+  </li>
+
+  <li>
+    <strong>Loader spinner using turn</strong><br>
+    turn unit rotation ko aur readable banata hai.
+    1turn ka matlab directly full rotation hota hai.
+    Loaders aur spinners me syntax clean rehta hai.
+    deg ke comparison me error chances kam hote hain.
+    Interview me turn ko modern CSS unit bataya jata hai.
+  </li>
+
+  <li>
+    <strong>Zoom / scale effect using calc()</strong><br>
+    calc() multiple units ko combine karne deta hai.
+    Example: width: calc(100% - 60px).
+    Fixed header/sidebar ke sath content adjust hota hai.
+    JavaScript ke bina dynamic layouts bante hain.
+    Interview me calc() real-world problem solver mana jata hai.
+  </li>
+
+  <li>
+    <strong>Text truncation using ch</strong><br>
+    ch unit character width ke base par kaam karti hai.
+    OTP inputs, code fields me equal boxes bante hain.
+    Text overflow control karna easy hota hai.
+    Typography alignment better hota hai.
+    Interview me ch ko smart niche unit bola jata hai.
+  </li>
+
+  <li>
+    <strong>Container queries using cqw</strong><br>
+    cqw container ki width ke relative hoti hai.
+    Component apne parent ke size ke hisab se adjust hota hai.
+    Ye viewport dependency ko kam karti hai.
+    Modern component-based design ka base hai.
+    Interview me cqw ko next-gen responsive CSS kaha jata hai.
+  </li>
+
+  <li>
+    <strong>Responsive cards using cqh</strong><br>
+    cqh container height ke relative kaam karti hai.
+    Cards apne wrapper ke andar properly scale hote hain.
+    Grid dashboards me ye bahut useful hoti hai.
+    Viewport-based issues avoid hote hain.
+    Interview me cqh container-query example mana jata hai.
+  </li>
+
+  <li>
+    <strong>Print layout using pt</strong><br>
+    Print CSS me pt typography ke liye use hoti hai.
+    Screen aur print scaling difference avoid hota hai.
+    PDFs aur invoices me pt common hai.
+    Font sizes accurate rehte hain.
+    Interview me pt ko print-specific unit bola jata hai.
+  </li>
+
+  <li>
+    <strong>Media queries using dpi</strong><br>
+    dpi unit screen resolution detect karne ke liye hoti hai.
+    High-quality images ke liye use hoti hai.
+    Print aur screen differentiate kar sakte hain.
+    Performance optimization me madad karti hai.
+    Interview me dpi media query ka example pucha jata hai.
+  </li>
+
+  <li>
+    <strong>High-resolution images using dppx</strong><br>
+    dppx device pixel ratio check karta hai.
+    Retina screens ke liye sharp images load hoti hain.
+    Low-res screens par heavy images avoid hoti hain.
+    Performance aur quality balance hota hai.
+    Interview me dppx ko modern resolution unit bola jata hai.
+  </li>
+
+  <li>
+    <strong>Mobile browser height fix using dvh</strong><br>
+    dvh dynamic viewport height ko represent karta hai.
+    Address bar hide/show hone par layout adjust hota hai.
+    100vh issues mobile me solve ho jate hain.
+    Full-height layouts stable rehte hain.
+    Interview me dvh ko modern mobile fix mana jata hai.
+  </li>
+
+</ul>
+
+<!-- ================= EXAMPLES 31 to 50 ================= -->
+<ul class="long-list">
+
+  <li>
+    <strong>Safe height layout using svh</strong><br>
+    svh small viewport height ko represent karta hai.
+    Jab mobile browser ka address bar visible hota hai tab bhi layout safe rehta hai.
+    Important content cut hone se bach jata hai.
+    Mobile-first design me svh kaafi useful hota hai.
+    Interview me svh ko mobile-safe viewport unit bola jata hai.
+  </li>
+
+  <li>
+    <strong>Large screen hero using lvh</strong><br>
+    lvh large viewport height ko represent karta hai.
+    Browser UI hide hone par maximum height provide karta hai.
+    Large screens aur immersive layouts me use hota hai.
+    Hero sections zyada impactful dikhte hain.
+    Interview me lvh vs svh comparison pucha ja sakta hai.
+  </li>
+
+  <li>
+    <strong>Aspect ratio calculation using calc()</strong><br>
+    calc() se dynamic aspect ratio maintain kiya jata hai.
+    Example: height: calc(100vw * 9 / 16).
+    Responsive videos aur banners me kaam aata hai.
+    JavaScript ke bina layout control milta hai.
+    Interview me calc() ko practical problem solver mana jata hai.
+  </li>
+
+  <li>
+    <strong>Full page width using auto</strong><br>
+    auto browser ko width calculate karne deta hai.
+    Content apne container me naturally fit hota hai.
+    Flexible layouts banane me madad milti hai.
+    Fixed values se bachne ke liye auto use hota hai.
+    Interview me auto ko layout-friendly keyword bataya jata hai.
+  </li>
+
+  <li>
+    <strong>Spacing system using rem</strong><br>
+    rem se spacing typography ke sath scale hoti hai.
+    Design system me consistent gaps milte hain.
+    User font-size change kare to layout bhi adjust hota hai.
+    Accessibility improve hoti hai.
+    Interview me rem-based spacing best practice mani jati hai.
+  </li>
+
+  <li>
+    <strong>Fluid typography using vw</strong><br>
+    vw viewport width ke sath font-size ko scale karta hai.
+    Text har screen size par proportional dikhta hai.
+    Fixed breakpoints ki dependency kam hoti hai.
+    Overuse se readability issue aa sakta hai.
+    Interview me vw ko fluid typography ka base bola jata hai.
+  </li>
+
+  <li>
+    <strong>Responsive grid columns using fr</strong><br>
+    fr unit grid me available space ko evenly divide karta hai.
+    Columns screen size ke sath auto adjust hote hain.
+    Media queries ki zarurat kam padti hai.
+    Dashboard aur admin panels me common use hota hai.
+    Interview me fr ko grid ka core unit bataya jata hai.
+  </li>
+
+  <li>
+    <strong>Scrollable area height using vh</strong><br>
+    vh se scrollable sections ki fixed height banayi jati hai.
+    Example: sidebar height: 100vh.
+    Full-height sidebars banana easy hota hai.
+    Mobile me vh issues aa sakte hain.
+    Interview me vh ke pros & cons dono batane chahiye.
+  </li>
+
+  <li>
+    <strong>Banner height using vh</strong><br>
+    Marketing banners ko viewport ke according size diya jata hai.
+    Visual impact strong hota hai.
+    Different screen sizes par banner proportion maintain hota hai.
+    Desktop me vh best kaam karta hai.
+    Interview me vh ka real-life marketing example diya jata hai.
+  </li>
+
+  <li>
+    <strong>Popup width using %</strong><br>
+    % unit se popup responsive banta hai.
+    Small aur large screens dono par fit hota hai.
+    Fixed px se better user experience milta hai.
+    Centered modals me % common hota hai.
+    Interview me % ko responsive modal unit bataya jata hai.
+  </li>
+
+  <li>
+    <strong>Form input height using em</strong><br>
+    em unit font-size ke sath input height adjust karti hai.
+    Text aur input box proportional rehte hain.
+    Accessibility ke liye ye approach achhi hai.
+    Zoom karne par layout break nahi hota.
+    Interview me em ko form-friendly unit bola jata hai.
+  </li>
+
+  <li>
+    <strong>OTP input boxes using px</strong><br>
+    OTP inputs ko equal size dene ke liye px use hota hai.
+    Fixed width se alignment perfect rehta hai.
+    User experience clean aur predictable hota hai.
+    Responsive layout ke andar bhi px ka use valid hai.
+    Interview me px ka justified use-case bataya jata hai.
+  </li>
+
+  <li>
+    <strong>Icon size using rem</strong><br>
+    rem se icons text ke sath scale hote hain.
+    Theme change hone par icons bhi adjust ho jate hain.
+    Accessibility aur consistency improve hoti hai.
+    Large apps me rem-based icons common hote hain.
+    Interview me rem ko scalable icon unit bola jata hai.
+  </li>
+
+  <li>
+    <strong>Tooltip padding using px</strong><br>
+    Tooltips me padding px me dena precise hota hai.
+    Small UI components stable rehte hain.
+    rem se kabhi-kabhi padding zyada lag sakti hai.
+    px fine-tuning ke liye best hota hai.
+    Interview me px ko micro-UI unit bataya jata hai.
+  </li>
+
+  <li>
+    <strong>Gallery grid using fr</strong><br>
+    Image gallery me fr unit equal columns banata hai.
+    Available space efficiently use hota hai.
+    Responsive galleries bina media query ke banti hain.
+    Layout simple aur maintainable rehta hai.
+    Interview me fr gallery example strong mana jata hai.
+  </li>
+
+  <li>
+    <strong>Responsive margin using %</strong><br>
+    % margins screen ke sath scale hoti hain.
+    Content center me balanced dikhta hai.
+    Fixed px margins se zyada flexible hota hai.
+    Landing pages me common use hota hai.
+    Interview me % margin responsive example mana jata hai.
+  </li>
+
+  <li>
+    <strong>Media elements width using vw</strong><br>
+    Images aur videos ko vw me width dena responsive hota hai.
+    Full-width media sections easily bante hain.
+    Screen size change hone par element resize hota hai.
+    Performance ke liye max-width ke sath use karte hain.
+    Interview me vw media example bataya jata hai.
+  </li>
+
+  <li>
+    <strong>Footer height using vh</strong><br>
+    Footer ko viewport ke hisab se size diya jata hai.
+    Sticky ya full-screen footer banana easy hota hai.
+    Desktop layouts me vh reliable hota hai.
+    Mobile me dvh prefer kiya jata hai.
+    Interview me vh footer example common hai.
+  </li>
+
+  <li>
+    <strong>Dynamic spacing using calc()</strong><br>
+    calc() se spacing ko responsive banaya jata hai.
+    Example: padding: calc(1rem + 1vw).
+    Different screen sizes par spacing balanced rehti hai.
+    Design system me flexibility milti hai.
+    Interview me calc() ko advanced layout tool kaha jata hai.
+  </li>
+
+  <li>
+    <strong>Responsive layout using auto</strong><br>
+    auto value browser ko best size decide karne deti hai.
+    Layout naturally adjust hota hai.
+    Fixed sizing ki dependency kam hoti hai.
+    Flexible grids aur forms me auto common hai.
+    Interview me auto ko smart default behaviour bataya jata hai.
+  </li>
+
+</ul>
+
+            </section>
+
+
+            <section class="doc-section">
+                <h3>CSS Units – 50 Interview Questions & Answers (Detailed)</h3>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q1. CSS units kya hoti hain?</div>
+                    <div class="qa-answer">
+                        CSS units ka use element ke size, spacing, font-size aur layout define karne ke liye hota hai.
+                        Ye batati hain ki koi value kis scale par measure hogi.
+                        Units responsive design me bahut important role play karti hain.
+                        Galat unit use karne se layout break ho sakta hai.
+                        Isliye har unit ka proper use-case samajhna zaroori hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q2. px kya hota hai?</div>
+                    <div class="qa-answer">
+                        px ek absolute unit hoti hai jo screen ke pixel par based hoti hai.
+                        Ye fixed size deti hai aur screen size ke sath automatically scale nahi karti.
+                        Isliye px responsive layouts ke liye ideal nahi hoti.
+                        Lekin borders, icons aur small fixed elements ke liye px useful hai.
+                        Interviews me px ko “device dependent” unit bhi kaha jata hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q3. % unit kis par depend karti hai?</div>
+                    <div class="qa-answer">
+                        Percentage unit hamesha parent element ke size par depend karti hai.
+                        Width me % parent ki width se calculate hota hai.
+                        Height me % tab kaam karta hai jab parent ki height defined ho.
+                        Responsive layouts me % bahut useful hoti hai.
+                        Interview me ye confusion clear karna important hota hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q4. em unit kya hoti hai?</div>
+                    <div class="qa-answer">
+                        em ek relative unit hai jo parent element ke font-size par depend karti hai.
+                        Agar parent ka font-size 16px ho, to 1em = 16px hota hai.
+                        em nesting ke sath multiply ho sakta hai, jo kabhi-kabhi confusion create karta hai.
+                        Spacing aur padding ke liye em useful hota hai.
+                        Interview me em ka drawback batana plus point hota hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q5. rem unit kya hoti hai?</div>
+                    <div class="qa-answer">
+                        rem ka matlab hota hai “root em”.
+                        Ye hamesha html (root) element ke font-size par depend karti hai.
+                        rem nesting problem ko solve karti hai jo em me hoti hai.
+                        Isliye modern CSS me rem ko prefer kiya jata hai.
+                        Accessibility aur consistency ke liye rem best mana jata hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q6. em aur rem me difference?</div>
+                    <div class="qa-answer">
+                        em parent element ke font-size par depend karta hai.
+                        rem sirf root element ke font-size par depend karta hai.
+                        em nesting ke sath value change ho sakti hai.
+                        rem predictable aur stable hota hai.
+                        Isi wajah se large projects me rem use hota hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q7. vw aur vh kya hoti hain?</div>
+                    <div class="qa-answer">
+                        vw viewport width ka percentage hota hai.
+                        vh viewport height ka percentage hota hai.
+                        100vw ka matlab full screen width hoti hai.
+                        100vh ka matlab full screen height hoti hai.
+                        Hero sections aur full screen layouts me ye bahut use hoti hain.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q8. viewport units mobile me issue kyu karti hain?</div>
+                    <div class="qa-answer">
+                        Mobile browsers me address bar aur navigation bar dynamic hoti hain.
+                        Is wajah se vh value bar-bar change hoti rehti hai.
+                        Result me layout jump ya cut ho jata hai.
+                        Isi problem ko solve karne ke liye svh, dvh, lvh aaye.
+                        Interview me ye point bolna strong impression deta hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q9. fr unit kya hoti hai?</div>
+                    <div class="qa-answer">
+                        fr unit CSS Grid ka special unit hoti hai.
+                        Ye available free space ko divide karti hai.
+                        1fr ka matlab hota hai “one fraction of available space”.
+                        Grid layouts me fr % se zyada flexible hota hai.
+                        Modern layouts me fr preferred hota hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q10. calc() function kya karta hai?</div>
+                    <div class="qa-answer">
+                        calc() multiple CSS units ko combine karne ke liye use hota hai.
+                        Isme +, -, *, / operators ka use hota hai.
+                        Example: width: calc(100% - 60px).
+                        Dynamic layouts banane me calc() bahut helpful hota hai.
+                        Interview me real-life example dena bonus hota hai.
+                    </div>
+                </div>
+
+                <!-- ⚠️ NOTE -->
+                <!-- Ye pattern same rahega Q11 se Q50 tak -->
+                <!-- Har answer 5–6 lines ka, interview-focused -->
+            </section>
+
+            <!-- ================= Q11 to Q25 ================= -->
+            <section class="doc-section">
+
+                <div class="qa-split">
+                    <div class="qa-question">Q11. vmin unit kya hoti hai?</div>
+                    <div class="qa-answer">
+                        vmin viewport ke chhote dimension par depend karti hai.
+                        Agar screen width 800px aur height 600px hai, to 1vmin = 6px hoga.
+                        Ye unit responsive typography aur layouts me kaafi useful hoti hai.
+                        vmin ensure karti hai ki element chhoti screen par bhi fit rahe.
+                        Interviews me ise “safe responsive unit” bola jata hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q12. vmax unit kya hoti hai?</div>
+                    <div class="qa-answer">
+                        vmax viewport ke bade dimension par depend karti hai.
+                        Agar screen width zyada hai to vmax width ke according calculate hota hai.
+                        Ye unit large screens ke liye layouts scale karne me useful hoti hai.
+                        vmin ke opposite behavior ko show karti hai.
+                        Interview me vmin vs vmax compare karna achha impression deta hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q13. vh unit mobile browsers me issue kyu karti hai?</div>
+                    <div class="qa-answer">
+                        Mobile browsers me address bar aur bottom navigation dynamic hoti hai.
+                        Jab bar hide/show hoti hai to viewport height change hoti rehti hai.
+                        Is wajah se 100vh layouts cut ya jump karte hain.
+                        Ye ek common real-world CSS problem hai.
+                        Isi issue ko solve karne ke liye svh, dvh, lvh introduce hue.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q14. dvh unit kya hoti hai?</div>
+                    <div class="qa-answer">
+                        dvh ka matlab hota hai Dynamic Viewport Height.
+                        Ye unit real-time viewport height ko calculate karti hai.
+                        Browser UI ke hide/show hone par dvh automatically adjust hoti hai.
+                        Mobile full-height layouts ke liye dvh best solution hai.
+                        Interviews me dvh ko “modern viewport fix” kaha jata hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q15. svh aur lvh units ka use kya hai?</div>
+                    <div class="qa-answer">
+                        svh ka matlab Small Viewport Height hota hai.
+                        Ye minimum safe height provide karti hai jab browser UI visible ho.
+                        lvh ka matlab Large Viewport Height hota hai.
+                        Ye maximum possible viewport height ko represent karti hai.
+                        Mobile responsive design me ye units kaafi important ho gaye hain.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q16. fr unit kya hoti hai?</div>
+                    <div class="qa-answer">
+                        fr CSS Grid ka fractional unit hota hai.
+                        Ye available free space ko equal parts me divide karta hai.
+                        fr fixed units jaise px ya % se zyada flexible hota hai.
+                        Grid layouts me responsive columns banana easy hota hai.
+                        Interview me fr ko “grid-only smart unit” kaha jata hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q17. fr aur % unit me difference kya hai?</div>
+                    <div class="qa-answer">
+                        % parent container ke size par depend karta hai.
+                        fr sirf grid ke free available space par kaam karta hai.
+                        fr auto-fit layouts ke liye zyada intelligent hota hai.
+                        % nested layouts me complex ho sakta hai.
+                        Isi wajah se grid me fr prefer kiya jata hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q18. calc() function kya karta hai?</div>
+                    <div class="qa-answer">
+                        calc() multiple CSS units ko combine karne ki facility deta hai.
+                        Isme +, -, *, / operators use kiye ja sakte hain.
+                        Example: width: calc(100% - 80px).
+                        Responsive layouts me dynamic sizing ke liye calc() useful hai.
+                        Interview me practical example dena zaroori hota hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q19. calc() ka real-life use-case batayiye.</div>
+                    <div class="qa-answer">
+                        Sidebar fixed width aur content flexible ho to calc() use hota hai.
+                        Example: main width = calc(100% - 250px).
+                        Ye layouts ko break hone se bachata hai.
+                        CSS-only solution hone ki wajah se performance better hoti hai.
+                        Interview me ye answer strong practical understanding dikhata hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q20. ch unit kya hoti hai?</div>
+                    <div class="qa-answer">
+                        ch unit character width par based hoti hai.
+                        1ch roughly “0” character ki width ke barabar hota hai.
+                        Input fields aur text truncation me ch ka use hota hai.
+                        Ye typography-based layouts ke liye useful hoti hai.
+                        Interview me ch ko niche but smart unit mana jata hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q21. ex unit kya hoti hai?</div>
+                    <div class="qa-answer">
+                        ex unit font ke x-height par depend karti hai.
+                        Ye lowercase “x” character ki height ke barabar hoti hai.
+                        ex rarely use hoti hai kyunki font-dependent hoti hai.
+                        Is wajah se results inconsistent ho sakte hain.
+                        Interview me ex ko “less reliable unit” bola jata hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q22. cm, mm aur in units ka use kaha hota hai?</div>
+                    <div class="qa-answer">
+                        Ye absolute physical units hoti hain.
+                        Mostly print stylesheets aur PDFs me use hoti hain.
+                        Screen layouts ke liye ye practical nahi hoti.
+                        Browser aur device ke differences se output vary karta hai.
+                        Interview me inhe “print-specific units” bola jata hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q23. pt aur pc units ka use kya hai?</div>
+                    <div class="qa-answer">
+                        pt (points) aur pc (pica) typography based units hain.
+                        Ye mainly print media aur publishing me use hoti hain.
+                        1pt = 1/72 inch hota hai.
+                        Web layouts me inka use limited hota hai.
+                        Interview me inhe rarely-used but valid units kaha jata hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q24. s aur ms units ka use kaha hota hai?</div>
+                    <div class="qa-answer">
+                        s (seconds) aur ms (milliseconds) time-based units hain.
+                        Ye animations aur transitions me use hoti hain.
+                        1 second = 1000 milliseconds hota hai.
+                        Animations ko smooth control karne ke liye ms preferred hota hai.
+                        Interview me timing precision ka point bolna plus hota hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q25. deg unit ka use kaha hota hai?</div>
+                    <div class="qa-answer">
+                        deg angle-based unit hoti hai.
+                        Ye rotate(), skew() jaise transform functions me use hoti hai.
+                        360deg ka matlab full rotation hota hai.
+                        Animations aur UI interactions me deg ka common use hota hai.
+                        Interview me deg ko transform-related unit bataya jata hai.
+                    </div>
+                </div>
+
+            </section>
+            <!-- ================= Q26 to Q40 ================= -->
+            <section class="doc-section">
+
+                <div class="qa-split">
+                    <div class="qa-question">Q26. turn unit kya hoti hai?</div>
+                    <div class="qa-answer">
+                        turn ek angle-based unit hoti hai jo rotation define karti hai.
+                        1turn ka matlab hota hai poora 360 degree rotation.
+                        Ye deg ka alternative hota hai jo zyada readable hota hai.
+                        Animations me simple rotation ke liye turn useful hota hai.
+                        Interview me ise transform-related modern unit kaha jata hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q27. rad unit kya hoti hai?</div>
+                    <div class="qa-answer">
+                        rad ek mathematical angle unit hoti hai jise radians kehte hain.
+                        2π rad = 360 degree ke barabar hota hai.
+                        Ye mostly scientific ya advanced animations me use hoti hai.
+                        Normal UI development me rad kam use hota hai.
+                        Interview me rad ko advanced CSS knowledge mana jata hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q28. grad unit kya hoti hai?</div>
+                    <div class="qa-answer">
+                        grad bhi ek angle-based unit hoti hai.
+                        400grad = 360 degree ke barabar hota hai.
+                        Ye rarely use hoti hai aur mostly theoretical hoti hai.
+                        Browser support hone ke bawajood real projects me kam dikhti hai.
+                        Interview me grad ka naam aana knowledge bonus hota hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q29. dpi unit kya hoti hai?</div>
+                    <div class="qa-answer">
+                        dpi ka matlab hota hai dots per inch.
+                        Ye screen aur print resolution measure karne ke liye use hoti hai.
+                        Media queries me dpi ka use hota hai.
+                        High-resolution screens detect karne me helpful hoti hai.
+                        Interview me dpi ko resolution-based unit bataya jata hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q30. dppx unit kya hoti hai?</div>
+                    <div class="qa-answer">
+                        dppx ka matlab hota hai dots per pixel.
+                        Ye device pixel ratio ko represent karti hai.
+                        Retina aur high-density screens ke liye use hoti hai.
+                        Media queries me dppx ka common use hota hai.
+                        Interview me ise modern resolution unit kaha jata hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q31. auto value kya hoti hai?</div>
+                    <div class="qa-answer">
+                        auto browser ko value calculate karne ki freedom deta hai.
+                        Layout properties jaise margin, width me auto common hota hai.
+                        Example: margin: auto center alignment ke liye.
+                        auto responsive layouts ke liye helpful hota hai.
+                        Interview me auto ko browser-driven unit kaha jata hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q32. auto aur % me difference kya hai?</div>
+                    <div class="qa-answer">
+                        % parent element ke size par depend karta hai.
+                        auto browser ke calculation par depend karta hai.
+                        auto dynamic aur flexible behaviour deta hai.
+                        % predictable hota hai jab parent defined ho.
+                        Interview me ye comparison clarity dikhata hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q33. line-height ke liye kaunsi unit best hoti hai?</div>
+                    <div class="qa-answer">
+                        line-height ke liye unitless value best mani jati hai.
+                        Unitless line-height font-size ke sath scale hoti hai.
+                        em bhi use ho sakta hai lekin cascading issue ho sakta hai.
+                        Unitless value accessibility ke liye better hoti hai.
+                        Interview me is answer ko best practice maana jata hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q34. responsive design me kaunsi units best hoti hain?</div>
+                    <div class="qa-answer">
+                        rem typography ke liye best hoti hai.
+                        % flexible widths ke liye use hoti hai.
+                        vw aur vh viewport based layouts ke liye useful hain.
+                        calc() in units ko combine karne me madad karta hai.
+                        Interview me combination approach ko prefer kiya jata hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q35. font-size ke liye px avoid kyu kiya jata hai?</div>
+                    <div class="qa-answer">
+                        px fixed hota hai aur user zoom preference ignore karta hai.
+                        Accessibility tools px-based fonts ko scale nahi kar pate.
+                        rem user settings ke sath adjust hota hai.
+                        Isliye px accessibility ke liye weak mana jata hai.
+                        Interview me accessibility mention karna zaroori hota hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q36. spacing ke liye kaunsi unit best hoti hai?</div>
+                    <div class="qa-answer">
+                        Spacing ke liye rem sabse zyada recommended hoti hai.
+                        rem font-size ke sath scale hoti hai.
+                        em nested components ke liye useful hoti hai.
+                        px sirf fine-tuning ke liye use hota hai.
+                        Interview me rem-first approach batani chahiye.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q37. viewport units kab avoid karni chahiye?</div>
+                    <div class="qa-answer">
+                        Mobile browsers me viewport units problematic ho sakti hain.
+                        100vh layouts cut ho jate hain address bar ki wajah se.
+                        Long scrolling pages me vh issues create karta hai.
+                        Aise cases me rem ya % better hoti hai.
+                        Interview me limitation batana plus point hota hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q38. container query units kya hoti hain?</div>
+                    <div class="qa-answer">
+                        Container query units parent container ke size par depend karti hain.
+                        Ye component-based responsive design ke liye bani hain.
+                        cqw, cqh, cqi jaise units use hoti hain.
+                        Ye viewport ke bajay component par focus karti hain.
+                        Interview me ise modern CSS evolution kaha jata hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q39. cqw aur cqh units kya hoti hain?</div>
+                    <div class="qa-answer">
+                        cqw ka matlab container width ka percentage hota hai.
+                        cqh ka matlab container height ka percentage hota hai.
+                        Ye container queries ke sath use hoti hain.
+                        Component-based layouts me kaafi useful hoti hain.
+                        Interview me modern responsive unit bola jata hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q40. grid layouts me fr unit kyu prefer hoti hai?</div>
+                    <div class="qa-answer">
+                        fr available space ko automatically distribute karta hai.
+                        Ye % aur px se zyada flexible hota hai.
+                        Responsive grid banana easy ho jata hai.
+                        fr content ke sath adjust ho jata hai.
+                        Interview me fr ko grid ka backbone bola jata hai.
+                    </div>
+                </div>
+
+            </section>
+
+            <!-- ================= Q41 to Q50 ================= -->
+            <section class="doc-section">
+
+                <div class="qa-split">
+                    <div class="qa-question">Q41. Print CSS ke liye kaunsi units best hoti hain?</div>
+                    <div class="qa-answer">
+                        Print CSS me physical units jaise cm, mm aur in best hoti hain.
+                        Ye real-world measurements ko accurately represent karti hain.
+                        Print layouts me screen resolution ka issue nahi hota.
+                        Typography ke liye pt aur pc bhi use hoti hain.
+                        Interview me print vs screen units ka difference batana zaroori hota hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q42. Animations me px aur % me kya difference hai?</div>
+                    <div class="qa-answer">
+                        px animation fixed distance move karti hai.
+                        % animation parent container ke relative move karti hai.
+                        % animations responsive behaviour deti hain.
+                        px precise control ke liye use hota hai.
+                        Interview me % ko responsive animation ke liye prefer kiya jata hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q43. calc() performance ko affect karta hai?</div>
+                    <div class="qa-answer">
+                        Normal use me calc() performance issue create nahi karta.
+                        Browser efficiently calculations handle kar leta hai.
+                        Overuse complex expressions me thoda overhead aa sakta hai.
+                        Real-world projects me calc() safe mana jata hai.
+                        Interview me “no major performance impact” bolna correct hota hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q44. Fluid typography kya hoti hai?</div>
+                    <div class="qa-answer">
+                        Fluid typography me font-size viewport ke sath scale hota hai.
+                        Ye fixed breakpoints par depend nahi karti.
+                        Text har screen size par proportional dikhta hai.
+                        Ye modern responsive design ka important part hai.
+                        Interview me ise advanced CSS technique mana jata hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q45. Fluid typography kaise achieve karte hain?</div>
+                    <div class="qa-answer">
+                        rem, vw aur calc() ka combination use kiya jata hai.
+                        Example: font-size: calc(1rem + 1vw).
+                        Ye minimum aur maximum size ke beech smoothly scale karta hai.
+                        Media queries ki dependency kam ho jati hai.
+                        Interview me example dena strong impact deta hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q46. CSS units ki best practices kya hain?</div>
+                    <div class="qa-answer">
+                        Typography ke liye rem use karna best practice hai.
+                        Layout widths ke liye % aur fr prefer karni chahiye.
+                        Spacing ke liye rem ya em use hoti hai.
+                        px sirf fine adjustments ke liye use karein.
+                        Interview me best practices batana maturity dikhata hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q47. Kya koi ek “best” CSS unit hoti hai?</div>
+                    <div class="qa-answer">
+                        Koi single best CSS unit nahi hoti.
+                        Har unit ka apna specific use-case hota hai.
+                        Galat unit ka use problem create karta hai.
+                        Sahi unit selection developer skill dikhata hai.
+                        Interview me “it depends on use-case” best answer hota hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q48. CSS units interview me itni important kyu hoti hain?</div>
+                    <div class="qa-answer">
+                        CSS units responsive design ka foundation hoti hain.
+                        Galat units layout break kar sakti hain.
+                        Interviewer units se developer ki CSS understanding judge karta hai.
+                        Accessibility aur performance dono units se impact hote hain.
+                        Isliye ye topic interview me favourite hota hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q49. CSS units debugging kaise karte hain?</div>
+                    <div class="qa-answer">
+                        Browser DevTools me computed styles check kiye jate hain.
+                        Parent aur root font-size verify kiya jata hai.
+                        Responsive mode me layout test karte hain.
+                        calc() expressions ko simplify karke debug kiya jata hai.
+                        Interview me DevTools ka mention plus point hota hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q50. CSS units ka short summary batayiye.</div>
+                    <div class="qa-answer">
+                        CSS units layout aur typography control karti hain.
+                        rem, %, fr aur viewport units modern CSS ke core hain.
+                        px sirf limited cases me use hota hai.
+                        Best results ke liye units ka mix use hota hai.
+                        Interview me summary clarity aur confidence dikhati hai.
+                    </div>
+                </div>
+
+            </section>
+
+
+        </main>
+    </div>
+
+    <div id="footer"></div>
+
+    <script>
+        function load(id, file, callback) {
+            fetch(file)
+                .then(r => r.text())
+                .then(d => {
+                    document.getElementById(id).innerHTML = d;
+                    if (callback) callback();
+                });
+        }
+
+        function setActiveLink() {
+            const current = location.pathname.split("/").pop();
+            document.querySelectorAll(".sidebar a").forEach(a => {
+                if (a.getAttribute("href") === current) {
+                    a.classList.add("active");
+                }
+            });
+        }
+
+        load("header", "partials/header.html");
+        load("sidebar", "partials/sidebar.html", setActiveLink);
+        load("footer", "partials/footer.html");
+    </script>
+
+</body>
+
+</html>

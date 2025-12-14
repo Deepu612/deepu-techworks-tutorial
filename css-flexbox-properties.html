@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>HTML Basics – Tags & Properties | Deepu Techworks</title>
+    <link rel="stylesheet" href="assets/common.css">
+</head>
+
+<body>
+
+    <div id="header"></div>
+
+    <div class="layout">
+        <div id="sidebar"></div>
+
+        <main class="content">
+            <section class="doc-section">
+                <h2>CSS Flexbox – 50 Important Properties (Complete Guide)</h2>
+
+                <div class="note">
+                    Flexbox ka use **1-dimensional layouts** (row ya column) ke liye hota hai.
+                    Ye responsive layouts ke liye sabse powerful CSS system hai.
+                </div>
+
+                <!-- ================= FLEX CONTAINER ================= -->
+
+                <!-- 1 -->
+                <div class="split-box">
+                    <div class="split-left">display: flex</div>
+                    <div class="split-right">
+                        Ye element ko flex container bana deta hai.
+                        Iske direct children flex items ban jate hain.
+                        Default direction row hoti hai.
+                        Bina iske flex properties kaam nahi karti.
+                        Ye flexbox ka entry point hai.
+                        Almost har flex layout yahin se start hota hai.
+                    </div>
+                </div>
+
+                <!-- 2 -->
+                <div class="split-box">
+                    <div class="split-left">display: inline-flex</div>
+                    <div class="split-right">
+                        Flex container inline behave karta hai.
+                        Width content ke hisab se hoti hai.
+                        Buttons, badges jaise components me useful.
+                        Row ke andar flex container chahiye ho tab use hota hai.
+                        display:flex se difference sirf outer behaviour ka hota hai.
+                    </div>
+                </div>
+
+                <!-- 3 -->
+                <div class="split-box">
+                    <div class="split-left">flex-direction</div>
+                    <div class="split-right">
+                        Ye main axis ki direction define karta hai.
+                        Default value row hoti hai.
+                        Layout horizontal ya vertical decide hota hai.
+                        Column layout me ye sabse important property hai.
+                        Responsive design me direction change common hai.
+                    </div>
+                </div>
+
+                <!-- 4 -->
+                <div class="split-box">
+                    <div class="split-left">flex-direction: row</div>
+                    <div class="split-right">
+                        Items left se right arrange hote hain.
+                        Ye default behaviour hai.
+                        Navbar, horizontal lists me use hota hai.
+                        Text direction ke hisab se row-reverse bhi hota hai.
+                        Desktop layouts me most common hai.
+                    </div>
+                </div>
+
+                <!-- 5 -->
+                <div class="split-box">
+                    <div class="split-left">flex-direction: column</div>
+                    <div class="split-right">
+                        Items top se bottom arrange hote hain.
+                        Vertical layouts ke liye use hota hai.
+                        Sidebar, cards, forms me common hai.
+                        Isme justify-content vertical ho jata hai.
+                        Beginners aksar axis confuse kar dete hain.
+                    </div>
+                </div>
+
+                <!-- 6 -->
+                <div class="split-box">
+                    <div class="split-left">flex-wrap</div>
+                    <div class="split-right">
+                        Decide karta hai items wrap honge ya nahi.
+                        Default value nowrap hoti hai.
+                        Small screens par wrap bahut useful hota hai.
+                        Grid jaisa behaviour mil jata hai.
+                        Responsive layouts me critical role hota hai.
+                    </div>
+                </div>
+
+                <!-- 7 -->
+                <div class="split-box">
+                    <div class="split-left">flex-wrap: wrap</div>
+                    <div class="split-right">
+                        Items next line me chale jate hain.
+                        Cards, product grids me use hota hai.
+                        Overflow issues solve karta hai.
+                        Mobile layouts ke liye must-have hai.
+                        Wrap ke bina layout break ho jata hai.
+                    </div>
+                </div>
+
+                <!-- 8 -->
+                <div class="split-box">
+                    <div class="split-left">flex-flow</div>
+                    <div class="split-right">
+                        flex-direction + flex-wrap ka shortcut hai.
+                        Example: flex-flow: row wrap;
+                        Code concise aur readable ho jata hai.
+                        Functional difference nahi hota.
+                        Production code me often use hota hai.
+                    </div>
+                </div>
+
+                <!-- ================= ALIGNMENT ================= -->
+
+                <!-- 9 -->
+                <div class="split-box">
+                    <div class="split-left">justify-content</div>
+                    <div class="split-right">
+                        Main axis ke along alignment control karta hai.
+                        Row me horizontal, column me vertical alignment.
+                        Space distribution isi se hota hai.
+                        Navbar aur button groups me common hai.
+                        Axis samajhna bahut zaroori hai.
+                    </div>
+                </div>
+
+                <!-- 10 -->
+                <div class="split-box">
+                    <div class="split-left">justify-content: center</div>
+                    <div class="split-right">
+                        Items ko center me le aata hai.
+                        Horizontal centering ke liye sabse easy method.
+                        Loader, modal buttons me common hai.
+                        Column layout me ye vertical centering karega.
+                        Beginners yahin axis mistake karte hain.
+                    </div>
+                </div>
+
+                <!-- 11 -->
+                <div class="split-box">
+                    <div class="split-left">justify-content: space-between</div>
+                    <div class="split-right">
+                        First item start par, last item end par.
+                        Beech me equal space distribute hoti hai.
+                        Navbar layouts me very popular hai.
+                        Outer edges par space nahi hoti.
+                        Responsive spacing ke liye useful hai.
+                    </div>
+                </div>
+
+                <!-- 12 -->
+                <div class="split-box">
+                    <div class="split-left">justify-content: space-around</div>
+                    <div class="split-right">
+                        Har item ke around equal space hoti hai.
+                        Edges par half space hoti hai.
+                        Balanced but uneven look deta hai.
+                        Rarely preferred over space-evenly.
+                        Interview me difference pucha jata hai.
+                    </div>
+                </div>
+
+                <!-- 13 -->
+                <div class="split-box">
+                    <div class="split-left">justify-content: space-evenly</div>
+                    <div class="split-right">
+                        Sab jagah equal space hoti hai.
+                        Edges aur items ke beech same gap.
+                        Modern browsers me supported hai.
+                        Clean layout feel deta hai.
+                        Navbar spacing ke liye best hai.
+                    </div>
+                </div>
+
+                <!-- 14 -->
+                <div class="split-box">
+                    <div class="split-left">align-items</div>
+                    <div class="split-right">
+                        Cross axis ke along alignment karta hai.
+                        Row me vertical, column me horizontal.
+                        Height mismatch items ko align karta hai.
+                        Card layouts me bahut useful hai.
+                        justify-content ka sibling property hai.
+                    </div>
+                </div>
+
+                <!-- 15 -->
+                <div class="split-box">
+                    <div class="split-left">align-items: center</div>
+                    <div class="split-right">
+                        Cross axis par items center me aa jate hain.
+                        Vertical centering ka sabse clean solution.
+                        Icons + text alignment me common hai.
+                        Old CSS hacks ki zarurat khatam karta hai.
+                        Flexbox ka killer feature mana jata hai.
+                    </div>
+                </div>
+
+                <!-- 16 -->
+                <div class="split-box">
+                    <div class="split-left">align-items: stretch</div>
+                    <div class="split-right">
+                        Default value hoti hai.
+                        Items cross axis me full stretch ho jate hain.
+                        Equal height columns ka illusion milta hai.
+                        Card layouts me natural feel deta hai.
+                        Height explicitly dene ki zarurat nahi hoti.
+                    </div>
+                </div>
+
+                <!-- ================= MULTI-LINE ================= -->
+
+                <!-- 17 -->
+                <div class="split-box">
+                    <div class="split-left">align-content</div>
+                    <div class="split-right">
+                        Multiple lines ke beech spacing control karta hai.
+                        Sirf tab kaam karta hai jab wrap enabled ho.
+                        Single line me iska koi effect nahi hota.
+                        Beginners aksar confuse ho jate hain.
+                        Grid-like spacing ke liye useful hai.
+                    </div>
+                </div>
+
+                <!-- 18 -->
+                <div class="split-box">
+                    <div class="split-left">align-content: center</div>
+                    <div class="split-right">
+                        Multiple rows ko container ke center me laata hai.
+                        Vertical grid alignment jaisa effect deta hai.
+                        Gallery layouts me use hota hai.
+                        align-items se bilkul different hai.
+                        Interview me difference pucha jata hai.
+                    </div>
+                </div>
+
+                <!-- ================= FLEX ITEMS ================= -->
+
+                <!-- 19 -->
+                <div class="split-box">
+                    <div class="split-left">flex-grow</div>
+                    <div class="split-right">
+                        Item ko extra available space lene deta hai.
+                        Default value 0 hoti hai.
+                        Proportional space distribution karta hai.
+                        Layout flexibility yahin se aati hai.
+                        Sidebar + content layout me common hai.
+                    </div>
+                </div>
+
+                <!-- 20 -->
+                <div class="split-box">
+                    <div class="split-left">flex-shrink</div>
+                    <div class="split-right">
+                        Container chhota hone par item shrink hota hai.
+                        Default value 1 hoti hai.
+                        0 dene par item shrink nahi hota.
+                        Overflow issues control karne me useful.
+                        Logos ke sath common use hota hai.
+                    </div>
+                </div>
+
+                <!-- 21 -->
+                <div class="split-box">
+                    <div class="split-left">flex-basis</div>
+                    <div class="split-right">
+                        Item ka initial size define karta hai.
+                        Width/height ka replacement samajh sakte ho.
+                        flex-grow/shrink se pehle apply hota hai.
+                        Auto hone par content size use hota hai.
+                        Responsive sizing me powerful hai.
+                    </div>
+                </div>
+
+                <!-- 22 -->
+                <div class="split-box">
+                    <div class="split-left">flex</div>
+                    <div class="split-right">
+                        flex-grow, flex-shrink, flex-basis ka shortcut hai.
+                        Example: flex: 1 0 200px;
+                        Production code me bahut common hai.
+                        Layout ratios easily control ho jate hain.
+                        Interview me shorthand explanation pucha jata hai.
+                    </div>
+                </div>
+
+                <!-- 23 -->
+                <div class="split-box">
+                    <div class="split-left">align-self</div>
+                    <div class="split-right">
+                        Individual item ka alignment override karta hai.
+                        align-items ke upar priority hoti hai.
+                        Specific item ko alag align karne me use hota hai.
+                        Cards me CTA button alignment example hai.
+                        Very useful but often ignored property.
+                    </div>
+                </div>
+
+                <!-- 24 -->
+                <div class="split-box">
+                    <div class="split-left">order</div>
+                    <div class="split-right">
+                        Visual order change karta hai.
+                        DOM order same rehta hai.
+                        Responsive layouts me reorder karne ke liye use hota hai.
+                        Accessibility issues ho sakte hain.
+                        Carefully use karna chahiye.
+                    </div>
+                </div>
+
+                <!-- 25 -->
+                <div class="split-box">
+                    <div class="split-left">gap</div>
+                    <div class="split-right">
+                        Items ke beech spacing set karta hai.
+                        Margin hacks ki zarurat khatam karta hai.
+                        Row aur column dono gap support karta hai.
+                        Clean aur predictable spacing deta hai.
+                        Modern CSS ka best addition hai.
+                    </div>
+                </div>
+
+            </section>
+            <section class="doc-section">
+                <h2>CSS Flexbox – Properties 25 to 50 (Advanced + Practical)</h2>
+
+                <!-- 25 (already gap covered, continue logically) -->
+
+                <!-- 26 -->
+                <div class="split-box">
+                    <div class="split-left">row-gap</div>
+                    <div class="split-right">
+                        Rows ke beech vertical spacing control karta hai.
+                        Ye sirf multi-line flex layouts me useful hota hai.
+                        flex-wrap ke sath use hota hai.
+                        Old margin hacks ka clean replacement hai.
+                        Card grids aur galleries me common hai.
+                    </div>
+                </div>
+
+                <!-- 27 -->
+                <div class="split-box">
+                    <div class="split-left">column-gap</div>
+                    <div class="split-right">
+                        Columns ke beech horizontal spacing set karta hai.
+                        Row direction me ye main axis gap ban jata hai.
+                        Margin-left/right ki zarurat nahi padti.
+                        Layout zyada predictable hota hai.
+                        Responsive spacing ke liye best option hai.
+                    </div>
+                </div>
+
+                <!-- 28 -->
+                <div class="split-box">
+                    <div class="split-left">place-content</div>
+                    <div class="split-right">
+                        align-content + justify-content ka shorthand hai.
+                        Multi-line flex layouts ke liye useful hai.
+                        Single-line layout me iska effect nahi hota.
+                        Code short aur readable banata hai.
+                        Interview me shorthand knowledge check hoti hai.
+                    </div>
+                </div>
+
+                <!-- 29 -->
+                <div class="split-box">
+                    <div class="split-left">place-items</div>
+                    <div class="split-right">
+                        align-items + justify-items ka shortcut hai.
+                        Flexbox me justify-items limited support deta hai.
+                        Mostly grid ke sath zyada useful hota hai.
+                        Flex me align-items ka replacement samjha ja sakta hai.
+                        Modern CSS shorthand ka example hai.
+                    </div>
+                </div>
+
+                <!-- 30 -->
+                <div class="split-box">
+                    <div class="split-left">min-width (flex item)</div>
+                    <div class="split-right">
+                        Flex items by default shrink ho jate hain.
+                        min-width: 0 dene se overflow issues solve hote hain.
+                        Text overflow ellipsis ke liye zaroori hota hai.
+                        Ye flexbox ka hidden but important rule hai.
+                        Beginners is bug me bahut fas jate hain.
+                    </div>
+                </div>
+
+                <!-- 31 -->
+                <div class="split-box">
+                    <div class="split-left">max-width (flex item)</div>
+                    <div class="split-right">
+                        Item ki maximum width restrict karta hai.
+                        Large screens par content ko control me rakhta hai.
+                        Cards aur sidebars ke liye common hai.
+                        Flex-grow ke sath combine hota hai.
+                        Responsive design ka important part hai.
+                    </div>
+                </div>
+
+                <!-- 32 -->
+                <div class="split-box">
+                    <div class="split-left">min-height (flex container)</div>
+                    <div class="split-right">
+                        Container ki minimum height set karta hai.
+                        Sticky footer layouts me bahut use hota hai.
+                        Full-page layouts ke liye common hai.
+                        align-items ke behaviour ko affect karta hai.
+                        Layout stability improve hoti hai.
+                    </div>
+                </div>
+
+                <!-- 33 -->
+                <div class="split-box">
+                    <div class="split-left">max-height (flex container)</div>
+                    <div class="split-right">
+                        Container ki maximum height limit karta hai.
+                        Scrollable sections banane me useful hai.
+                        Overflow ke sath use hota hai.
+                        Dashboards aur panels me common hai.
+                        Mobile UX control me madad karta hai.
+                    </div>
+                </div>
+
+                <!-- 34 -->
+                <div class="split-box">
+                    <div class="split-left">overflow (flex context)</div>
+                    <div class="split-right">
+                        Flex items overflow hone par behaviour control karta hai.
+                        Text, cards cut ya scroll ho sakte hain.
+                        Overflow hidden flexbox me common bug create karta hai.
+                        Sticky aur absolute items par effect hota hai.
+                        Carefully use karna chahiye.
+                    </div>
+                </div>
+
+                <!-- 35 -->
+                <div class="split-box">
+                    <div class="split-left">flex: 1</div>
+                    <div class="split-right">
+                        flex-grow:1, flex-shrink:1, flex-basis:0 ka shortcut hai.
+                        Items equal width le lete hain.
+                        Columns layout banane ka easiest way hai.
+                        Sidebar + content layouts me popular hai.
+                        Interview me iska meaning pucha jata hai.
+                    </div>
+                </div>
+
+                <!-- 36 -->
+                <div class="split-box">
+                    <div class="split-left">flex: auto</div>
+                    <div class="split-right">
+                        flex-grow:1, flex-shrink:1, flex-basis:auto hota hai.
+                        Content size ke hisab se grow karta hai.
+                        Text-heavy layouts me useful hai.
+                        flex:1 se behaviour thoda different hota hai.
+                        Interview me difference pucha ja sakta hai.
+                    </div>
+                </div>
+
+                <!-- 37 -->
+                <div class="split-box">
+                    <div class="split-left">flex: none</div>
+                    <div class="split-right">
+                        flex-grow:0, flex-shrink:0 hota hai.
+                        Item fixed size ka ho jata hai.
+                        Logos aur icons ke liye common hai.
+                        Shrink hone se bachata hai.
+                        Layout control me madad karta hai.
+                    </div>
+                </div>
+
+                <!-- 38 -->
+                <div class="split-box">
+                    <div class="split-left">align-self: flex-start</div>
+                    <div class="split-right">
+                        Individual item ko start par align karta hai.
+                        align-items ko override karta hai.
+                        Cards me button alignment ke liye common hai.
+                        Specific item highlight karne me useful hai.
+                        Fine-grained control deta hai.
+                    </div>
+                </div>
+
+                <!-- 39 -->
+                <div class="split-box">
+                    <div class="split-left">align-self: center</div>
+                    <div class="split-right">
+                        Sirf ek item ko center me align karta hai.
+                        Mixed-height items ke sath useful hai.
+                        CTA buttons ke liye common use-case hai.
+                        Layout flexibility increase karta hai.
+                        Overuse se inconsistency aa sakti hai.
+                    </div>
+                </div>
+
+                <!-- 40 -->
+                <div class="split-box">
+                    <div class="split-left">align-self: stretch</div>
+                    <div class="split-right">
+                        Item ko cross axis me stretch karta hai.
+                        align-items: stretch jaisa hi behave karta hai.
+                        Height equalization ke liye useful hai.
+                        Card layouts me common hai.
+                        Default behaviour bhi ho sakta hai.
+                    </div>
+                </div>
+
+                <!-- 41 -->
+                <div class="split-box">
+                    <div class="split-left">order: 0</div>
+                    <div class="split-right">
+                        Default visual order hota hai.
+                        DOM order ke sath match karta hai.
+                        Negative aur positive values allowed hoti hain.
+                        Responsive reorder ke liye base value hai.
+                        Accessibility ka dhyan rakhna zaroori hai.
+                    </div>
+                </div>
+
+                <!-- 42 -->
+                <div class="split-box">
+                    <div class="split-left">order: -1</div>
+                    <div class="split-right">
+                        Item ko baaki sabse pehle dikha deta hai.
+                        Mobile-first layouts me common hai.
+                        Visual order badalta hai, DOM nahi.
+                        Screen readers ke liye risky ho sakta hai.
+                        Interview me accessibility mention karna important hai.
+                    </div>
+                </div>
+
+                <!-- 43 -->
+                <div class="split-box">
+                    <div class="split-left">flex container height auto</div>
+                    <div class="split-right">
+                        Default behaviour hota hai.
+                        Content ke hisab se height adjust hoti hai.
+                        align-items behaviour isi par depend karta hai.
+                        Vertical centering tabhi kaam karegi jab height defined ho.
+                        Beginners yahin confuse hote hain.
+                    </div>
+                </div>
+
+                <!-- 44 -->
+                <div class="split-box">
+                    <div class="split-left">height: 100% (flex parent)</div>
+                    <div class="split-right">
+                        Child flex alignment ke liye zaroori hota hai.
+                        Vertical centering ke liye parent height defined honi chahiye.
+                        Full-height layouts me common hai.
+                        HTML, body height chain samajhna zaroori hai.
+                        Interview me ye classic bug pucha jata hai.
+                    </div>
+                </div>
+
+                <!-- 45 -->
+                <div class="split-box">
+                    <div class="split-left">min-height: 100vh</div>
+                    <div class="split-right">
+                        Full viewport height layouts banata hai.
+                        Sticky footer pattern ka base hai.
+                        Flexbox ke sath perfect kaam karta hai.
+                        Mobile viewport issues ka dhyan rakhna padta hai.
+                        Modern layouts ka core pattern hai.
+                    </div>
+                </div>
+
+                <!-- 46 -->
+                <div class="split-box">
+                    <div class="split-left">align-items baseline</div>
+                    <div class="split-right">
+                        Text baseline ke according align karta hai.
+                        Different font sizes ke sath useful hai.
+                        Forms aur text-heavy layouts me common hai.
+                        Visual polish improve karta hai.
+                        Rare but powerful property hai.
+                    </div>
+                </div>
+
+                <!-- 47 -->
+                <div class="split-box">
+                    <div class="split-left">flex-wrap: wrap-reverse</div>
+                    <div class="split-right">
+                        Items reverse direction me wrap hote hain.
+                        Rarely use hota hai.
+                        Specific design cases me helpful ho sakta hai.
+                        Debugging thoda tricky hota hai.
+                        Interview me conceptual question ban sakta hai.
+                    </div>
+                </div>
+
+                <!-- 48 -->
+                <div class="split-box">
+                    <div class="split-left">direction (rtl/ltr)</div>
+                    <div class="split-right">
+                        Text direction flexbox behaviour ko affect karti hai.
+                        row direction rtl me reverse ho jati hai.
+                        Internationalization me important hai.
+                        Arabic/Hebrew layouts ke liye useful hai.
+                        Interview me advanced topic mana jata hai.
+                    </div>
+                </div>
+
+                <!-- 49 -->
+                <div class="split-box">
+                    <div class="split-left">writing-mode</div>
+                    <div class="split-right">
+                        Vertical text layouts ke liye use hota hai.
+                        Flex axis behaviour change ho jata hai.
+                        East Asian layouts me common hai.
+                        Rare but spec-compliant feature hai.
+                        Interview me bonus knowledge maana jata hai.
+                    </div>
+                </div>
+
+                <!-- 50 -->
+                <div class="split-box">
+                    <div class="split-left">flexbox fallback strategy</div>
+                    <div class="split-right">
+                        Old browsers ke liye fallback plan zaroori hota hai.
+                        display:block ya inline-block fallback hota hai.
+                        Progressive enhancement follow ki jati hai.
+                        Critical layouts ka backup hona chahiye.
+                        Interview me production thinking reflect hoti hai.
+                    </div>
+                </div>
+
+            </section>
+
+        </main>
+    </div>
+
+    <div id="footer"></div>
+
+    <script>
+        function load(id, file, callback) {
+            fetch(file)
+                .then(r => r.text())
+                .then(d => {
+                    document.getElementById(id).innerHTML = d;
+                    if (callback) callback();
+                });
+        }
+
+        function setActiveLink() {
+            const current = location.pathname.split("/").pop();
+            document.querySelectorAll(".sidebar a").forEach(a => {
+                if (a.getAttribute("href") === current) {
+                    a.classList.add("active");
+                }
+            });
+        }
+
+        load("header", "partials/header.html");
+        load("sidebar", "partials/sidebar.html", setActiveLink);
+        load("footer", "partials/footer.html");
+    </script>
+
+</body>
+
+</html>

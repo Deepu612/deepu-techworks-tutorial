@@ -1,0 +1,330 @@
+/* =====================================================
+    THEME VARIABLES
+===================================================== */
+:root {
+    --theme-color: #0f172a;
+    --theme-active: #2563eb;
+    --sidebar-bg: #020617;
+    --page-bg: #f4f6f8;
+    --border: #e5e7eb;
+    --text-dark: #0f172a;
+    --text-light: #475569;
+}
+
+/* =====================================================
+    RESET & BASE
+===================================================== */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: var(--page-bg);
+    color: #111;
+    line-height: 1.7;
+}
+
+/* =====================================================
+    HEADER
+===================================================== */
+
+#header {
+    position: sticky;
+    top: 0px;
+    z-index: 9999;
+}
+
+.top-header {
+    background: linear-gradient(135deg, #020617, #0f172a);
+    color: #fff;
+    padding: 18px 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid rgba(255, 255, 255, .08);
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.header-left h1 {
+    margin: 0;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.brand-dot {
+    width: 10px;
+    height: 10px;
+    background: var(--theme-active);
+    border-radius: 50%;
+}
+
+.header-right {
+    font-size: 14px;
+    color: #cbd5f5;
+}
+
+/* =====================================================
+    LAYOUT (Updated for content scrolling)
+===================================================== */
+.layout {
+    display: flex;
+    /* हेडर के नीचे की पूरी जगह ले लो */
+    height: calc(100vh - 72px); 
+    overflow: hidden; /* लेआउट के बाहर कुछ भी स्क्रॉल न हो */
+}
+
+/* =====================================================
+    SIDEBAR SCROLLBAR CUSTOMIZATION (For WebKit Browsers)
+===================================================== */
+
+/* 1. स्क्रोलबार की चौड़ाई / मोटाई */
+.sidebar::-webkit-scrollbar {
+    width: 8px;
+}
+
+/* 2. स्क्रोलबार ट्रैक (पृष्ठभूमि) */
+.sidebar::-webkit-scrollbar-track {
+    background: var(--sidebar-bg);
+}
+
+/* 3. स्क्रोलबार हैंडल (जिसे आप खींचते हैं) */
+.sidebar::-webkit-scrollbar-thumb {
+    background: #374151;
+    border-radius: 10px;
+}
+
+/* 4. हैंडल पर माउस ले जाने पर रंग (वैकल्पिक) */
+.sidebar::-webkit-scrollbar-thumb:hover {
+    background: var(--theme-active);
+}
+
+/* =====================================================
+    SIDEBAR
+===================================================== */
+.sidebar {
+    width: 260px;
+    background: var(--sidebar-bg);
+    padding: 20px;
+    height: 100%; /* लेआउट की ऊंचाई के बराबर */
+    position: sticky;
+    top: 0;
+    overflow-y: auto; /* स्क्रोलबार सक्षम करें */
+    border-right: 1px solid rgba(255, 255, 255, .06);
+}
+
+.sidebar h3 {
+    color: #94a3b8;
+    font-size: 12px;
+    margin: 22px 0 10px;
+    text-transform: uppercase;
+    letter-spacing: .6px;
+}
+
+.sidebar a {
+    display: block;
+    color: #e5e7eb;
+    text-decoration: none;
+    padding: 10px 12px;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: .2s;
+}
+
+.sidebar a:hover {
+    background: rgba(255, 255, 255, .08);
+}
+
+.sidebar a.active {
+    background: var(--theme-active);
+    color: #fff;
+    font-weight: 600;
+}
+
+/* =====================================================
+    CONTENT SCROLLBAR CUSTOMIZATION (For WebKit Browsers)
+===================================================== */
+
+/* 1. स्क्रोलबार की चौड़ाई */
+.content::-webkit-scrollbar {
+    width: 8px;
+}
+
+/* 2. स्क्रोलबार ट्रैक (पृष्ठभूमि) */
+.content::-webkit-scrollbar-track {
+    background: var(--page-bg);
+}
+
+/* 3. स्क्रोलबार हैंडल */
+.content::-webkit-scrollbar-thumb {
+    background: #94a3b8; /* हल्का ग्रे रंग */
+    border-radius: 10px;
+    border: 2px solid var(--page-bg); /* पृष्ठभूमि से मिलान करने के लिए बॉर्डर */
+}
+
+/* 4. हैंडल पर माउस ले जाने पर रंग */
+.content::-webkit-scrollbar-thumb:hover {
+    background: #64748b; /* थोड़ा गहरा ग्रे */
+}
+
+
+/* =====================================================
+    CONTENT (Updated for content scrolling)
+===================================================== */
+.content {
+    flex: 1;
+    padding: 35px 40px;
+    overflow-y: auto; /* स्क्रोलबार सक्षम करें */
+}
+
+.content h2 {
+    margin-top: 0;
+    font-size: 28px;
+    color: var(--text-dark);
+}
+
+.content h3 {
+    margin-top: 35px;
+    color: #1e293b;
+}
+
+.content p {
+    color: #1f2937;
+    margin: 12px 0;
+}
+
+/* =====================================================
+    DOC SECTIONS
+===================================================== */
+.doc-section {
+    margin-bottom: 45px;
+}
+
+.lead {
+    font-size: 17px;
+}
+
+.note {
+    background: #eef2ff;
+    border-left: 4px solid var(--theme-active);
+    padding: 12px 15px;
+    margin: 15px 0;
+    color: #1e293b;
+}
+
+/* =====================================================
+    SPLIT BOX (PROPERTY / EXPLANATION)
+===================================================== */
+.split-box {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 20px;
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 18px;
+    margin: 16px 0;
+}
+
+.split-left {
+    font-weight: 600;
+    color: var(--theme-active);
+}
+
+.split-left.code {
+    background: #020617;
+    color: #e5e7eb;
+    padding: 12px;
+    border-radius: 8px;
+    overflow: auto;
+    font-size: 14px;
+}
+
+.split-right {
+    color: #1f2937;
+}
+
+/* =====================================================
+    CODE BLOCK
+===================================================== */
+pre {
+    margin: 0;
+}
+
+pre code {
+    font-family: Consolas, monospace;
+}
+
+/* =====================================================
+    INTERVIEW Q&A
+===================================================== */
+.qa-split {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 20px;
+    background: #f8fafc;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 16px;
+    margin: 14px 0;
+}
+
+.qa-question {
+    font-weight: 600;
+    color: #0f172a;
+}
+
+.qa-answer {
+    color: #1f2937;
+}
+
+/* =====================================================
+    FOOTER
+===================================================== */
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #e5e7eb;
+    font-size: 13px;
+    color: #374151;
+}
+
+#footer {
+    position: sticky;
+    bottom: 0px;
+}
+
+/* =====================================================
+    RESPONSIVE
+===================================================== */
+@media(max-width:900px) {
+    .layout {
+        flex-direction: column;
+        /* छोटे स्क्रीन पर ऊंचाई हटाएं ताकि सामग्री स्क्रॉल हो सके */
+        height: auto; 
+        overflow: visible; 
+    }
+
+    .sidebar {
+        width: 100%;
+        height: auto;
+        position: relative;
+        overflow: auto; /* स्क्रोलिंग सक्षम रखें */
+    }
+
+    .content {
+        padding: 25px;
+        overflow: visible; /* छोटे स्क्रीन पर कंटेंट को पूरे पेज के साथ स्क्रॉल करने दें */
+    }
+
+    .split-box,
+    .qa-split {
+        grid-template-columns: 1fr;
+    }
+}

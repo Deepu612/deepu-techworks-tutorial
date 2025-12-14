@@ -1,0 +1,772 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>HTML Basics – Tags & Properties | Deepu Techworks</title>
+    <link rel="stylesheet" href="assets/common.css">
+</head>
+
+<body>
+
+    <div id="header"></div>
+
+    <div class="layout">
+        <div id="sidebar"></div>
+
+        <!-- ✅ ONLY ONE MAIN -->
+        <main class="content">
+            <h2>Deepu Techworks Tutorial</h2>
+            <section class="doc-section">
+                <h3>CSS Position – 50 Real-Life Layout Examples (Layout Focused)</h3>
+
+                <!-- 1 -->
+                <div class="example-card">
+                    <h4>1. Fixed Header (Always Visible)</h4>
+                    <p>
+                        Desktop websites me header ko hamesha visible rakhna common requirement hoti hai.
+                        Is case me header ko <code>position: fixed; top: 0;</code> diya jata hai.
+                        Header viewport ke top par chipak jata hai aur scroll ke sath move nahi karta.
+                        Problem tab aati hai jab content header ke neeche chala jata hai.
+                        Isliye body ya main content ko <code>margin-top</code> dena zaroori hota hai.
+                        Agar margin na diya jaye to text header ke peeche chhup jata hai.
+                        Ye galti seniors bhi kar dete hain.
+                        Interview me fixed header + spacing ka question common hai.
+                    </p>
+                </div>
+
+                <!-- 2 -->
+                <div class="example-card">
+                    <h4>2. Sticky Header (Scroll ke baad chipakna)</h4>
+                    <p>
+                        Sticky header pehle normal flow me hota hai.
+                        Jab user scroll karta hai aur header top touch karta hai tab wo chipak jata hai.
+                        Iske liye <code>position: sticky; top: 0;</code> use hota hai.
+                        Ye fixed jaisa nahi hota, kyunki parent ke andar hi kaam karta hai.
+                        Parent ke end par aate hi sticky ka effect khatam ho jata hai.
+                        Agar parent par <code>overflow: hidden</code> ho to sticky kaam nahi karega.
+                        Ye confusion ka sabse bada reason hai.
+                        Interview me sticky vs fixed ka deep comparison pucha jata hai.
+                    </p>
+                </div>
+
+                <!-- 3 -->
+                <div class="example-card">
+                    <h4>3. Footer Kab Dikhe? (Short vs Long Page)</h4>
+                    <p>
+                        Short content wali page par footer ko bottom par dikhana hota hai.
+                        Long content par footer scroll ke baad dikhna chahiye.
+                        Yahan <code>position: fixed</code> use karna galat hota hai.
+                        Footer ko normal flow me hi rehne dena best practice hai.
+                        Layout ko flex ya min-height se manage kiya jata hai.
+                        Fixed footer tab use hota hai jab action hamesha visible ho.
+                        Galat footer positioning UX bigaad deti hai.
+                        Interview me “footer kab fixed hona chahiye?” pucha jata hai.
+                    </p>
+                </div>
+
+                <!-- 4 -->
+                <div class="example-card">
+                    <h4>4. Fixed Footer (Mobile CTA)</h4>
+                    <p>
+                        Mobile websites me “Buy Now” ya “Call” button footer me fixed hota hai.
+                        Iske liye footer ko <code>position: fixed; bottom: 0;</code> dete hain.
+                        Ye viewport ke bottom par hamesha visible rehta hai.
+                        Issue tab aata hai jab content ke last ka part footer ke peeche chala jata hai.
+                        Isliye content me bottom padding dena zaroori hota hai.
+                        Desktop me ye approach avoid ki jati hai.
+                        Interview me mobile vs desktop footer behaviour pucha jata hai.
+                    </p>
+                </div>
+
+                <!-- 5 -->
+                <div class="example-card">
+                    <h4>5. Sidebar Fixed, Content Scroll</h4>
+                    <p>
+                        Dashboards me sidebar fixed hota hai aur main content scroll hota hai.
+                        Sidebar ko <code>position: fixed; left: 0;</code> diya jata hai.
+                        Main content ko sidebar ki width ke barabar margin diya jata hai.
+                        Galti tab hoti hai jab responsive view me sidebar hide nahi hota.
+                        Mobile me fixed sidebar UX destroy kar deta hai.
+                        Isliye media queries ke sath position change hoti hai.
+                        Interview me dashboard layout example common hai.
+                    </p>
+                </div>
+
+                <!-- 6 -->
+                <div class="example-card">
+                    <h4>6. Absolute Badge on Card</h4>
+                    <p>
+                        Product card par “Sale” ya “New” badge dikhana common hai.
+                        Card ko <code>position: relative</code> diya jata hai.
+                        Badge ko <code>position: absolute; top: 0; right: 0;</code>.
+                        Agar parent relative nahi hoga to badge page ke corner me chala jayega.
+                        Ye beginner ki sabse common mistake hai.
+                        Layout toot jata hai bina error ke.
+                        Interview me relative + absolute golden rule pucha jata hai.
+                    </p>
+                </div>
+
+                <!-- 7 -->
+                <div class="example-card">
+                    <h4>7. Modal Center on Screen</h4>
+                    <p>
+                        Modal ko screen ke center me dikhana real-life need hai.
+                        Modal wrapper ko <code>position: fixed</code> dete hain.
+                        Phir <code>top: 50%; left: 50%</code> aur transform use hota hai.
+                        Agar transform na ho to modal corner se offset dikhega.
+                        Ye classic centering bug hai.
+                        Flex se bhi center ho sakta hai, par position method interview favourite hai.
+                        Senior developers bhi yahan confuse hote hain.
+                    </p>
+                </div>
+
+                <!-- 8 -->
+                <div class="example-card">
+                    <h4>8. Full Screen Overlay (Background Blur)</h4>
+                    <p>
+                        Modal ke peeche dark overlay dikhana common UX hai.
+                        Overlay ko <code>position: fixed; inset: 0;</code> diya jata hai.
+                        Ye pura viewport cover karta hai.
+                        Agar absolute use kiya to scroll ke sath overlay move karega.
+                        Ye galti aksar hoti hai.
+                        Z-index highest rakhna zaroori hota hai.
+                        Interview me overlay vs modal layer puchi jati hai.
+                    </p>
+                </div>
+
+                <!-- 9 -->
+                <div class="example-card">
+                    <h4>9. Sticky Table Header</h4>
+                    <p>
+                        Large tables me header ko visible rakhna zaroori hota hai.
+                        <code>position: sticky; top: 0;</code> table header par lagaya jata hai.
+                        Parent container scrollable hona chahiye.
+                        Agar table wrapper par overflow hidden ho to sticky fail karega.
+                        Ye bahut common real-life bug hai.
+                        Users ko data samajhna easy hota hai isse.
+                        Interview me data table UX ka example pucha jata hai.
+                    </p>
+                </div>
+
+                <!-- 10 -->
+                <div class="example-card">
+                    <h4>10. Floating Action Button (FAB)</h4>
+                    <p>
+                        Chat ya help button screen ke corner me floating hota hai.
+                        Iske liye <code>position: fixed; bottom; right;</code> use hota hai.
+                        Button scroll ke sath hamesha visible rehta hai.
+                        Mobile UX me ye bahut popular hai.
+                        Desktop me zyada use karne se distraction hota hai.
+                        Z-index sahi na ho to button hide ho sakta hai.
+                        Interview me FAB example pucha jata hai.
+                    </p>
+                </div>
+
+                <!-- 11 to 50 -->
+
+
+            </section>
+
+            <section class="doc-section">
+
+                <!-- 11 -->
+                <div class="example-card">
+                    <h4>11. Fixed Header + Fixed Footer (Double Fixed Layout)</h4>
+                    <p>
+                        Kabhi-kabhi requirement hoti hai header aur footer dono fixed rahen.
+                        Header <code>top:0</code> aur footer <code>bottom:0</code par hota hai.
+      Beech ka content hi scroll karta hai.
+      Galti tab hoti hai jab beech ke content ko height nahi di jati.
+      Result: content header ya footer ke peeche chhup jata hai.
+      Solution: content ko <code>calc(100vh - header - footer)</code dena.
+      Ye layout dashboards me common hai.
+      Interview me ye advanced layout scenario mana jata hai.
+    </p>
+  </div>
+
+  <!-- 12 -->
+  <div class="example-card">
+    <h4>12. Header Fixed but Footer Normal</h4>
+    <p>
+      Zyada tar websites me sirf header fixed hota hai.
+      Footer hamesha page ke end me hi dikhna chahiye.
+      Galti ye hoti hai ki footer ko bhi fixed kar dete hain.
+      Isse long pages par footer hamesha dikhta rehta hai, jo galat UX hai.
+      Correct approach: footer ko normal flow me rehne do.
+      Header ke niche content ko margin/padding do.
+      Interview me “footer kab fixed nahi hona chahiye” pucha jata hai.
+    </p>
+  </div>
+
+  <!-- 13 -->
+  <div class="example-card">
+    <h4>13. Sticky Header inside Scrollable Container</h4>
+    <p>
+      Kabhi poora page scroll nahi hota, sirf ek section scroll hota hai.
+      Us section ke header ko sticky banana hota hai.
+      Sticky sirf us parent container ke andar kaam karega.
+      Agar container par overflow set nahi hai, sticky kaam nahi karega.
+      Ye bahut common confusion hai.
+      Isliye sticky header hamesha scrollable parent ke sath test karo.
+      Interview me container-based sticky example aata hai.
+    </p>
+  </div>
+
+  <!-- 14 -->
+  <div class="example-card">
+    <h4>14. Sticky Sidebar (Scroll ke sath chipakna)</h4>
+    <p>
+      Blogs me sidebar ads ya TOC sticky hota hai.
+      Sidebar pehle normal flow me hota hai.
+      Scroll ke baad top se chipak jata hai.
+      Parent ka height aur overflow yahan critical hota hai.
+      Agar parent chhota hai to sidebar jaldi ruk jata hai.
+      Ye behaviour samajhna bahut zaroori hai.
+      Interview me sticky sidebar vs fixed sidebar compare hota hai.
+    </p>
+  </div>
+
+  <!-- 15 -->
+  <div class="example-card">
+    <h4>15. Fixed Sidebar + Scrollable Content</h4>
+    <p>
+      Admin panels me sidebar fixed hota hai.
+      Content area alag se scroll karta hai.
+      Sidebar ko viewport height di jati hai.
+      Content ko sidebar ke width ke hisab se margin diya jata hai.
+      Galti tab hoti hai jab mobile view me sidebar fixed rehta hai.
+      Mobile UX isse completely break ho jata hai.
+      Interview me responsive sidebar behaviour pucha jata hai.
+    </p>
+  </div>
+
+  <!-- 16 -->
+  <div class="example-card">
+    <h4>16. Header Overlap Issue (Classic Bug)</h4>
+    <p>
+      Fixed header lagane ke baad content upar chala jata hai.
+      Ye sabse common CSS Position bug hai.
+      Reason: header normal flow se bahar hota hai.
+      Browser content ko header ke neeche adjust nahi karta.
+      Solution: body ya main content me top padding do.
+      Ye padding header ki height ke barabar honi chahiye.
+      Interview me ye bug explain karna plus point hota hai.
+    </p>
+  </div>
+
+  <!-- 17 -->
+  <div class="example-card">
+    <h4>17. Footer Content Hide Bug (Mobile)</h4>
+    <p>
+      Mobile me fixed footer ke niche content chhup jata hai.
+      User last item tak scroll nahi kar pata.
+      Ye bahut serious UX issue hai.
+      Solution: content ke bottom me extra padding do.
+      Padding footer height ke barabar honi chahiye.
+      Ye bug production me bahut baar milta hai.
+      Interview me mobile fixed footer pitfalls puchte hain.
+    </p>
+  </div>
+
+  <!-- 18 -->
+  <div class="example-card">
+    <h4>18. Modal Scroll Confusion</h4>
+    <p>
+      Modal open hone par background scroll nahi hona chahiye.
+      Modal ke content ko hi scroll karna chahiye.
+      Galti: modal absolute hota hai aur body scroll karti rehti hai.
+      Correct: overlay fixed + body scroll lock.
+      Modal content ke liye inner scroll container banao.
+      Ye UX ka important part hai.
+      Interview me modal scroll handling puchi jati hai.
+    </p>
+  </div>
+
+  <!-- 19 -->
+  <div class="example-card">
+    <h4>19. Z-Index Fail in Header + Dropdown</h4>
+    <p>
+      Header ke dropdown menu kabhi-kabhi content ke peeche chala jata hai.
+      Reason: kisi parent ne stacking context bana liya hota hai.
+      Sirf z-index badhane se issue solve nahi hota.
+      Parent hierarchy samajhna zaroori hota hai.
+      Transform ya position property culprit hoti hai.
+      Ye issue seniors ko bhi confuse karta hai.
+      Interview me z-index fail ka real case pucha jata hai.
+    </p>
+  </div>
+
+  <!-- 20 -->
+  <div class="example-card">
+    <h4>20. Absolute Footer inside Card</h4>
+    <p>
+      Card ke andar CTA button bottom me align karna hota hai.
+      Card ko relative aur footer ko absolute dete hain.
+      Footer hamesha card ke bottom me rahega.
+      Content kam ya zyada ho, layout stable rehta hai.
+      Galti tab hoti hai jab card ki height auto ho.
+      Height control karna zaroori hota hai.
+      Interview me card internal layout example pucha jata hai.
+    </p>
+  </div>
+
+  <!-- 21 -->
+  <div class="example-card">
+    <h4>21. Header Hide on Scroll (Advanced UX)</h4>
+    <p>
+      Kuch websites scroll down par header hide kar deti hain.
+      Scroll up par header wapas aa jata hai.
+      Isme position fixed + JS logic use hota hai.
+      Galti: sirf CSS se ye expect karna.
+      CSS sirf positioning control karta hai, logic nahi.
+      UX improve hota hai but complexity badhti hai.
+      Interview me CSS + JS responsibility ka question aata hai.
+    </p>
+  </div>
+
+  <!-- 22 -->
+  <div class="example-card">
+    <h4>22. Sticky Footer (Not Fixed)</h4>
+    <p>
+      Sticky footer ka matlab fixed footer nahi hota.
+      Page short ho to footer bottom pe ho.
+      Page long ho to footer end me scroll ke baad aaye.
+      Ye layout flexbox + min-height se solve hota hai.
+      Position fixed yahan galat choice hoti hai.
+      Ye concept beginners ko confuse karta hai.
+      Interview me sticky footer meaning pucha jata hai.
+    </p>
+  </div>
+
+  <!-- 23 -->
+  <div class="example-card">
+    <h4>23. Multiple Fixed Elements Conflict</h4>
+    <p>
+      Kabhi header, chat button aur cookie bar sab fixed hote hain.
+      Ye ek-dusre ke upar aa jate hain.
+      Z-index aur spacing ka proper plan zaroori hota hai.
+      Har fixed element ka area reserve karo.
+      Bina planning ke UI clutter ho jata hai.
+      Ye real-world production issue hai.
+      Interview me multiple fixed elements scenario aata hai.
+    </p>
+  </div>
+
+  <!-- 24 -->
+  <div class="example-card">
+    <h4>24. Sticky + Fixed Mix-up</h4>
+    <p>
+      Developers sticky ko fixed samajh lete hain.
+      Sticky parent ke andar hi kaam karta hai.
+      Fixed viewport ke relative hota hai.
+      Is misunderstanding se layout bugs aate hain.
+      Scroll behaviour galat ho jata hai.
+      Dono ka use-case alag-alag hai.
+      Interview me ye conceptual clarity test hoti hai.
+    </p>
+  </div>
+
+  <!-- 25 -->
+  <div class="example-card">
+    <h4>25. Position Debugging in Real Projects</h4>
+    <p>
+      Jab layout galat lage, pehle position check karo.
+      Parent aur child dono ki position dekho.
+      Overflow aur transform properties inspect karo.
+      Temporary borders lagakar boundaries samjho.
+      DevTools se stacking context identify karo.
+      Ye debugging skill experience se aati hai.
+      Interview me approach batana knowledge dikhata hai.
+    </p>
+  </div>
+
+</section>
+
+<section class="doc-section">
+
+  <!-- 26 -->
+  <div class="example-card">
+    <h4>26. Mobile Browser Address Bar Issue (Fixed Elements)</h4>
+    <p>
+      Mobile browsers me address bar hide/show hoti rehti hai.
+      Fixed header/footer ke sath layout jump karta hai.
+      100vh use karne se content cut ho jata hai.
+      Solution: modern viewport units (svh, dvh) use karo.
+      Fixed elements ko minimum height ke sath design karo.
+      Testing sirf desktop pe karna badi galti hoti hai.
+      Interview me mobile viewport issue pucha jata hai.
+    </p>
+  </div>
+
+  <!-- 27 -->
+  <div class="example-card">
+    <h4>27. Sticky Sidebar Stops Too Early</h4>
+    <p>
+      Sticky sidebar expected se pehle ruk jata hai.
+      Reason: parent container ki height kam hoti hai.
+      Sticky element parent ke end par aake stop ho jata hai.
+      Developers isse bug samajh lete hain.
+      Actually ye sticky ka correct behaviour hai.
+      Parent structure sahi design karna zaroori hota hai.
+      Interview me sticky parent dependency puchi jati hai.
+    </p>
+  </div>
+
+  <!-- 28 -->
+  <div class="example-card">
+    <h4>28. Absolute Element Cutting Outside Card</h4>
+    <p>
+      Absolute positioned element card se bahar nikal jata hai.
+      Parent par <code>overflow: hidden</code> laga hota hai.
+                        Is wajah se element cut ho jata hai.
+                        Badges aur tooltips me ye issue common hai.
+                        Overflow ka decision UX ke hisab se lena chahiye.
+                        Galat overflow layout tod deta hai.
+                        Interview me overflow + position ka relation pucha jata hai.
+                    </p>
+                </div>
+
+                <!-- 29 -->
+                <div class="example-card">
+                    <h4>29. Tooltip Hidden Behind Other Sections</h4>
+                    <p>
+                        Tooltip sahi position me hota hai par dikhai nahi deta.
+                        Reason: kisi parent ne stacking context bana liya hota hai.
+                        Sirf tooltip ka z-index badhane se problem solve nahi hoti.
+                        Parent hierarchy check karni padti hai.
+                        Transform ya opacity culprit hoti hai.
+                        Ye real production bug hai.
+                        Interview me z-index + stacking context puchte hain.
+                    </p>
+                </div>
+
+                <!-- 30 -->
+                <div class="example-card">
+                    <h4>30. Fixed Header with Anchor Links</h4>
+                    <p>
+                        Anchor link click karne par section header ke peeche chhup jata hai.
+                        Fixed header scroll offset ko cover kar leta hai.
+                        Ye documentation websites me common problem hai.
+                        Solution: scroll-margin-top ya extra offset.
+                        Beginners is bug ko ignore kar dete hain.
+                        UX aur accessibility dono impact hoti hai.
+                        Interview me anchor + fixed header issue pucha jata hai.
+                    </p>
+                </div>
+
+                <!-- 31 -->
+                <div class="example-card">
+                    <h4>31. Sticky Element Not Working</h4>
+                    <p>
+                        Developer ne sticky lagaya par kaam nahi kar raha.
+                        Reason: parent par overflow hidden / auto laga hota hai.
+                        Sticky sirf scrollable container me kaam karta hai.
+                        Ye CSS ka sabse confusing behaviour hai.
+                        Debugging ke bina samajh nahi aata.
+                        Sticky ko simple fixed samajhna galat hai.
+                        Interview me sticky failure reason common hai.
+                    </p>
+                </div>
+
+                <!-- 32 -->
+                <div class="example-card">
+                    <h4>32. Fixed Header Covering Modal</h4>
+                    <p>
+                        Modal open hota hai par header ke neeche chala jata hai.
+                        Header ka z-index modal se zyada hota hai.
+                        Result: modal ka top part hide ho jata hai.
+                        Modal overlay ko highest z-index dena chahiye.
+                        Layering ka plan pehle se hona chahiye.
+                        Ye bug production me frequently dikhta hai.
+                        Interview me layering strategy puchte hain.
+                    </p>
+                </div>
+
+                <!-- 33 -->
+                <div class="example-card">
+                    <h4>33. Footer Overlapping Content on Small Screens</h4>
+                    <p>
+                        Fixed footer small screens par content overlap karta hai.
+                        Vertical space already kam hoti hai.
+                        User important content miss kar deta hai.
+                        Mobile me fixed footer limited use-case ke liye hota hai.
+                        Bottom padding dena compulsory hota hai.
+                        Desktop logic mobile par copy karna galat hai.
+                        Interview me responsive footer behaviour pucha jata hai.
+                    </p>
+                </div>
+
+                <!-- 34 -->
+                <div class="example-card">
+                    <h4>34. Absolute Positioned Icons Breaking Responsiveness</h4>
+                    <p>
+                        Icons absolute hone ki wajah se responsive break ho jata hai.
+                        Screen size change hone par icon galat jagah chala jata hai.
+                        Absolute pixel values ka overuse reason hota hai.
+                        Relative units ya media queries use karni chahiye.
+                        Absolute ko flexible design ke sath use karo.
+                        Ye mistake beginners se leke seniors tak karte hain.
+                        Interview me responsive positioning puchi jati hai.
+                    </p>
+                </div>
+
+                <!-- 35 -->
+                <div class="example-card">
+                    <h4>35. Modal Scroll Jank Issue</h4>
+                    <p>
+                        Modal ke andar scroll lagta hai par background bhi scroll hota hai.
+                        Ye confusing user experience create karta hai.
+                        Body scroll lock nahi kiya jata.
+                        Position fixed ke sath overflow control zaroori hota hai.
+                        iOS browsers me ye issue zyada dikhta hai.
+                        Proper scroll strategy plan karni chahiye.
+                        Interview me modal scroll handling pucha jata hai.
+                    </p>
+                </div>
+
+                <!-- 36 -->
+                <div class="example-card">
+                    <h4>36. Header Height Change on Scroll</h4>
+                    <p>
+                        Scroll par header chhota ho jata hai (shrink effect).
+                        Position fixed ke sath height transition hoti hai.
+                        Galti: content offset update nahi karna.
+                        Result: content jump karta hai.
+                        Smooth UX ke liye spacing adjust karni padti hai.
+                        CSS + JS coordination yahan important hai.
+                        Interview me advanced header UX pucha jata hai.
+                    </p>
+                </div>
+
+                <!-- 37 -->
+                <div class="example-card">
+                    <h4>37. Sticky Elements in Nested Containers</h4>
+                    <p>
+                        Nested layout me sticky unpredictable behave karta hai.
+                        Parent ke parent ka overflow bhi effect karta hai.
+                        Developers sirf immediate parent check karte hain.
+                        Sticky chain samajhna zaroori hota hai.
+                        Ye complex dashboards me common issue hai.
+                        Documentation padhe bina solve mushkil hota hai.
+                        Interview me nested sticky scenario aa sakta hai.
+                    </p>
+                </div>
+
+                <!-- 38 -->
+                <div class="example-card">
+                    <h4>38. Fixed Element Performance Issues</h4>
+                    <p>
+                        Bahut zyada fixed elements repaint cause karte hain.
+                        Especially mobile devices par performance gir jati hai.
+                        Scroll laggy feel hota hai.
+                        Fixed ka use limited aur planned hona chahiye.
+                        Sticky zyada efficient hota hai kai cases me.
+                        Performance CSS me bhi matter karti hai.
+                        Interview me performance awareness plus point hai.
+                    </p>
+                </div>
+
+                <!-- 39 -->
+                <div class="example-card">
+                    <h4>39. Accessibility Issue with Positioned Content</h4>
+                    <p>
+                        Visually upar dikhne wala content DOM me neeche hota hai.
+                        Screen readers logical DOM order follow karte hain.
+                        Position se sirf visual order change hota hai.
+                        Accessibility break ho sakti hai.
+                        Modals aur popups me ye critical hota hai.
+                        ARIA roles aur focus management zaroori hota hai.
+                        Interview me accessibility + CSS pucha jata hai.
+                    </p>
+                </div>
+
+                <!-- 40 -->
+                <div class="example-card">
+                    <h4>40. Fixed Header + iOS Safari Bug</h4>
+                    <p>
+                        iOS Safari me fixed header kabhi-kabhi jump karta hai.
+                        Address bar behaviour iska reason hota hai.
+                        Layout stable nahi rehta.
+                        Modern viewport units aur testing help karti hai.
+                        Desktop-only testing se ye bug miss ho jata hai.
+                        Production me ye bahut painful hota hai.
+                        Interview me mobile browser quirks puchte hain.
+                    </p>
+                </div>
+
+                <!-- 41 -->
+                <div class="example-card">
+                    <h4>41. Overlay Blocking Clicks</h4>
+                    <p>
+                        Overlay visible hota hai par clicks pass ho jate hain.
+                        Reason: z-index ya pointer-events issue.
+                        Overlay ka position fixed hona chahiye.
+                        pointer-events: auto ensure karna zaroori hai.
+                        Ye security aur UX dono ka issue hai.
+                        Debug karna thoda tricky hota hai.
+                        Interview me overlay interaction puchi jati hai.
+                    </p>
+                </div>
+
+                <!-- 42 -->
+                <div class="example-card">
+                    <h4>42. Absolute Position Inside Flex Container</h4>
+                    <p>
+                        Flex item ke andar absolute element hota hai.
+                        Flex alignment absolute child ko affect nahi karta.
+                        Developers flex se absolute ko align karna chahte hain.
+                        Ye possible nahi hota.
+                        Position aur flex ka role samajhna zaroori hai.
+                        Ye misunderstanding common hai.
+                        Interview me flex vs position clarity test hoti hai.
+                    </p>
+                </div>
+
+                <!-- 43 -->
+                <div class="example-card">
+                    <h4>43. Fixed Navbar on Landscape Mobile</h4>
+                    <p>
+                        Mobile landscape mode me height bahut kam hoti hai.
+                        Fixed navbar content ka major part cover kar leta hai.
+                        UX extremely poor ho jata hai.
+                        Isliye responsive breakpoints par position change hoti hai.
+                        Landscape testing ignore nahi karna chahiye.
+                        Seniors bhi ye miss kar dete hain.
+                        Interview me orientation handling puchi jati hai.
+                    </p>
+                </div>
+
+                <!-- 44 -->
+                <div class="example-card">
+                    <h4>44. Sticky Element with Dynamic Content Height</h4>
+                    <p>
+                        Sticky element ke niche content dynamically load hota hai.
+                        Height change hone se sticky behaviour unpredictable lagta hai.
+                        Actually sticky sahi kaam kar raha hota hai.
+                        Layout ko content load ke hisab se plan karna hota hai.
+                        Infinite scroll me ye issue common hai.
+                        CSS + JS coordination zaroori hoti hai.
+                        Interview me dynamic content scenario pucha jata hai.
+                    </p>
+                </div>
+
+                <!-- 45 -->
+                <div class="example-card">
+                    <h4>45. Multiple Sticky Elements on Same Page</h4>
+                    <p>
+                        Page par multiple sticky sections hote hain.
+                        Ye ek dusre ke sath conflict karte hain.
+                        Scroll experience confusing ho jata hai.
+                        Proper offsets aur z-index planning zaroori hai.
+                        Har sticky element ka role define karo.
+                        Overuse of sticky bad UX deta hai.
+                        Interview me multiple sticky elements pucha jata hai.
+                    </p>
+                </div>
+
+                <!-- 46 -->
+                <div class="example-card">
+                    <h4>46. Fixed Footer Blocking Keyboard (Mobile)</h4>
+                    <p>
+                        Mobile me input focus karne par keyboard open hota hai.
+                        Fixed footer input ko cover kar leta hai.
+                        User type nahi kar pata.
+                        Fixed footer ko temporarily hide karna padta hai.
+                        Mobile UX testing yahan critical hai.
+                        Ye production-grade issue hai.
+                        Interview me mobile form UX pucha jata hai.
+                    </p>
+                </div>
+
+                <!-- 47 -->
+                <div class="example-card">
+                    <h4>47. Position Reset in Responsive Design</h4>
+                    <p>
+                        Desktop par fixed, mobile par static rakhna common hai.
+                        Media queries se position reset ki jati hai.
+                        Developers sirf display change kar dete hain.
+                        Position reset na karne se layout break hota hai.
+                        position: static explicitly dena zaroori hota hai.
+                        Ye responsive best practice hai.
+                        Interview me responsive reset pucha jata hai.
+                    </p>
+                </div>
+
+                <!-- 48 -->
+                <div class="example-card">
+                    <h4>48. Absolute Position for Decorative Elements</h4>
+                    <p>
+                        Decorative shapes background me absolute hote hain.
+                        Ye content flow ka part nahi hote.
+                        Galti: inhe semantic content samajhna.
+                        Accessibility impact ho sakta hai.
+                        Z-index aur overflow carefully handle karo.
+                        Decorative vs functional difference samjho.
+                        Interview me decorative positioning example aa sakta hai.
+                    </p>
+                </div>
+
+                <!-- 49 -->
+                <div class="example-card">
+                    <h4>49. Position Causing Layout Shift (CLS)</h4>
+                    <p>
+                        Page load par elements jump karte hain.
+                        Positioning late apply hone se CLS hota hai.
+                        SEO aur Core Web Vitals impact hote hain.
+                        Space reserve karna zaroori hota hai.
+                        Fixed/sticky elements ke liye height predefine karo.
+                        Ye production-level optimization hai.
+                        Interview me CLS awareness appreciated hoti hai.
+                    </p>
+                </div>
+
+                <!-- 50 -->
+                <div class="example-card">
+                    <h4>50. Choosing Correct Position Strategy</h4>
+                    <p>
+                        Har layout problem ka solution position nahi hota.
+                        Structure ke liye flex/grid use karo.
+                        Overlay, floating, exact placement ke liye position.
+                        Sticky scroll UX ke liye best hota hai.
+                        Fixed limited aur intentional use hona chahiye.
+                        Ye decision-making skill experience dikhati hai.
+                        Interview me approach batana sabse important hota hai.
+                    </p>
+                </div>
+
+            </section>
+
+
+        </main>
+    </div>
+
+    <div id="footer"></div>
+
+    <script>
+        function load(id, file, callback) {
+            fetch(file)
+                .then(r => r.text())
+                .then(d => {
+                    document.getElementById(id).innerHTML = d;
+                    if (callback) callback();
+                });
+        }
+
+        function setActiveLink() {
+            const current = location.pathname.split("/").pop();
+            document.querySelectorAll(".sidebar a").forEach(a => {
+                if (a.getAttribute("href") === current) {
+                    a.classList.add("active");
+                }
+            });
+        }
+
+        load("header", "partials/header.html");
+        load("sidebar", "partials/sidebar.html", setActiveLink);
+        load("footer", "partials/footer.html");
+    </script>
+
+</body>
+
+</html>

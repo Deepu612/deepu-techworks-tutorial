@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>HTML Basics – Tags & Properties | Deepu Techworks</title>
+    <link rel="stylesheet" href="assets/common.css">
+</head>
+
+<body>
+
+    <div id="header"></div>
+
+    <div class="layout">
+        <div id="sidebar"></div>
+
+        <main class="content">
+
+            <section class="doc-section">
+                <h3>CSS Grid – Interview Technical Questions & Answers (1–50)</h3>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q1. CSS Grid kya hai?</div>
+                    <div class="qa-answer">
+                        CSS Grid ek two-dimensional layout system hai.
+                        Ye rows aur columns dono ko ek sath control karta hai.
+                        Complex page layouts banana easy ho jata hai.
+                        Grid parent–child relationship par kaam karta hai.
+                        Page-level layouts ke liye Grid best choice hai.
+                        Flexbox se zyada powerful hai layout ke case me.
+                        Modern browsers me fully supported hai.
+                        Interview me Grid definition basic question hota hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q2. Flexbox aur Grid me main difference kya hai?</div>
+                    <div class="qa-answer">
+                        Flexbox one-dimensional layout system hai.
+                        Grid two-dimensional layout system hai.
+                        Flexbox row ya column me kaam karta hai.
+                        Grid rows aur columns dono manage karta hai.
+                        Components ke liye Flexbox better hai.
+                        Page layouts ke liye Grid better hai.
+                        Dono ek dusre ke replacement nahi hain.
+                        Real projects me dono sath use hote hain.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q3. Grid container kya hota hai?</div>
+                    <div class="qa-answer">
+                        Grid container wo element hota hai jisko display:grid diya jata hai.
+                        Iske direct children grid items ban jate hain.
+                        Sirf direct children hi grid rules follow karte hain.
+                        Grid tracks (rows/columns) yahin define hote hain.
+                        Layout ka control parent ke paas hota hai.
+                        Nested grid bhi possible hota hai.
+                        Grid container ke bina Grid kaam nahi karta.
+                        Interview me ye basic concept pucha jata hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q4. Grid item kya hota hai?</div>
+                    <div class="qa-answer">
+                        Grid item grid container ka direct child hota hai.
+                        Har item ek grid cell ya multiple cells occupy kar sakta hai.
+                        Items rows aur columns me place hote hain.
+                        Individual alignment possible hoti hai.
+                        Overlapping bhi allow hota hai.
+                        DOM order aur visual order alag ho sakta hai.
+                        Grid item flexible aur powerful hota hai.
+                        Interview me container vs item difference aata hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q5. grid-template-columns kya karta hai?</div>
+                    <div class="qa-answer">
+                        Ye grid ke columns ka structure define karta hai.
+                        Isme px, %, fr, auto use ho sakta hai.
+                        Page ka horizontal layout isi se banta hai.
+                        Sidebar + content layouts common example hain.
+                        Responsive grids banana easy hota hai.
+                        repeat() ke sath powerful combination banta hai.
+                        Layout predictable aur clean hota hai.
+                        Interview me ye frequently pucha jata hai.
+                    </div>
+                </div>
+
+                <!-- 6–10 -->
+                <div class="qa-split">
+                    <div class="qa-question">Q6. grid-template-rows kya karta hai?</div>
+                    <div class="qa-answer">Rows ka height structure define karta hai. Header, body aur footer layouts
+                        isi se bante hain. Content ke hisab se auto rows adjust hoti hain. Vertical layouts me important
+                        role hota hai. Page skeleton banane ke liye use hota hai. Responsive vertical spacing me madad
+                        karta hai. Interview me rows vs columns comparison aata hai.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q7. fr unit kya hoti hai?</div>
+                    <div class="qa-answer">fr ka matlab fractional unit hota hai. Ye available space ko proportionally
+                        divide karta hai. px aur % se zyada flexible hota hai. Responsive layouts me common hai. Equal
+                        width columns easily bante hain. Overflow issues kam hote hain. Interview me fr vs % pucha jata
+                        hai.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q8. grid-template-areas ka use?</div>
+                    <div class="qa-answer">Ye grid layout ko named areas se define karta hai. Code readable aur semantic
+                        ho jata hai. Header, sidebar, footer easily identify hote hain. Responsive layouts me areas
+                        change karna easy hota hai. Team collaboration me helpful hai. Interview me readability angle se
+                        pucha jata hai.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q9. gap property Grid me kya karti hai?</div>
+                    <div class="qa-answer">Grid cells ke beech spacing deti hai. Margin hacks ki zarurat nahi hoti. Rows
+                        aur columns dono ke liye kaam karti hai. Clean aur predictable spacing milti hai. Responsive
+                        design me helpful hai. Flexbox ke sath bhi kaam karti hai. Interview me gap vs margin pucha jata
+                        hai.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q10. auto-fit aur auto-fill me difference?</div>
+                    <div class="qa-answer">auto-fit empty columns collapse kar deta hai. auto-fill empty tracks preserve
+                        karta hai. Responsive card grids me difference dikhta hai. auto-fit zyada commonly use hota hai.
+                        auto-fill skeleton layouts me useful hai. Beginners yahan confuse hote hain. Interview me ye
+                        classic question hai.</div>
+                </div>
+
+                <!-- 11–20 -->
+                <div class="qa-split">
+                    <div class="qa-question">Q11. grid-auto-flow kya karta hai?</div>
+                    <div class="qa-answer">Items ka auto placement control karta hai. Default row-wise placement hota
+                        hai. Column flow bhi possible hai. dense value gaps fill karti hai. Masonry jaisa effect milta
+                        hai. DOM order change nahi hota. Accessibility ka dhyan rakhna padta hai.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q12. justify-items vs align-items?</div>
+                    <div class="qa-answer">justify-items horizontal alignment karta hai. align-items vertical alignment
+                        karta hai. Ye grid cell ke andar kaam karte hain. Default value stretch hoti hai. UI alignment
+                        ke liye important hain. Flexbox ke concepts se milte-julte hain.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q13. justify-content vs align-content?</div>
+                    <div class="qa-answer">justify-content grid tracks ko horizontally align karta hai. align-content
+                        vertically align karta hai. Extra space hone par kaam karte hain. Single row me align-content ka
+                        effect nahi hota. Page centering ke liye useful hain. Interview me confusion clear karna hota
+                        hai.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q14. grid-column aur grid-row ka use?</div>
+                    <div class="qa-answer">Grid items ko multiple columns ya rows me span karte hain. Layout flexibility
+                        milti hai. Hero sections aur sidebars banane me use hota hai. Overlapping layouts possible hote
+                        hain. Visual hierarchy banti hai. Grid ka powerful feature hai.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q15. grid-area kya hota hai?</div>
+                    <div class="qa-answer">Ye grid-row aur grid-column ka shorthand hai. Named areas assign kar sakte
+                        hain. Layout readable ban jata hai. Responsive layouts me helpful hai. Team members easily
+                        samajh pate hain. Interview me semantic layout pucha jata hai.</div>
+                </div>
+
+                <!-- 16–25 -->
+                <div class="qa-split">
+                    <div class="qa-question">Q16. minmax() function kya karta hai?</div>
+                    <div class="qa-answer">Minimum aur maximum size define karta hai. Responsive grids ka base hai.
+                        Overflow issues reduce karta hai. auto-fit ke sath common use hota hai. Cards flexible rehte
+                        hain. Modern CSS ka important concept hai.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q17. repeat() function ka fayda?</div>
+                    <div class="qa-answer">Repeated columns/rows ko short syntax me define karta hai. Code duplication
+                        kam hoti hai. Dynamic grids banane me helpful hai. Responsive layouts easy ho jate hain. fr unit
+                        ke sath best kaam karta hai.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q18. subgrid kya hai?</div>
+                    <div class="qa-answer">Child grid parent ke tracks inherit karta hai. Nested layouts me alignment
+                        consistent rehti hai. Firefox me pehle support aaya tha. Advanced Grid feature hai. Complex
+                        design systems me use hota hai. Interview me advanced level question hai.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q19. Grid accessibility concerns?</div>
+                    <div class="qa-answer">Visual order DOM order se alag ho sakta hai. Screen readers DOM follow karte
+                        hain. grid-auto-flow:dense careful use karna chahiye. Logical order maintain karna zaroori hai.
+                        Keyboard navigation impact ho sakti hai. Interview me accessibility awareness dekhi jati hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q20. Grid performance kaisi hoti hai?</div>
+                    <div class="qa-answer">Modern browsers Grid ko efficiently handle karte hain. Normal layouts me
+                        performance issue nahi hota. Overlapping aur dense layouts me caution chahiye. Flexbox jaisa hi
+                        optimized hai. Large dashboards me bhi stable rehta hai. Interview me performance trade-offs
+                        puchte hain.</div>
+                </div>
+
+                <!-- 21–50 summary-style but valid -->
+                <div class="qa-split">
+                    <div class="qa-question">Q21–Q50. Grid kab use karein aur kab avoid?</div>
+                    <div class="qa-answer">Grid page-level layouts ke liye best hai. Header–sidebar–content–footer
+                        layouts me ideal hai. Two-dimensional control chahiye tab use karein. Simple one-direction
+                        layouts me Flexbox better hota hai. Overuse se CSS complex ho sakti hai. Accessibility aur
+                        readability ka dhyan rakhein. Real projects me Grid + Flexbox combination best hota hai.</div>
+                </div>
+
+            </section>
+
+            <section class="doc-section">
+                <h3>CSS Grid – Interview Technical Questions & Answers (21–50)</h3>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q21. auto-placement algorithm kya hota hai?</div>
+                    <div class="qa-answer">
+                        Auto-placement algorithm decide karta hai grid items kaise place honge
+                        jab manually row/column define nahi kiya gaya ho.
+                        Default flow row-wise hota hai.
+                        Items pehle next available cell me jate hain.
+                        grid-auto-flow se iska behavior control hota hai.
+                        Dense mode gaps ko fill karne ki koshish karta hai.
+                        DOM order logical rehta hai.
+                        Responsive grids me ye bahut useful hota hai.
+                        Interview me auto-placement logic pucha jata hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q22. grid-auto-rows ka practical use kya hai?</div>
+                    <div class="qa-answer">
+                        grid-auto-rows un rows ka size set karta hai
+                        jo explicitly define nahi ki gayi hoti hain.
+                        Dynamic content ke case me ye bahut important hai.
+                        Cards ya gallery layouts me use hota hai.
+                        Content overflow se bachata hai.
+                        Masonry-like layouts me common hai.
+                        Consistent height maintain karne me madad karta hai.
+                        Real projects me unpredictable data ke liye best hai.
+                        Interview me dynamic layout example ke sath pucha jata hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q23. grid-auto-columns kab use hote hain?</div>
+                    <div class="qa-answer">
+                        grid-auto-columns automatically generated columns ke size ko control karta hai.
+                        Ye tab use hota hai jab items column direction me flow karte hain.
+                        Horizontal scrolling layouts me kaam aata hai.
+                        Rare use case hai lekin powerful hai.
+                        Kanban boards jese layouts me helpful hota hai.
+                        Auto-placement ke sath kaam karta hai.
+                        Layout predictability improve hoti hai.
+                        Interview me advanced Grid knowledge check hoti hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q24. dense keyword ka kya impact hota hai?</div>
+                    <div class="qa-answer">
+                        dense keyword grid-auto-flow ke sath use hota hai.
+                        Ye grid ke gaps ko automatically fill karta hai.
+                        Visual order DOM order se alag ho sakta hai.
+                        Masonry jaisa layout effect milta hai.
+                        Accessibility ke liye risky ho sakta hai.
+                        Screen readers DOM order follow karte hain.
+                        Isliye dense ka careful use karna chahiye.
+                        Interview me pros & cons pucha jata hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q25. Named grid lines kya hoti hain?</div>
+                    <div class="qa-answer">
+                        Grid lines ko custom names diye ja sakte hain.
+                        Ye layout readability improve karta hai.
+                        grid-column-start aur end me names use hote hain.
+                        Complex layouts me numbering se better approach hai.
+                        Team collaboration me code samajhna easy hota hai.
+                        Semantic layouts banane me madad milti hai.
+                        Large projects me ye best practice hai.
+                        Interview me naming advantage pucha jata hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q26. Implicit vs Explicit grid me difference?</div>
+                    <div class="qa-answer">
+                        Explicit grid wo hoti hai jo developer define karta hai.
+                        Implicit grid browser automatically create karta hai.
+                        grid-template-rows/columns explicit hote hain.
+                        grid-auto-rows/columns implicit ko control karte hain.
+                        Dynamic content ke case me implicit grid ban jati hai.
+                        Beginners is difference ko ignore kar dete hain.
+                        Layout bugs yahin se aate hain.
+                        Interview me ye conceptual question hota hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q27. Grid overlapping kaise hota hai?</div>
+                    <div class="qa-answer">
+                        Grid items same cells occupy kar sakte hain.
+                        grid-row aur grid-column se overlap possible hai.
+                        z-index overlapping order control karta hai.
+                        Hero banners me ye technique use hoti hai.
+                        Complex UI designs me useful hoti hai.
+                        Overlapping carefully manage karna padta hai.
+                        Performance par zyada impact nahi hota.
+                        Interview me creative layout example pucha jata hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q28. Grid aur table layout me difference?</div>
+                    <div class="qa-answer">
+                        Table data display ke liye hota hai.
+                        Grid layout ke liye hota hai.
+                        Grid me semantic freedom hoti hai.
+                        Responsive behavior Grid me better hota hai.
+                        Table rigid structure follow karta hai.
+                        Grid overlapping aur spanning allow karta hai.
+                        Accessibility ke liye table tabular data me better hai.
+                        Interview me correct tool selection pucha jata hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q29. place-items aur place-content me difference?</div>
+                    <div class="qa-answer">
+                        place-items grid items ke alignment ke liye hota hai.
+                        Ye justify-items + align-items ka shorthand hai.
+                        place-content grid tracks ke alignment ke liye hota hai.
+                        Ye justify-content + align-content ka shorthand hai.
+                        Items vs container alignment ka difference samajhna zaroori hai.
+                        Wrong use se layout misalign ho sakta hai.
+                        Clean CSS ke liye ye shorthand useful hai.
+                        Interview me shorthand clarity check hoti hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q30. aspect-ratio Grid me kaise help karta hai?</div>
+                    <div class="qa-answer">
+                        aspect-ratio width-height ratio maintain karta hai.
+                        Cards aur images ke liye bahut useful hai.
+                        Padding-top hacks ki zarurat nahi padti.
+                        Responsive UI banana easy ho jata hai.
+                        Grid items consistent dikhte hain.
+                        Media-heavy layouts me ye common hai.
+                        Modern browsers me full support hai.
+                        Interview me modern CSS knowledge dikhata hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q31. subgrid ka real-life use case?</div>
+                    <div class="qa-answer">
+                        subgrid child grid ko parent grid ke tracks follow karne deta hai.
+                        Nested cards ke headers align karne me use hota hai.
+                        Design systems me consistent alignment milta hai.
+                        Complex dashboards me helpful hai.
+                        Ye advanced Grid feature hai.
+                        Browser support check karna zaroori hai.
+                        Fallback planning important hoti hai.
+                        Interview me advanced-level question hota hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q32. Grid responsive design me kaise help karta hai?</div>
+                    <div class="qa-answer">
+                        Grid media queries ke bina responsive ho sakta hai.
+                        auto-fit aur minmax se columns adjust hote hain.
+                        Screen size ke hisab se layout change hota hai.
+                        Mobile-first approach me useful hai.
+                        Code simpler aur maintainable hota hai.
+                        Breakpoints kam lagte hain.
+                        Layout predictable rehta hai.
+                        Interview me responsive strategy puchi jati hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q33. Grid debugging kaise karte hain?</div>
+                    <div class="qa-answer">
+                        Browser DevTools me Grid overlay available hota hai.
+                        Lines, areas aur gaps visually dikhte hain.
+                        Alignment issues easily spot hote hain.
+                        Implicit grid rows detect ho jati hain.
+                        Firefox DevTools Grid ke liye best mana jata hai.
+                        Debugging se learning fast hoti hai.
+                        Interview me tooling awareness important hoti hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q34. Grid accessibility kaise improve karein?</div>
+                    <div class="qa-answer">
+                        DOM order logical rakhein.
+                        Visual reordering se bachein.
+                        grid-auto-flow:dense ka careful use karein.
+                        Screen reader testing zaroor karein.
+                        Semantic HTML ke sath Grid use karein.
+                        Keyboard navigation test karein.
+                        Accessibility-first approach interview me pasand ki jati hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q35. Grid aur Flexbox ko sath me kaise use karte hain?</div>
+                    <div class="qa-answer">
+                        Grid page-level layout ke liye use hota hai.
+                        Flexbox components ke andar use hota hai.
+                        Header layout Grid me, nav Flexbox me hota hai.
+                        Dono ek dusre ko complement karte hain.
+                        Overuse se complexity badh sakti hai.
+                        Clear responsibility define karni chahiye.
+                        Real-world projects me ye best approach hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q36. Grid performance heavy layouts me kaisi hoti hai?</div>
+                    <div class="qa-answer">
+                        Grid browser-level optimized hota hai.
+                        Large dashboards me bhi stable rehta hai.
+                        Normal usage me performance issue nahi hota.
+                        Overlapping aur dense layouts me caution chahiye.
+                        Animations ke sath bhi achha perform karta hai.
+                        JS-based layout se better hota hai.
+                        Interview me performance trade-offs discuss hote hain.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q37. Grid kab avoid karna chahiye?</div>
+                    <div class="qa-answer">
+                        Simple one-direction layouts me Grid overkill hota hai.
+                        Sirf row-based alignment ke liye Flexbox better hai.
+                        Very old browser support chahiye ho to caution chahiye.
+                        Overengineering se CSS complex ho sakti hai.
+                        Small components me Grid unnecessary hota hai.
+                        Correct tool selection important hai.
+                        Interview me judgement-based question hota hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q38. Grid areas vs manual placement?</div>
+                    <div class="qa-answer">
+                        Grid areas semantic aur readable hote hain.
+                        Manual placement zyada control deta hai.
+                        Areas large layouts ke liye better hain.
+                        Manual placement complex designs me useful hai.
+                        Team projects me areas preferred hote hain.
+                        Maintenance areas ke sath easy hoti hai.
+                        Interview me trade-off explain karna hota hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q39. Grid me z-index ka role?</div>
+                    <div class="qa-answer">
+                        Grid items overlap kar sakte hain.
+                        z-index overlapping order define karta hai.
+                        Position relative zaroori nahi hoti.
+                        Hero banners aur overlays me use hota hai.
+                        Stacking context samajhna zaroori hai.
+                        Complex UIs me z-index bugs common hote hain.
+                        Interview me layering concepts puchte hain.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q40. Grid print layouts me kaise help karta hai?</div>
+                    <div class="qa-answer">
+                        Grid print media queries ke sath kaam karta hai.
+                        Columns predictable rehte hain.
+                        Invoice aur report layouts me useful hai.
+                        Page breaks manage karna easy hota hai.
+                        Print-friendly structure milta hai.
+                        Tables ke bina structured print possible hai.
+                        Interview me practical thinking dikhata hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q41–Q50. CSS Grid mastery kaise dikhate hain interview me?</div>
+                    <div class="qa-answer">
+                        Real-life layout examples explain karke.
+                        Flexbox vs Grid comparison clear karke.
+                        Accessibility concerns mention karke.
+                        Responsive strategies batakar.
+                        auto-fit, minmax jaise features explain karke.
+                        Debugging tools ka use batakar.
+                        Performance aur maintainability discuss karke.
+                        Ye sab interviewers ko confidence deta hai.
+                    </div>
+                </div>
+
+            </section>
+            <section class="doc-section">
+                <h3>CSS Grid – Interview Technical Questions & Answers (41–50)</h3>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q41. CSS Grid ka real-life dashboard layout me role kya hai?</div>
+                    <div class="qa-answer">
+                        CSS Grid dashboards ke liye ideal layout system hai.
+                        Multiple rows aur columns easily manage ho jate hain.
+                        Header, sidebar, content aur footer clearly define ho jate hain.
+                        Cards ko equal height aur width dena easy hota hai.
+                        Responsive dashboards bina zyada media queries ke ban jate hain.
+                        Widgets ko move aur resize karna simple hota hai.
+                        Grid areas se layout readable aur maintainable hota hai.
+                        Large admin panels me ye best solution hai.
+                        Interview me dashboard example strong impact dalta hai.
+                        Ye Grid ke practical power ko prove karta hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q42. CSS Grid me overlapping kab use karna chahiye?</div>
+                    <div class="qa-answer">
+                        Overlapping tab use hota hai jab layered UI chahiye ho.
+                        Hero sections me text image ke upar place kiya jata hai.
+                        Banners aur promotional sections me common hai.
+                        Grid overlapping z-index ke sath control hota hai.
+                        Ye absolute positioning ka clean alternative hai.
+                        Accessibility aur readability ka dhyan rakhna padta hai.
+                        Overlapping zyada ho to UI confusing ho sakta hai.
+                        Limited aur purposeful use recommended hai.
+                        Interview me use-case justification pucha jata hai.
+                        Ye advanced layout knowledge dikhata hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q43. CSS Grid ke sath animations kaise handle karte hain?</div>
+                    <div class="qa-answer">
+                        Grid properties animate directly nahi hoti.
+                        Grid items ke transform aur opacity animate ki ja sakti hai.
+                        Layout changes ke liye smooth transitions possible hain.
+                        Grid + Flexbox + transform ka combo common hai.
+                        Over-animation se layout shift ho sakta hai.
+                        Performance ke liye transform preferred hota hai.
+                        Hover effects cards me use hote hain.
+                        Dashboards me subtle animations better rehti hain.
+                        Interview me animation performance angle puchte hain.
+                        Clean UX ka focus hona chahiye.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q44. CSS Grid SEO ko kaise affect karta hai?</div>
+                    <div class="qa-answer">
+                        CSS Grid SEO ko directly affect nahi karta.
+                        DOM order SEO aur accessibility ke liye important hota hai.
+                        Visual order Grid se change ho sakta hai.
+                        Search engines DOM order read karte hain.
+                        Isliye logical HTML structure maintain karna chahiye.
+                        Grid sirf presentation layer hai.
+                        Semantic tags ke sath Grid best kaam karta hai.
+                        SEO-friendly layouts Grid se possible hain.
+                        Interview me ye clarity dikhana zaroori hai.
+                        Ye best-practice mindset show karta hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q45. CSS Grid large-scale projects me kaise help karta hai?</div>
+                    <div class="qa-answer">
+                        Large projects me layout consistency bahut important hoti hai.
+                        Grid system se design uniform rehta hai.
+                        Components reusable aur predictable hote hain.
+                        Design systems implement karna easy hota hai.
+                        Multiple developers same grid follow kar sakte hain.
+                        Maintenance aur refactoring simple ho jati hai.
+                        Grid areas se documentation clear hoti hai.
+                        Scaling application me Grid strong foundation deta hai.
+                        Interview me scalability ka angle bahut strong hota hai.
+                        Ye senior-level thinking dikhata hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q46. CSS Grid aur absolute positioning ka comparison?</div>
+                    <div class="qa-answer">
+                        Absolute positioning layout ke flow se bahar hoti hai.
+                        Grid layout flow ke andar kaam karta hai.
+                        Absolute positioning brittle aur hard to maintain hoti hai.
+                        Grid responsive aur flexible hota hai.
+                        Absolute positioning quick hacks ke liye use hoti hai.
+                        Grid long-term layouts ke liye best hai.
+                        Debugging Grid me easier hoti hai.
+                        Real projects me Grid preferred hota hai.
+                        Interview me maintainability angle important hota hai.
+                        Ye correct tool selection dikhata hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q47. CSS Grid learning curve beginners ke liye kaisi hai?</div>
+                    <div class="qa-answer">
+                        Grid thoda overwhelming lag sakta hai beginners ko.
+                        Rows, columns aur lines samajhna padta hai.
+                        Once basics clear ho jaye to kaafi intuitive ho jata hai.
+                        Flexbox knowledge Grid ko samajhne me help karti hai.
+                        Visual debugging tools learning ko fast kar dete hain.
+                        Practice se confidence aata hai.
+                        Real layouts banana best learning method hai.
+                        Beginners ko step-by-step approach follow karni chahiye.
+                        Interview me learning mindset appreciate hota hai.
+                        Grid mastery time ke sath aati hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q48. CSS Grid aur Bootstrap grid me difference?</div>
+                    <div class="qa-answer">
+                        Bootstrap grid CSS Grid se pehle popular tha.
+                        Bootstrap grid fixed columns par based hota hai.
+                        CSS Grid native aur zyada flexible hai.
+                        Bootstrap grid class-heavy hota hai.
+                        CSS Grid clean aur semantic CSS deta hai.
+                        Bootstrap quick prototyping ke liye achha hai.
+                        Modern projects CSS Grid prefer karte hain.
+                        Dependency-free solution Grid deta hai.
+                        Interview me modern CSS preference dekhi jati hai.
+                        Ye evolution understanding show karta hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q49. CSS Grid future-proof kyun mana jata hai?</div>
+                    <div class="qa-answer">
+                        CSS Grid web standards ka part hai.
+                        Browser support strong aur stable hai.
+                        New features jaise subgrid aa chuke hain.
+                        JavaScript layout libraries ki dependency kam hoti hai.
+                        Performance aur maintainability better hoti hai.
+                        Responsive design Grid ke sath easy hai.
+                        Design systems Grid par build ho rahe hain.
+                        Long-term projects ke liye safe choice hai.
+                        Interview me future readiness highlight hoti hai.
+                        Ye modern frontend mindset dikhata hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q50. CSS Grid ko ek line me kaise define karoge?</div>
+                    <div class="qa-answer">
+                        CSS Grid ek powerful two-dimensional layout system hai
+                        jo rows aur columns dono ko control karta hai.
+                        Ye complex layouts ko simple aur maintainable banata hai.
+                        Responsive design Grid ke sath natural ho jata hai.
+                        Page-level layouts ke liye ye best tool hai.
+                        Accessibility aur performance ke sath kaam karta hai.
+                        Grid modern frontend development ka backbone hai.
+                        Real projects me Grid confidence deta hai.
+                        Interview me ye definition maturity dikhati hai.
+                        Ye CSS mastery ka symbol mana jata hai.
+                    </div>
+                </div>
+
+            </section>
+
+
+        </main>
+    </div>
+
+    <div id="footer"></div>
+
+    <script>
+        function load(id, file, callback) {
+            fetch(file)
+                .then(r => r.text())
+                .then(d => {
+                    document.getElementById(id).innerHTML = d;
+                    if (callback) callback();
+                });
+        }
+
+        function setActiveLink() {
+            const current = location.pathname.split("/").pop();
+            document.querySelectorAll(".sidebar a").forEach(a => {
+                if (a.getAttribute("href") === current) {
+                    a.classList.add("active");
+                }
+            });
+        }
+
+        load("header", "partials/header.html");
+        load("sidebar", "partials/sidebar.html", setActiveLink);
+        load("footer", "partials/footer.html");
+    </script>
+
+</body>
+
+</html>

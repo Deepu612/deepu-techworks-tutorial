@@ -1,0 +1,1919 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>HTML Basics – Tags & Properties | Deepu Techworks</title>
+    <link rel="stylesheet" href="assets/common.css">
+</head>
+
+<body>
+
+    <div id="header"></div>
+
+    <div class="layout">
+        <div id="sidebar"></div>
+
+        <!-- ✅ ONLY ONE MAIN -->
+        <main class="content">
+
+            <section class="doc-section">
+                <h2>CSS Position vs Flexbox vs Grid – Deep Comparison (1–10)</h2>
+
+                <!-- ================= POINT 1 ================= -->
+                <section class="compare-section">
+                    <h3>Point 1: Fundamental Purpose</h3>
+
+                    <div class="compare-grid">
+                        <div class="compare-box">
+                            <h4>CSS Position</h4>
+                            <p>
+                                CSS Position ka primary purpose element ko
+                                normal document flow se hatakar manually place karna hota hai.
+                                Ye layout system nahi hai balki positioning mechanism hai.
+                                absolute, fixed aur sticky browser ya parent ke reference se kaam karte hain.
+                                Large layouts me ye approach fragile ho jati hai.
+                                Thoda sa content change hone par poora layout break ho sakta hai.
+                                Beginners sabse zyada yahin galti karte hain.
+                                Ye zyada tar fine-tuning ke liye use hota hai.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>Flexbox</h4>
+                            <p>
+                                Flexbox ka purpose ek direction (row ya column) me layout banana hai.
+                                Ye component-level layout ke liye design kiya gaya hai.
+                                Navbar, button groups, cards, forms ke liye best hai.
+                                Space distribution automatic hoti hai.
+                                Alignment problems easily solve ho jati hain.
+                                Flexbox responsive behavior naturally provide karta hai.
+                                Ye modern UI ka daily-use tool hai.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>CSS Grid</h4>
+                            <p>
+                                CSS Grid ka purpose poore page ka layout banana hai.
+                                Ye rows aur columns dono ko ek sath control karta hai.
+                                Header, sidebar, main content aur footer naturally fit ho jate hain.
+                                Complex layouts clean aur predictable rehte hain.
+                                Design systems Grid par easily ban jate hain.
+                                Grid large-scale applications ke liye bana hai.
+                                Ye sabse powerful CSS layout system hai.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ================= POINT 2 ================= -->
+                <section class="compare-section">
+                    <h3>Point 2: Layout Dimension</h3>
+
+                    <div class="compare-grid">
+                        <div class="compare-box">
+                            <h4>CSS Position</h4>
+                            <p>
+                                Position dimension-based layout provide nahi karta.
+                                Ye sirf top, right, bottom, left values par depend karta hai.
+                                Horizontal aur vertical relationship automatically manage nahi hota.
+                                Har element ko individually control karna padta hai.
+                                Large screens aur small screens me issues aate hain.
+                                Isliye Position ko layout ke liye avoid kiya jata hai.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>Flexbox</h4>
+                            <p>
+                                Flexbox one-dimensional layout system hai.
+                                Ya to row me kaam karta hai ya column me.
+                                Cross-axis alignment bhi supported hoti hai.
+                                Simple layouts ke liye ye perfect hai.
+                                Lekin complex 2-D layouts me limitation aati hai.
+                                Isliye Flexbox ko component layouts ke liye use karte hain.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>CSS Grid</h4>
+                            <p>
+                                CSS Grid two-dimensional layout system hai.
+                                Rows aur columns dono ko ek sath manage karta hai.
+                                Page-level layouts ke liye ye ideal hai.
+                                Complex structures easily build ho jate hain.
+                                Visual hierarchy clear rehti hai.
+                                Ye Flexbox ki limitation ko solve karta hai.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ================= POINT 3 ================= -->
+                <section class="compare-section">
+                    <h3>Point 3: Document Flow Handling</h3>
+
+                    <div class="compare-grid">
+                        <div class="compare-box">
+                            <h4>CSS Position</h4>
+                            <p>
+                                absolute aur fixed elements document flow se bahar ho jate hain.
+                                Baaki elements unhe ignore kar dete hain.
+                                Isse overlap aur layout break issues aate hain.
+                                Maintenance mushkil ho jati hai.
+                                Sticky thoda better hai par limited use me.
+                                Flow control ke liye Position unsafe mana jata hai.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>Flexbox</h4>
+                            <p>
+                                Flexbox document flow ke andar kaam karta hai.
+                                Elements ek flex container ke rules follow karte hain.
+                                Layout predictable aur stable rehta hai.
+                                Reordering possible hoti hai without breaking flow.
+                                Responsive behavior smooth hota hai.
+                                Isliye Flexbox safe layout option hai.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>CSS Grid</h4>
+                            <p>
+                                Grid bhi document flow ke andar kaam karta hai.
+                                Grid container apna layout context create karta hai.
+                                Items defined grid tracks ke andar rehte hain.
+                                Layout collapse hone ka risk kam hota hai.
+                                Flow + control dono milta hai.
+                                Large layouts ke liye ye best balance hai.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ================= POINT 4 ================= -->
+                <section class="compare-section">
+                    <h3>Point 4: Responsiveness</h3>
+
+                    <div class="compare-grid">
+                        <div class="compare-box">
+                            <h4>CSS Position</h4>
+                            <p>
+                                Position responsive behavior naturally provide nahi karta.
+                                Fixed values screen breakpoints par fail ho jati hain.
+                                Media queries pe heavy dependency hoti hai.
+                                Maintenance effort badh jata hai.
+                                Beginners responsive issues yahin face karte hain.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>Flexbox</h4>
+                            <p>
+                                Flexbox responsive layouts ke liye excellent hai.
+                                Content size ke according items adjust hote hain.
+                                Wrapping aur alignment automatic hoti hai.
+                                Media queries kam lagti hain.
+                                Mobile-first layouts me Flexbox best hai.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>CSS Grid</h4>
+                            <p>
+                                Grid responsiveness next level par le jata hai.
+                                auto-fit, minmax, fr units powerful hote hain.
+                                Media queries ke bina bhi responsive layouts bante hain.
+                                Screen size ke hisab se structure adapt hota hai.
+                                Complex responsive pages easily handle ho jate hain.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ================= POINT 5 ================= -->
+                <section class="compare-section">
+                    <h3>Point 5: Real-World Usage Pattern</h3>
+
+                    <div class="compare-grid">
+                        <div class="compare-box">
+                            <h4>CSS Position</h4>
+                            <p>
+                                Real world me Position mostly small adjustments ke liye use hota hai.
+                                Tooltips, badges, icons, overlays common examples hain.
+                                Full layouts banana risky hota hai.
+                                Experienced developers bhi isse avoid karte hain.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>Flexbox</h4>
+                            <p>
+                                Flexbox daily UI components ka backbone hai.
+                                Navbar, footer items, card alignment common hai.
+                                Forms aur button layouts me heavily used hota hai.
+                                Almost har modern project me Flexbox milta hai.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>CSS Grid</h4>
+                            <p>
+                                Grid page structure ke liye use hota hai.
+                                Dashboard, admin panels, landing pages me common hai.
+                                Layout consistency maintain hoti hai.
+                                Design systems Grid par build kiye jate hain.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+            </section>
+
+            <section class="doc-section">
+                <h2>CSS Position vs Flexbox vs Grid – Deep Comparison (6–10)</h2>
+
+                <!-- ================= POINT 6 ================= -->
+                <section class="compare-section">
+                    <h3>Point 6: Alignment & Spacing Control</h3>
+
+                    <div class="compare-grid">
+                        <div class="compare-box">
+                            <h4>CSS Position</h4>
+                            <p>
+                                CSS Position me alignment manually karni padti hai.
+                                top, left, right, bottom values trial-and-error se set hoti hain.
+                                Equal spacing maintain karna difficult hota hai.
+                                Content size change hote hi alignment bigad jata hai.
+                                Margin/padding hacks common ho jate hain.
+                                Large layouts me ye approach unreliable hoti hai.
+                                Isliye spacing ke liye Position avoid kiya jata hai.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>Flexbox</h4>
+                            <p>
+                                Flexbox alignment aur spacing ke liye bana hai.
+                                justify-content aur align-items se control milta hai.
+                                Space-between, space-around jaise options available hain.
+                                Equal gaps aur centering bahut easy ho jata hai.
+                                Content size change par layout stable rehta hai.
+                                UI components ke liye ye best solution hai.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>CSS Grid</h4>
+                            <p>
+                                Grid alignment ko next level par le jata hai.
+                                justify-items, align-items, place-items available hain.
+                                Gap property se rows aur columns spacing control hoti hai.
+                                Page-level spacing predictable hoti hai.
+                                Complex alignment bina hacks possible hota hai.
+                                Design consistency maintain rehti hai.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ================= POINT 7 ================= -->
+                <section class="compare-section">
+                    <h3>Point 7: Content Order & Reordering</h3>
+
+                    <div class="compare-grid">
+                        <div class="compare-box">
+                            <h4>CSS Position</h4>
+                            <p>
+                                Position ke sath content reorder karna risky hota hai.
+                                Visual order aur DOM order alag ho jate hain.
+                                Accessibility issues create ho sakte hain.
+                                Screen readers galat order read karte hain.
+                                Maintenance difficult ho jati hai.
+                                Isliye reorder ke liye Position avoid hota hai.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>Flexbox</h4>
+                            <p>
+                                Flexbox order property deta hai.
+                                Visual order change karna easy hota hai.
+                                DOM order same reh sakta hai.
+                                Responsive layouts me ye kaafi useful hai.
+                                Lekin misuse accessibility problems la sakta hai.
+                                Proper care ke sath ye safe option hai.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>CSS Grid</h4>
+                            <p>
+                                Grid me items ko freely place kiya ja sakta hai.
+                                Rows aur columns independent hote hain.
+                                Visual order DOM se alag ho sakta hai.
+                                Large layouts me ye powerful feature hai.
+                                Accessibility ke liye logical DOM zaroori hai.
+                                Grid reorder advanced layouts ke liye use hota hai.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ================= POINT 8 ================= -->
+                <section class="compare-section">
+                    <h3>Point 8: Layout Maintainability</h3>
+
+                    <div class="compare-grid">
+                        <div class="compare-box">
+                            <h4>CSS Position</h4>
+                            <p>
+                                Position-based layouts maintain karna mushkil hota hai.
+                                New element add karne par positions rework karni padti hain.
+                                Code fragile aur tightly coupled hota hai.
+                                Team projects me confusion hoti hai.
+                                Long-term maintenance expensive ho jati hai.
+                                Professional projects me ye discouraged hai.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>Flexbox</h4>
+                            <p>
+                                Flexbox layouts maintainable hote hain.
+                                Components reusable rehte hain.
+                                Small changes easily handle ho jate hain.
+                                Code readable aur predictable hota hai.
+                                Team collaboration me ye smooth hota hai.
+                                UI scaling me Flexbox reliable hai.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>CSS Grid</h4>
+                            <p>
+                                Grid large-scale maintainability ke liye best hai.
+                                Grid areas se layout self-documenting hota hai.
+                                New sections add karna easy hota hai.
+                                Design systems Grid par efficiently scale hote hain.
+                                Refactoring simple hoti hai.
+                                Enterprise-level projects me Grid preferred hai.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ================= POINT 9 ================= -->
+                <section class="compare-section">
+                    <h3>Point 9: Debugging Experience</h3>
+
+                    <div class="compare-grid">
+                        <div class="compare-box">
+                            <h4>CSS Position</h4>
+                            <p>
+                                Position debugging frustrating hoti hai.
+                                Overlaps aur hidden elements common hote hain.
+                                top/left values samajhna mushkil hota hai.
+                                Small screen par issues zyada aate hain.
+                                DevTools se bhi clarity kam milti hai.
+                                Beginners yahin sabse zyada time waste karte hain.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>Flexbox</h4>
+                            <p>
+                                Flexbox debugging comparatively easy hoti hai.
+                                Browser DevTools flex overlay dikhate hain.
+                                Alignment aur spacing visually samajh aati hai.
+                                Issues jaldi identify ho jate hain.
+                                Learning curve short hota hai.
+                                Day-to-day debugging smooth rehti hai.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>CSS Grid</h4>
+                            <p>
+                                Grid debugging powerful tools ke sath aati hai.
+                                Grid lines, areas aur gaps visually dikhte hain.
+                                Firefox DevTools Grid ke liye best mana jata hai.
+                                Complex layouts bhi easily debug ho jate hain.
+                                Implicit grids identify karna easy hota hai.
+                                Advanced devs Grid debugging prefer karte hain.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ================= POINT 10 ================= -->
+                <section class="compare-section">
+                    <h3>Point 10: Beginner Learning Curve</h3>
+
+                    <div class="compare-grid">
+                        <div class="compare-box">
+                            <h4>CSS Position</h4>
+                            <p>
+                                Position beginners ko initially easy lagta hai.
+                                Lekin real layouts me quickly problematic ho jata hai.
+                                Bugs samajhna difficult hota hai.
+                                Beginners frustration yahin se start hoti hai.
+                                Wrong habits develop ho sakti hain.
+                                Isliye Position se layout sikhna recommended nahi.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>Flexbox</h4>
+                            <p>
+                                Flexbox beginners ke liye friendly hai.
+                                Concepts intuitive aur logical hain.
+                                Small practice se confidence aata hai.
+                                UI building ka strong foundation deta hai.
+                                Learning curve smooth hota hai.
+                                Beginners ke liye best starting point hai.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>CSS Grid</h4>
+                            <p>
+                                Grid beginners ke liye thoda overwhelming hota hai.
+                                Rows, columns aur lines samajhne padte hain.
+                                Lekin once clear ho jaye to powerful lagta hai.
+                                Visual tools learning ko easy banate hain.
+                                Page layouts samajhna simple ho jata hai.
+                                Grid mastery time ke sath aati hai.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+            </section>
+            <section class="doc-section">
+                <h2>CSS Position vs Flexbox vs Grid – Deep Comparison (11–20)</h2>
+
+                <!-- ================= POINT 11 ================= -->
+                <section class="compare-section">
+                    <h3>Point 11: Use in Header & Navigation Layout</h3>
+
+                    <div class="compare-grid">
+                        <div class="compare-box">
+                            <h4>CSS Position</h4>
+                            <p>
+                                Header me position ka use mostly fixed ya sticky ke liye hota hai.
+                                Navigation items align karna manually padta hai.
+                                Responsive menu banana difficult ho jata hai.
+                                Logo aur menu spacing fragile hoti hai.
+                                Screen size change par issues aate hain.
+                                Sirf special cases me hi position recommended hai.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>Flexbox</h4>
+                            <p>
+                                Flexbox header aur navbar ke liye perfect hai.
+                                Logo aur menu items easily align ho jate hain.
+                                Space-between se clean layout banta hai.
+                                Responsive hamburger menu banana simple hota hai.
+                                Content size change par layout stable rehta hai.
+                                Real projects me headers mostly Flexbox se bante hain.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>CSS Grid</h4>
+                            <p>
+                                Grid header ke overall structure ke liye use hota hai.
+                                Logo, nav aur actions ko columns me divide kiya jata hai.
+                                Complex headers me Grid zyada clean hota hai.
+                                Responsive header layouts easily manage ho jate hain.
+                                Large websites me Grid preferred hota hai.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ================= POINT 12 ================= -->
+                <section class="compare-section">
+                    <h3>Point 12: Sidebar Layout Handling</h3>
+
+                    <div class="compare-grid">
+                        <div class="compare-box">
+                            <h4>CSS Position</h4>
+                            <p>
+                                Sidebar ko fixed ya absolute banana possible hai.
+                                Height management manually karni padti hai.
+                                Scroll behavior tricky ho jata hai.
+                                Content overlap issues common hote hain.
+                                Maintenance difficult hoti hai.
+                                Beginners yahin zyada confuse hote hain.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>Flexbox</h4>
+                            <p>
+                                Flexbox sidebar + content layouts me use hota hai.
+                                Horizontal split easy hota hai.
+                                Height equalization possible hoti hai.
+                                Scroll handling relatively simple rehta hai.
+                                Medium complexity layouts ke liye suitable hai.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>CSS Grid</h4>
+                            <p>
+                                Grid sidebar layouts ke liye ideal hai.
+                                Sidebar aur main content columns me clearly define hote hain.
+                                Sticky sidebar bhi Grid ke sath clean banti hai.
+                                Responsive sidebar collapse easy hota hai.
+                                Dashboard layouts me Grid best choice hai.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ================= POINT 13 ================= -->
+                <section class="compare-section">
+                    <h3>Point 13: Footer Placement & Behavior</h3>
+
+                    <div class="compare-grid">
+                        <div class="compare-box">
+                            <h4>CSS Position</h4>
+                            <p>
+                                Footer ko fixed bottom par rakhna possible hai.
+                                Content ke sath overlap issues aate hain.
+                                Sticky footer banana tricky hota hai.
+                                Different screen heights me bugs aate hain.
+                                Generally position-based footer avoid kiya jata hai.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>Flexbox</h4>
+                            <p>
+                                Flexbox se sticky footer pattern easy hota hai.
+                                Content kam ho tab bhi footer bottom par rehta hai.
+                                Layout natural aur stable rehta hai.
+                                Simple websites me ye approach common hai.
+                                Beginners ke liye easy solution hai.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>CSS Grid</h4>
+                            <p>
+                                Grid se footer placement very predictable hoti hai.
+                                Header–content–footer rows define ki ja sakti hain.
+                                Full-height layouts easily ban jate hain.
+                                Enterprise layouts me ye approach preferred hai.
+                                Responsive behavior smooth hota hai.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ================= POINT 14 ================= -->
+                <section class="compare-section">
+                    <h3>Point 14: Equal Height Columns</h3>
+
+                    <div class="compare-grid">
+                        <div class="compare-box">
+                            <h4>CSS Position</h4>
+                            <p>
+                                Position ke sath equal height columns banana hard hai.
+                                JavaScript ya hacks ki zarurat padti hai.
+                                Content variation se layout break hota hai.
+                                Professional layouts me ye unreliable hai.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>Flexbox</h4>
+                            <p>
+                                Flexbox equal height columns easily provide karta hai.
+                                align-stretch default behavior hota hai.
+                                Cards aur sections naturally equal height ho jate hain.
+                                Real-world UI me ye bahut useful hai.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>CSS Grid</h4>
+                            <p>
+                                Grid equal height columns by default deta hai.
+                                Rows aur columns consistent rehte hain.
+                                Cards aur widgets uniform dikhte hain.
+                                Dashboard layouts me ye bahut important hota hai.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ================= POINT 15 ================= -->
+                <section class="compare-section">
+                    <h3>Point 15: Content Wrapping & Overflow</h3>
+
+                    <div class="compare-grid">
+                        <div class="compare-box">
+                            <h4>CSS Position</h4>
+                            <p>
+                                Positioned elements overflow issues create karte hain.
+                                Scroll handling manually manage karni padti hai.
+                                Content dynamic ho to bugs aate hain.
+                                Mobile screens me zyada issues hote hain.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>Flexbox</h4>
+                            <p>
+                                Flexbox wrapping naturally support karta hai.
+                                flex-wrap se items next line me chale jate hain.
+                                Responsive grids banana possible hota hai.
+                                Overflow handling better hoti hai.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>CSS Grid</h4>
+                            <p>
+                                Grid overflow ko structured tareeke se handle karta hai.
+                                Implicit rows automatically ban jati hain.
+                                Content growth ke sath layout adapt hota hai.
+                                Large dynamic data layouts ke liye best hai.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ================= POINT 16 ================= -->
+                <section class="compare-section">
+                    <h3>Point 16: Real-World Card Layouts</h3>
+
+                    <div class="compare-grid">
+                        <div class="compare-box">
+                            <h4>CSS Position</h4>
+                            <p>
+                                Card layouts me position use karna risky hai.
+                                Alignment aur spacing fragile hoti hai.
+                                Responsive cards banana almost impossible ho jata hai.
+                                Avoid kiya jata hai.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>Flexbox</h4>
+                            <p>
+                                Flexbox cards ke andar alignment ke liye best hai.
+                                Button, image aur text easily align ho jate hain.
+                                Card components reusable hote hain.
+                                Most UI cards Flexbox use karte hain.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>CSS Grid</h4>
+                            <p>
+                                Grid cards ke overall grid structure ke liye use hota hai.
+                                Product grids, galleries easily banti hain.
+                                Responsive card counts automatic adjust hote hain.
+                                E-commerce sites me common hai.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ================= POINT 17 ================= -->
+                <section class="compare-section">
+                    <h3>Point 17: Mobile-First Design</h3>
+
+                    <div class="compare-grid">
+                        <div class="compare-box">
+                            <h4>CSS Position</h4>
+                            <p>
+                                Position mobile-first design me weak hai.
+                                Fixed offsets mobile screens me fail hote hain.
+                                Media queries pe heavy depend hota hai.
+                                Touch UX issues aa sakte hain.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>Flexbox</h4>
+                            <p>
+                                Flexbox mobile-first approach ke liye ideal hai.
+                                Column-based layouts easily ban jate hain.
+                                Reordering simple hota hai.
+                                Touch-friendly UIs me common hai.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>CSS Grid</h4>
+                            <p>
+                                Grid mobile-first aur desktop-first dono support karta hai.
+                                Single-column se multi-column transition smooth hota hai.
+                                Complex responsive pages easily scale hote hain.
+                                Modern design systems Grid use karte hain.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ================= POINT 18 ================= -->
+                <section class="compare-section">
+                    <h3>Point 18: Learning & Teaching Perspective</h3>
+
+                    <div class="compare-grid">
+                        <div class="compare-box">
+                            <h4>CSS Position</h4>
+                            <p>
+                                Position beginners ko galat habits sikha sakta hai.
+                                Layout ke basic concepts clear nahi hote.
+                                Overuse confusion create karta hai.
+                                Teaching ke liye limited use hai.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>Flexbox</h4>
+                            <p>
+                                Flexbox teaching ke liye excellent hai.
+                                Concepts visual aur logical hain.
+                                Beginners quickly productive ho jate hain.
+                                Industry-relevant skill hai.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>CSS Grid</h4>
+                            <p>
+                                Grid thoda advanced hai teaching ke liye.
+                                Proper fundamentals ke baad introduce karna chahiye.
+                                Layout thinking strong karta hai.
+                                Serious learners ke liye best hai.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ================= POINT 19 ================= -->
+                <section class="compare-section">
+                    <h3>Point 19: Team Collaboration</h3>
+
+                    <div class="compare-grid">
+                        <div class="compare-box">
+                            <h4>CSS Position</h4>
+                            <p>
+                                Position-based layouts team ke liye confusing hote hain.
+                                Code readability kam hoti hai.
+                                New developer ko samajhna mushkil hota hai.
+                                Collaboration me issues aate hain.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>Flexbox</h4>
+                            <p>
+                                Flexbox code readable hota hai.
+                                Components clear hote hain.
+                                Team members easily maintain kar pate hain.
+                                UI collaboration smooth hoti hai.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>CSS Grid</h4>
+                            <p>
+                                Grid areas layout ko self-documenting banate hain.
+                                Teams easily page structure samajh leti hain.
+                                Large teams ke liye ideal hai.
+                                Design + dev sync better hota hai.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ================= POINT 20 ================= -->
+                <section class="compare-section">
+                    <h3>Point 20: Interview Perspective</h3>
+
+                    <div class="compare-grid">
+                        <div class="compare-box">
+                            <h4>CSS Position</h4>
+                            <p>
+                                Interview me position ke pitfalls batana important hai.
+                                Overuse ko negative mana jata hai.
+                                Correct use-cases batane chahiye.
+                                Sticky vs fixed clarity expected hoti hai.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>Flexbox</h4>
+                            <p>
+                                Flexbox interview favorite topic hai.
+                                Alignment, spacing aur responsiveness puchte hain.
+                                Practical examples expect kiye jate hain.
+                                Strong Flexbox knowledge positive signal deta hai.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>CSS Grid</h4>
+                            <p>
+                                Grid interview me advanced skill mana jata hai.
+                                Page-level layout explanation impress karti hai.
+                                Real dashboard examples strong impact dalte hain.
+                                Grid mastery seniority dikhati hai.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+            </section>
+            <section class="doc-section">
+                <h2>CSS Position vs Flexbox vs Grid – Deep Comparison (21–30)</h2>
+
+                <!-- ================= POINT 21 ================= -->
+                <section class="compare-section">
+                    <h3>Point 21: Page-Level Layout Design</h3>
+
+                    <div class="compare-grid">
+                        <div class="compare-box">
+                            <h4>CSS Position</h4>
+                            <p>
+                                Page-level layout banana position ke sath unsafe hota hai.
+                                Header, sidebar aur content manually adjust karna padta hai.
+                                Content badhte hi overlaps start ho jate hain.
+                                Responsive handling almost impossible ho jati hai.
+                                Maintenance nightmare ban jata hai.
+                                Professionals is approach ko avoid karte hain.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>Flexbox</h4>
+                            <p>
+                                Flexbox limited page layouts handle kar sakta hai.
+                                Simple two-column ya stacked layouts possible hain.
+                                Lekin complex dashboards me limitation aati hai.
+                                Nested flex containers code ko complex bana dete hain.
+                                Medium complexity pages me ye workable hai.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>CSS Grid</h4>
+                            <p>
+                                Grid page-level layouts ke liye bana hai.
+                                Header, sidebar, content, footer cleanly define ho jate hain.
+                                Large screens aur small screens dono handle hote hain.
+                                Layout predictable aur scalable hota hai.
+                                Enterprise-level pages Grid par bante hain.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ================= POINT 22 ================= -->
+                <section class="compare-section">
+                    <h3>Point 22: Handling Dynamic Content</h3>
+
+                    <div class="compare-grid">
+                        <div class="compare-box">
+                            <h4>CSS Position</h4>
+                            <p>
+                                Dynamic content ke sath position fail ho jata hai.
+                                Height unknown hone par elements overlap karte hain.
+                                JS hacks lagane padte hain.
+                                Layout brittle ho jata hai.
+                                Real apps me ye approach risky hai.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>Flexbox</h4>
+                            <p>
+                                Flexbox dynamic content ko kaafi achhe se handle karta hai.
+                                Items content ke size ke hisab se adjust ho jate hain.
+                                Wrapping aur alignment automatic hoti hai.
+                                UI components dynamic data ke liye suitable hote hain.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>CSS Grid</h4>
+                            <p>
+                                Grid dynamic content ko structured tareeke se manage karta hai.
+                                Implicit rows automatically generate ho jati hain.
+                                Content growth ke sath layout stable rehta hai.
+                                Dashboards aur feeds ke liye ideal hai.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ================= POINT 23 ================= -->
+                <section class="compare-section">
+                    <h3>Point 23: Scroll Behavior Management</h3>
+
+                    <div class="compare-grid">
+                        <div class="compare-box">
+                            <h4>CSS Position</h4>
+                            <p>
+                                Scroll ke sath fixed aur absolute elements tricky ho jate hain.
+                                Nested scrolling bugs common hote hain.
+                                Mobile browsers me issues zyada hote hain.
+                                UX break hone ka risk hota hai.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>Flexbox</h4>
+                            <p>
+                                Flexbox scrolling areas manage kar sakta hai.
+                                Container-based scrolling easy hoti hai.
+                                Sticky headers ke sath achha kaam karta hai.
+                                Common UI patterns easily ban jate hain.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>CSS Grid</h4>
+                            <p>
+                                Grid scroll regions ko cleanly define karta hai.
+                                Header fixed aur content scrollable banana easy hota hai.
+                                Dashboards me ye bahut common pattern hai.
+                                UX predictable rehta hai.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ================= POINT 24 ================= -->
+                <section class="compare-section">
+                    <h3>Point 24: Sticky Elements Usage</h3>
+
+                    <div class="compare-grid">
+                        <div class="compare-box">
+                            <h4>CSS Position</h4>
+                            <p>
+                                position:sticky ek positioning feature hai.
+                                Parent overflow aur height par depend karta hai.
+                                Beginners ko unexpected behavior dikhta hai.
+                                Wrong container me sticky kaam nahi karta.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>Flexbox</h4>
+                            <p>
+                                Flexbox sticky elements ke layout ko support karta hai.
+                                Sticky headers aur toolbars common use case hain.
+                                Container alignment stable rehta hai.
+                                Sticky behavior predictable hota hai.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>CSS Grid</h4>
+                            <p>
+                                Grid sticky elements ke liye excellent base deta hai.
+                                Sidebar + sticky sections cleanly implement hote hain.
+                                Large content pages me sticky UX improve hota hai.
+                                Layout break nahi hota.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ================= POINT 25 ================= -->
+                <section class="compare-section">
+                    <h3>Point 25: Overlapping Content</h3>
+
+                    <div class="compare-grid">
+                        <div class="compare-box">
+                            <h4>CSS Position</h4>
+                            <p>
+                                Overlapping ke liye position commonly use hota hai.
+                                absolute + z-index se layers banti hain.
+                                Overuse se layout messy ho jata hai.
+                                Debugging difficult hoti hai.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>Flexbox</h4>
+                            <p>
+                                Flexbox overlapping ke liye design nahi hua.
+                                Limited use cases me hi overlap hota hai.
+                                Generally avoid kiya jata hai.
+                                Clean UI ke liye Flexbox better hai.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>CSS Grid</h4>
+                            <p>
+                                Grid controlled overlapping allow karta hai.
+                                Grid cells share karke layers ban sakti hain.
+                                Hero sections aur banners me useful hai.
+                                Z-index ke sath powerful combination banta hai.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ================= POINT 26 ================= -->
+                <section class="compare-section">
+                    <h3>Point 26: Responsiveness Without Media Queries</h3>
+
+                    <div class="compare-grid">
+                        <div class="compare-box">
+                            <h4>CSS Position</h4>
+                            <p>
+                                Position bina media queries responsive nahi hota.
+                                Fixed offsets har screen par fail ho jate hain.
+                                Extra breakpoints lagane padte hain.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>Flexbox</h4>
+                            <p>
+                                Flexbox kaafi hadd tak responsive hota hai.
+                                Wrapping aur alignment automatic hoti hai.
+                                Simple layouts bina breakpoints chal jate hain.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>CSS Grid</h4>
+                            <p>
+                                Grid true responsive behavior deta hai.
+                                auto-fit, minmax aur fr units powerful hote hain.
+                                Media queries ke bina bhi layouts adapt hote hain.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ================= POINT 27 ================= -->
+                <section class="compare-section">
+                    <h3>Point 27: Layout Scalability</h3>
+
+                    <div class="compare-grid">
+                        <div class="compare-box">
+                            <h4>CSS Position</h4>
+                            <p>
+                                Position-based layouts scale nahi karte.
+                                New sections add karna risky hota hai.
+                                Layout fragile ho jata hai.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>Flexbox</h4>
+                            <p>
+                                Flexbox moderate scalability deta hai.
+                                Component level scaling smooth hota hai.
+                                Page-level scaling me limitations aati hain.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>CSS Grid</h4>
+                            <p>
+                                Grid highly scalable hai.
+                                New rows aur columns easily add hote hain.
+                                Large applications me ye big advantage hai.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ================= POINT 28 ================= -->
+                <section class="compare-section">
+                    <h3>Point 28: Design System Compatibility</h3>
+
+                    <div class="compare-grid">
+                        <div class="compare-box">
+                            <h4>CSS Position</h4>
+                            <p>
+                                Position design systems ke sath fit nahi hota.
+                                Consistency maintain karna mushkil hota hai.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>Flexbox</h4>
+                            <p>
+                                Flexbox components ke liye design systems me use hota hai.
+                                Buttons, inputs, cards consistent rehte hain.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>CSS Grid</h4>
+                            <p>
+                                Grid design system ka foundation ban sakta hai.
+                                Spacing, alignment aur structure unified hota hai.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ================= POINT 29 ================= -->
+                <section class="compare-section">
+                    <h3>Point 29: Accessibility Impact</h3>
+
+                    <div class="compare-grid">
+                        <div class="compare-box">
+                            <h4>CSS Position</h4>
+                            <p>
+                                Visual order aur DOM order mismatch common hai.
+                                Screen readers confuse ho sakte hain.
+                                Accessibility issues aa sakte hain.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>Flexbox</h4>
+                            <p>
+                                Flexbox generally accessibility-friendly hota hai.
+                                Order property ka misuse issues la sakta hai.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>CSS Grid</h4>
+                            <p>
+                                Grid powerful hai par careful use chahiye.
+                                DOM order logical rakhna zaroori hai.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ================= POINT 30 ================= -->
+                <section class="compare-section">
+                    <h3>Point 30: Real-World Decision Making</h3>
+
+                    <div class="compare-grid">
+                        <div class="compare-box">
+                            <h4>CSS Position</h4>
+                            <p>
+                                Position sirf special cases ke liye use hota hai.
+                                Layout ka primary tool nahi hona chahiye.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>Flexbox</h4>
+                            <p>
+                                Flexbox components aur UI alignment ke liye best hai.
+                                Daily frontend ka core skill hai.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>CSS Grid</h4>
+                            <p>
+                                Grid page layout aur structure ke liye best decision hai.
+                                Large projects me Grid backbone hota hai.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+            </section>
+            <section class="doc-section">
+                <h2>CSS Position vs Flexbox vs Grid – Deep Comparison (31–40)</h2>
+
+                <!-- ================= POINT 31 ================= -->
+                <section class="compare-section">
+                    <h3>Point 31: Performance Characteristics</h3>
+
+                    <div class="compare-grid">
+                        <div class="compare-box">
+                            <h4>CSS Position</h4>
+                            <p>
+                                Position-based layouts performance me lightweight hote hain,
+                                lekin complexity badhne par repaint aur reflow issues aate hain.
+                                Frequent top/left updates costly ho sakte hain.
+                                Animations ke sath jank aa sakta hai.
+                                Debugging performance regressions mushkil hoti hai.
+                                Small tweaks ke liye theek, large layouts ke liye risky.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>Flexbox</h4>
+                            <p>
+                                Flexbox browser-level optimized hota hai.
+                                Alignment aur spacing efficiently compute hoti hai.
+                                Typical UI components me performance stable rehti hai.
+                                Wrapping ke sath bhi acceptable performance milti hai.
+                                Over-nesting se complexity badh sakti hai.
+                                Day-to-day apps ke liye safe choice.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>CSS Grid</h4>
+                            <p>
+                                Grid complex calculations karta hai par browsers optimized hain.
+                                Page-level layouts me performance predictable hoti hai.
+                                Implicit grids aur dense flow ka careful use chahiye.
+                                Large dashboards me bhi stable rehta hai.
+                                Overall performance trade-off acceptable aur controlled hota hai.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ================= POINT 32 ================= -->
+                <section class="compare-section">
+                    <h3>Point 32: Animation & Transition Friendliness</h3>
+
+                    <div class="compare-grid">
+                        <div class="compare-box">
+                            <h4>CSS Position</h4>
+                            <p>
+                                Position properties animate karna common hai.
+                                top/left animations layout thrash create kar sakti hain.
+                                transform ke bina animations costly hoti hain.
+                                Simple movements ke liye hi suitable.
+                                Performance tuning zaroori hoti hai.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>Flexbox</h4>
+                            <p>
+                                Flexbox container properties animate directly nahi hoti.
+                                Flex items par transform/opacity safe hote hain.
+                                Hover interactions smooth ban jati hain.
+                                Layout jumps se bachna chahiye.
+                                UI micro-interactions ke liye good fit.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>CSS Grid</h4>
+                            <p>
+                                Grid tracks animate directly limited support rakhte hain.
+                                Items ke transform-based animations recommended hain.
+                                Layout transitions ke liye cautious approach chahiye.
+                                Visual effects cards/tiles me best lagte hain.
+                                Performance-first animation strategy follow hoti hai.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ================= POINT 33 ================= -->
+                <section class="compare-section">
+                    <h3>Point 33: SEO & DOM Order Considerations</h3>
+
+                    <div class="compare-grid">
+                        <div class="compare-box">
+                            <h4>CSS Position</h4>
+                            <p>
+                                Visual placement DOM order se alag ho sakta hai.
+                                Search engines DOM order ko read karte hain.
+                                Over-positioning se logical flow break hota hai.
+                                SEO clarity ke liye careful structuring chahiye.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>Flexbox</h4>
+                            <p>
+                                Flexbox generally DOM order preserve karta hai.
+                                order property ka misuse SEO/A11y issues la sakta hai.
+                                Best practice: logical DOM + visual alignment.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>CSS Grid</h4>
+                            <p>
+                                Grid visual order ko freely change karta hai.
+                                DOM order ko logical rakhna mandatory hai.
+                                Semantic HTML ke sath Grid best kaam karta hai.
+                                SEO-friendly layouts easily possible hain.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ================= POINT 34 ================= -->
+                <section class="compare-section">
+                    <h3>Point 34: Accessibility (A11Y) Impact</h3>
+
+                    <div class="compare-grid">
+                        <div class="compare-box">
+                            <h4>CSS Position</h4>
+                            <p>
+                                Absolute/fixed se focus order confuse ho sakta hai.
+                                Keyboard navigation issues aa sakte hain.
+                                Screen readers ke liye careful handling chahiye.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>Flexbox</h4>
+                            <p>
+                                Flexbox A11Y-friendly hota hai jab DOM logical ho.
+                                order ka limited use recommended hai.
+                                Keyboard navigation predictable rehti hai.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>CSS Grid</h4>
+                            <p>
+                                Grid powerful hai par A11Y discipline chahiye.
+                                Dense auto-flow se bacha jata hai.
+                                Logical DOM + visual layout best practice hai.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ================= POINT 35 ================= -->
+                <section class="compare-section">
+                    <h3>Point 35: Debugging Tool Support</h3>
+
+                    <div class="compare-grid">
+                        <div class="compare-box">
+                            <h4>CSS Position</h4>
+                            <p>
+                                Position debugging mostly manual hoti hai.
+                                Overlaps aur offsets visually hard to trace hote hain.
+                                DevTools limited visual aid dete hain.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>Flexbox</h4>
+                            <p>
+                                Flexbox overlays DevTools me clear dikhte hain.
+                                Alignment aur spacing quickly samajh aati hai.
+                                Debugging learning ko fast karti hai.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>CSS Grid</h4>
+                            <p>
+                                Grid overlays (lines/areas) powerful hote hain.
+                                Firefox DevTools Grid ke liye best mana jata hai.
+                                Complex layouts bhi easily debug ho jate hain.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ================= POINT 36 ================= -->
+                <section class="compare-section">
+                    <h3>Point 36: Print & PDF Layouts</h3>
+
+                    <div class="compare-grid">
+                        <div class="compare-box">
+                            <h4>CSS Position</h4>
+                            <p>
+                                Print me fixed positioning unreliable hoti hai.
+                                Page breaks ke sath issues aate hain.
+                                Generally avoid kiya jata hai.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>Flexbox</h4>
+                            <p>
+                                Simple print layouts me Flexbox workable hai.
+                                Complex reports me limitations aati hain.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>CSS Grid</h4>
+                            <p>
+                                Grid print layouts me structured control deta hai.
+                                Invoices aur reports me predictable results milte hain.
+                                Page breaks manage karna easy hota hai.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ================= POINT 37 ================= -->
+                <section class="compare-section">
+                    <h3>Point 37: Legacy Browser Considerations</h3>
+
+                    <div class="compare-grid">
+                        <div class="compare-box">
+                            <h4>CSS Position</h4>
+                            <p>
+                                Position legacy browsers me widely supported hai.
+                                Old projects me isliye mil jata hai.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>Flexbox</h4>
+                            <p>
+                                Flexbox ka support kaafi stable hai.
+                                Older syntaxes ke issues rare hote hain.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>CSS Grid</h4>
+                            <p>
+                                Modern browsers me Grid fully supported hai.
+                                Very old browsers ke liye fallback chahiye.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ================= POINT 38 ================= -->
+                <section class="compare-section">
+                    <h3>Point 38: Code Readability & Semantics</h3>
+
+                    <div class="compare-grid">
+                        <div class="compare-box">
+                            <h4>CSS Position</h4>
+                            <p>
+                                Position-heavy CSS less readable hoti hai.
+                                Intent samajhna mushkil hota hai.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>Flexbox</h4>
+                            <p>
+                                Flexbox properties intent clear karti hain.
+                                Code self-explanatory hota hai.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>CSS Grid</h4>
+                            <p>
+                                Grid areas code ko semantic bana deti hain.
+                                Page structure clearly reflect hota hai.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ================= POINT 39 ================= -->
+                <section class="compare-section">
+                    <h3>Point 39: Team Onboarding Speed</h3>
+
+                    <div class="compare-grid">
+                        <div class="compare-box">
+                            <h4>CSS Position</h4>
+                            <p>
+                                New devs ko position-based layout samajhna slow hota hai.
+                                Context missing hota hai.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>Flexbox</h4>
+                            <p>
+                                Flexbox patterns familiar hote hain.
+                                New devs jaldi productive ho jate hain.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>CSS Grid</h4>
+                            <p>
+                                Grid areas onboarding fast karti hain.
+                                Layout structure turant clear hota hai.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ================= POINT 40 ================= -->
+                <section class="compare-section">
+                    <h3>Point 40: Architectural Role in Frontend</h3>
+
+                    <div class="compare-grid">
+                        <div class="compare-box">
+                            <h4>CSS Position</h4>
+                            <p>
+                                Position architectural layer ka part nahi hota.
+                                Ye sirf utility-level tool hai.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>Flexbox</h4>
+                            <p>
+                                Flexbox component architecture ka core hai.
+                                Atomic components me widely used hota hai.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>CSS Grid</h4>
+                            <p>
+                                Grid page architecture ka backbone hota hai.
+                                Layout systems Grid par define hote hain.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+            </section>
+            <section class="doc-section">
+                <h2>CSS Position vs Flexbox vs Grid – Final Deep Comparison (41–50)</h2>
+
+                <!-- ================= POINT 41 ================= -->
+                <section class="compare-section">
+                    <h3>Point 41: Long-Term Maintainability</h3>
+
+                    <div class="compare-grid">
+                        <div class="compare-box">
+                            <h4>CSS Position</h4>
+                            <p>
+                                Position-based layouts time ke sath brittle ho jate hain.
+                                Small change ka effect multiple jagah padta hai.
+                                New requirements add karna risky hota hai.
+                                Code samajhna aur refactor karna mushkil hota hai.
+                                Long-term projects me ye approach avoid ki jati hai.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>Flexbox</h4>
+                            <p>
+                                Flexbox components ko maintain karna easy hota hai.
+                                Layout changes limited scope me hote hain.
+                                Code readable rehta hai.
+                                Medium to long-term projects me reliable option hai.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>CSS Grid</h4>
+                            <p>
+                                Grid long-term maintainability ke liye best hai.
+                                Page structure clear hota hai.
+                                New sections easily add ho jate hain.
+                                Enterprise projects me Grid preferred hota hai.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ================= POINT 42 ================= -->
+                <section class="compare-section">
+                    <h3>Point 42: Refactoring Ease</h3>
+
+                    <div class="compare-grid">
+                        <div class="compare-box">
+                            <h4>CSS Position</h4>
+                            <p>
+                                Position layouts refactor karna dangerous hota hai.
+                                Ek change poore layout ko tod sakta hai.
+                                Confidence ke sath refactor mushkil hota hai.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>Flexbox</h4>
+                            <p>
+                                Flexbox me refactor safe hota hai.
+                                Individual components easily modify ho jate hain.
+                                Regression risk kam hota hai.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>CSS Grid</h4>
+                            <p>
+                                Grid me refactor mostly declarative hota hai.
+                                Areas aur tracks change karke layout adjust hota hai.
+                                Large redesigns easily possible hote hain.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ================= POINT 43 ================= -->
+                <section class="compare-section">
+                    <h3>Point 43: Team Collaboration</h3>
+
+                    <div class="compare-grid">
+                        <div class="compare-box">
+                            <h4>CSS Position</h4>
+                            <p>
+                                Multiple devs ke sath position-based layout confusing hota hai.
+                                Conflicts aur bugs common hote hain.
+                                Ownership unclear rehta hai.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>Flexbox</h4>
+                            <p>
+                                Flexbox component-level collaboration ko support karta hai.
+                                Teams easily parallel work kar sakti hain.
+                                Merge conflicts kam hote hain.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>CSS Grid</h4>
+                            <p>
+                                Grid layout ko ek developer define karta hai.
+                                Components alag teams bana sakti hain.
+                                Collaboration smooth hota hai.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ================= POINT 44 ================= -->
+                <section class="compare-section">
+                    <h3>Point 44: Design to Code Translation</h3>
+
+                    <div class="compare-grid">
+                        <div class="compare-box">
+                            <h4>CSS Position</h4>
+                            <p>
+                                Design ko position me convert karna manual hota hai.
+                                Pixel math zyada hoti hai.
+                                Design mismatch common hota hai.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>Flexbox</h4>
+                            <p>
+                                UI designs easily Flexbox me map ho jate hain.
+                                Alignment aur spacing intuitive hoti hai.
+                                Designer-developer sync better hota hai.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>CSS Grid</h4>
+                            <p>
+                                Grid Figma/Design grids ko directly map karta hai.
+                                Columns aur rows exact match hote hain.
+                                Design handoff fast ho jata hai.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ================= POINT 45 ================= -->
+                <section class="compare-section">
+                    <h3>Point 45: Real Production Usage</h3>
+
+                    <div class="compare-grid">
+                        <div class="compare-box">
+                            <h4>CSS Position</h4>
+                            <p>
+                                Production me position sirf special cases ke liye use hota hai.
+                                Tooltips, modals, dropdowns ke liye.
+                                Layout ke liye rarely use hota hai.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>Flexbox</h4>
+                            <p>
+                                Flexbox production apps ka backbone hota hai.
+                                Navbar, cards, forms, lists sab Flexbox par hote hain.
+                                Har frontend dev ka daily tool hai.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>CSS Grid</h4>
+                            <p>
+                                Grid dashboards, admin panels, layouts me use hota hai.
+                                Complex pages Grid ke bina incomplete lagte hain.
+                                Modern production ka standard hai.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ================= POINT 46 ================= -->
+                <section class="compare-section">
+                    <h3>Point 46: Learning Curve for Beginners</h3>
+
+                    <div class="compare-grid">
+                        <div class="compare-box">
+                            <h4>CSS Position</h4>
+                            <p>
+                                Beginners ke liye confusing hota hai.
+                                Relative/absolute ka concept time leta hai.
+                                Galat habits develop ho sakti hain.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>Flexbox</h4>
+                            <p>
+                                Flexbox beginner-friendly hai.
+                                Visual alignment quickly samajh aata hai.
+                                Confidence build hota hai.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>CSS Grid</h4>
+                            <p>
+                                Grid thoda advanced lagta hai.
+                                Lekin concept clear ho jaye to powerful ho jata hai.
+                                Beginners ko structured thinking sikhata hai.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ================= POINT 47 ================= -->
+                <section class="compare-section">
+                    <h3>Point 47: Interview Perspective</h3>
+
+                    <div class="compare-grid">
+                        <div class="compare-box">
+                            <h4>CSS Position</h4>
+                            <p>
+                                Interview me basic questions aate hain.
+                                Relative vs absolute, fixed vs sticky.
+                                Overuse ko negative mana jata hai.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>Flexbox</h4>
+                            <p>
+                                Flexbox interview ka must-have topic hai.
+                                Alignment scenarios frequently pooche jate hain.
+                                Real examples expect kiye jate hain.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>CSS Grid</h4>
+                            <p>
+                                Grid advanced interview rounds me aata hai.
+                                Page layout questions pooche jate hain.
+                                Strong candidate ki pehchaan hoti hai.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ================= POINT 48 ================= -->
+                <section class="compare-section">
+                    <h3>Point 48: Common Mistakes</h3>
+
+                    <div class="compare-grid">
+                        <div class="compare-box">
+                            <h4>CSS Position</h4>
+                            <p>
+                                Absolute ka overuse.
+                                Parent positioning bhool jana.
+                                Z-index misuse.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>Flexbox</h4>
+                            <p>
+                                justify-content vs align-items confusion.
+                                Nested flex misuse.
+                                Fixed widths ke sath flex ka galat use.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>CSS Grid</h4>
+                            <p>
+                                Grid overengineering.
+                                Unnecessary grid nesting.
+                                DOM order ignore karna.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ================= POINT 49 ================= -->
+                <section class="compare-section">
+                    <h3>Point 49: When NOT to Use</h3>
+
+                    <div class="compare-grid">
+                        <div class="compare-box">
+                            <h4>CSS Position</h4>
+                            <p>
+                                Full-page layouts ke liye use mat karo.
+                                Responsive pages me avoid karo.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>Flexbox</h4>
+                            <p>
+                                Complex 2D layouts ke liye best choice nahi.
+                                Grid zyada suitable hota hai.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>CSS Grid</h4>
+                            <p>
+                                Simple one-row alignment ke liye overkill ho sakta hai.
+                                Flexbox better choice hota hai.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ================= POINT 50 ================= -->
+                <section class="compare-section">
+                    <h3>Point 50: Final Verdict (Golden Rule)</h3>
+
+                    <div class="compare-grid">
+                        <div class="compare-box">
+                            <h4>CSS Position</h4>
+                            <p>
+                                Use for overlays, tooltips, modals, badges.
+                                Layout ka primary tool nahi.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>Flexbox</h4>
+                            <p>
+                                Use for components, alignment, UI elements.
+                                Daily frontend ka hero tool.
+                            </p>
+                        </div>
+
+                        <div class="compare-box">
+                            <h4>CSS Grid</h4>
+                            <p>
+                                Use for page layouts, dashboards, structure.
+                                Modern web ka backbone.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+            </section>
+
+
+        </main>
+    </div>
+
+    <div id="footer"></div>
+
+    <script>
+        function load(id, file, callback) {
+            fetch(file)
+                .then(r => r.text())
+                .then(d => {
+                    document.getElementById(id).innerHTML = d;
+                    if (callback) callback();
+                });
+        }
+
+        function setActiveLink() {
+            const current = location.pathname.split("/").pop();
+            document.querySelectorAll(".sidebar a").forEach(a => {
+                if (a.getAttribute("href") === current) {
+                    a.classList.add("active");
+                }
+            });
+        }
+
+        load("header", "partials/header.html");
+        load("sidebar", "partials/sidebar.html", setActiveLink);
+        load("footer", "partials/footer.html");
+    </script>
+
+</body>
+
+</html>

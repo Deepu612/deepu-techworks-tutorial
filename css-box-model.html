@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>HTML Basics – Tags & Properties | Deepu Techworks</title>
+    <link rel="stylesheet" href="assets/common.css">
+</head>
+
+<body>
+
+    <div id="header"></div>
+
+    <div class="layout">
+        <div id="sidebar"></div>
+        <main class="content">
+            <section class="doc-section">
+                <h2>CSS Box Model – Complete A to Z (Most Important CSS Topic)</h2>
+
+                <p class="lead">
+                    CSS Box Model web design ka foundation hai.
+                    Har HTML element ek <strong>rectangular box</strong> hota hai
+                    jiska final size Box Model decide karta hai.
+                </p>
+
+                <div class="note">
+                    👉 Box Model = Content + Padding + Border + Margin
+                    👉 Agar ye clear ho gaya, to CSS ka 70% kaam clear
+                </div>
+
+
+
+            </section>
+            <section class="doc-section">
+                <h3>Box Model Structure (Real Life Example)</h3>
+
+                <div class="split-box">
+                    <div class="split-left">Gift Box Example</div>
+                    <div class="split-right">
+                        <strong>Content</strong> → Gift (andar ka item)<br>
+                        <strong>Padding</strong> → Bubble wrap<br>
+                        <strong>Border</strong> → Cardboard box<br>
+                        <strong>Margin</strong> → Do boxes ke beech ka gap
+                    </div>
+                </div>
+            </section>
+
+            <section class="doc-section">
+                <h3>CSS Box Model – 50 Properties</h3>
+
+                <div class="split-box">
+                    <div class="split-left">width</div>
+                    <div class="split-right">Content ki width set karta hai</div>
+                </div>
+                <div class="split-box">
+                    <div class="split-left">height</div>
+                    <div class="split-right">Content ki height set karta hai</div>
+                </div>
+                <div class="split-box">
+                    <div class="split-left">min-width</div>
+                    <div class="split-right">Minimum width limit</div>
+                </div>
+                <div class="split-box">
+                    <div class="split-left">max-width</div>
+                    <div class="split-right">Maximum width limit</div>
+                </div>
+                <div class="split-box">
+                    <div class="split-left">min-height</div>
+                    <div class="split-right">Minimum height</div>
+                </div>
+                <div class="split-box">
+                    <div class="split-left">max-height</div>
+                    <div class="split-right">Maximum height</div>
+                </div>
+
+                <div class="split-box">
+                    <div class="split-left">padding</div>
+                    <div class="split-right">Inner space (all sides)</div>
+                </div>
+                <div class="split-box">
+                    <div class="split-left">padding-top</div>
+                    <div class="split-right">Top inner space</div>
+                </div>
+                <div class="split-box">
+                    <div class="split-left">padding-right</div>
+                    <div class="split-right">Right inner space</div>
+                </div>
+                <div class="split-box">
+                    <div class="split-left">padding-bottom</div>
+                    <div class="split-right">Bottom inner space</div>
+                </div>
+                <div class="split-box">
+                    <div class="split-left">padding-left</div>
+                    <div class="split-right">Left inner space</div>
+                </div>
+
+                <div class="split-box">
+                    <div class="split-left">margin</div>
+                    <div class="split-right">Outer space</div>
+                </div>
+                <div class="split-box">
+                    <div class="split-left">margin-top</div>
+                    <div class="split-right">Top gap</div>
+                </div>
+                <div class="split-box">
+                    <div class="split-left">margin-right</div>
+                    <div class="split-right">Right gap</div>
+                </div>
+                <div class="split-box">
+                    <div class="split-left">margin-bottom</div>
+                    <div class="split-right">Bottom gap</div>
+                </div>
+                <div class="split-box">
+                    <div class="split-left">margin-left</div>
+                    <div class="split-right">Left gap</div>
+                </div>
+
+                <div class="split-box">
+                    <div class="split-left">box-sizing</div>
+                    <div class="split-right">Width/height calculation control</div>
+                </div>
+
+                <div class="split-box">
+                    <div class="split-left">border</div>
+                    <div class="split-right">Element ka frame</div>
+                </div>
+                <div class="split-box">
+                    <div class="split-left">border-width</div>
+                    <div class="split-right">Border ki thickness</div>
+                </div>
+                <div class="split-box">
+                    <div class="split-left">border-style</div>
+                    <div class="split-right">solid / dashed / dotted</div>
+                </div>
+                <div class="split-box">
+                    <div class="split-left">border-color</div>
+                    <div class="split-right">Border ka color</div>
+                </div>
+                <div class="split-box">
+                    <div class="split-left">border-radius</div>
+                    <div class="split-right">Rounded corners</div>
+                </div>
+
+                <div class="split-box">
+                    <div class="split-left">overflow</div>
+                    <div class="split-right">Extra content handling</div>
+                </div>
+                <div class="split-box">
+                    <div class="split-left">overflow-x</div>
+                    <div class="split-right">Horizontal overflow</div>
+                </div>
+                <div class="split-box">
+                    <div class="split-left">overflow-y</div>
+                    <div class="split-right">Vertical overflow</div>
+                </div>
+
+                <div class="split-box">
+                    <div class="split-left">outline</div>
+                    <div class="split-right">Border jaisa, size affect nahi karta</div>
+                </div>
+                <div class="split-box">
+                    <div class="split-left">outline-offset</div>
+                    <div class="split-right">Outline ka gap</div>
+                </div>
+
+                <div class="split-box">
+                    <div class="split-left">box-shadow</div>
+                    <div class="split-right">Depth / shadow effect</div>
+                </div>
+                <div class="split-box">
+                    <div class="split-left">aspect-ratio</div>
+                    <div class="split-right">Width-height ratio</div>
+                </div>
+                <div class="split-box">
+                    <div class="split-left">resize</div>
+                    <div class="split-right">Resize allow karta hai</div>
+                </div>
+                <div class="split-box">
+                    <div class="split-left">object-fit</div>
+                    <div class="split-right">Image/video fit behaviour</div>
+                </div>
+                <div class="split-box">
+                    <div class="split-left">object-position</div>
+                    <div class="split-right">Image position</div>
+                </div>
+                <div class="split-box">
+                    <div class="split-left">contain</div>
+                    <div class="split-right">Layout isolation</div>
+                </div>
+            </section>
+            <section class="doc-section">
+                <h3>CSS Box Model – 50 Real Life Use Cases</h3>
+
+                <ul class="long-list">
+                    <li>Card padding for readability</li>
+                    <li>Button inner spacing</li>
+                    <li>Navbar height control</li>
+                    <li>Sidebar fixed width</li>
+                    <li>Product card margin</li>
+                    <li>Pricing box spacing</li>
+                    <li>Blog paragraph padding</li>
+                    <li>Dashboard widgets gap</li>
+                    <li>Profile image border-radius</li>
+                    <li>Modal inner padding</li>
+
+                    <li>Alert box border</li>
+                    <li>Notification spacing</li>
+                    <li>OTP input box size</li>
+                    <li>Login form layout</li>
+                    <li>Signup form spacing</li>
+                    <li>Checkout summary box</li>
+                    <li>Invoice table cells</li>
+                    <li>Admin table row height</li>
+                    <li>Sidebar scroll</li>
+                    <li>Chat message bubble</li>
+
+                    <li>Image gallery boxes</li>
+                    <li>Hover card shadow</li>
+                    <li>Sticky header height</li>
+                    <li>Footer spacing</li>
+                    <li>Mobile menu padding</li>
+                    <li>Search bar width</li>
+                    <li>Filter panel spacing</li>
+                    <li>Product image fit</li>
+                    <li>Video container ratio</li>
+                    <li>Banner section height</li>
+
+                    <li>Dropdown box</li>
+                    <li>Tooltip spacing</li>
+                    <li>Badge rounded shape</li>
+                    <li>Empty state card</li>
+                    <li>File upload box</li>
+                    <li>Review cards</li>
+                    <li>Comment section</li>
+                    <li>Pagination buttons</li>
+                    <li>FAQ accordion</li>
+                    <li>Error page center box</li>
+
+                    <li>Cookie banner height</li>
+                    <li>Ads container</li>
+                    <li>Newsletter signup</li>
+                    <li>Testimonial cards</li>
+                    <li>Feature grid boxes</li>
+                    <li>Pricing highlight border</li>
+                    <li>User profile bio</li>
+                    <li>Card grid spacing</li>
+                    <li>Form validation message</li>
+                    <li>Landing page sections</li>
+                </ul>
+            </section>
+            <section class="doc-section">
+                <h3>CSS Box Model – 50 Interview Questions & Answers</h3>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q1. CSS Box Model kya hai?</div>
+                    <div class="qa-answer">CSS Box Model batata hai ki ek HTML element ka total size kaise calculate
+                        hota hai.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q2. CSS Box Model ke parts kaun kaun se hote hain?</div>
+                    <div class="qa-answer">Content, Padding, Border aur Margin.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q3. Content area kya hota hai?</div>
+                    <div class="qa-answer">Element ke andar ka actual text, image ya data content area hota hai.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q4. Padding kya hoti hai?</div>
+                    <div class="qa-answer">Content aur border ke beech ka inner space padding hoti hai.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q5. Margin kya hoti hai?</div>
+                    <div class="qa-answer">Element ke bahar ka space jo do elements ke beech gap banata hai.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q6. Border ka role kya hai?</div>
+                    <div class="qa-answer">Border element ka visible frame hota hai jo padding ko surround karta hai.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q7. Width property kis area par apply hoti hai?</div>
+                    <div class="qa-answer">Default me width sirf content area par apply hoti hai.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q8. Height property kis cheez ko control karti hai?</div>
+                    <div class="qa-answer">Height content area ki vertical size control karti hai.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q9. box-sizing kya karta hai?</div>
+                    <div class="qa-answer">box-sizing decide karta hai ki width aur height me padding aur border include
+                        honge ya nahi.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q10. Default box-sizing value kya hoti hai?</div>
+                    <div class="qa-answer">Default value content-box hoti hai.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q11. content-box ka matlab kya hai?</div>
+                    <div class="qa-answer">Width aur height sirf content par apply hoti hai, padding aur border extra
+                        add hote hain.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q12. border-box ka kya fayda hai?</div>
+                    <div class="qa-answer">Border-box me width ke andar padding aur border include hote hain, layout
+                        predictable hota hai.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q13. Padding background color kyu leti hai?</div>
+                    <div class="qa-answer">Padding element ka hissa hoti hai isliye background color us par apply hota
+                        hai.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q14. Margin background color kyu nahi leti?</div>
+                    <div class="qa-answer">Margin element ka hissa nahi hoti, wo bahar ka space hota hai.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q15. Margin collapse kya hota hai?</div>
+                    <div class="qa-answer">Vertical margins kabhi-kabhi merge ho jaate hain, ise margin collapse kehte
+                        hain.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q16. Negative margin kya hoti hai?</div>
+                    <div class="qa-answer">Negative margin elements ko ek dusre ke upar overlap karne deti hai.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q17. padding shorthand kaise kaam karta hai?</div>
+                    <div class="qa-answer">Padding clockwise order me lagti hai: top, right, bottom, left.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q18. border shorthand ka format kya hai?</div>
+                    <div class="qa-answer">border: width style color;</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q19. margin: auto ka use kab hota hai?</div>
+                    <div class="qa-answer">Block element ko horizontally center karne ke liye.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q20. Inline elements par margin-top ka effect hota hai?</div>
+                    <div class="qa-answer">Nahi, inline elements par margin-top aur margin-bottom ka effect nahi hota.
+                    </div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q21. overflow property kya karti hai?</div>
+                    <div class="qa-answer">Overflow extra content ko hide ya scroll karne ka control deti hai.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q22. overflow:hidden ka use kab karte hain?</div>
+                    <div class="qa-answer">Jab extra content dikhana nahi ho.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q23. overflow:auto ka behaviour kya hota hai?</div>
+                    <div class="qa-answer">Zarurat hone par hi scrollbar dikhata hai.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q24. Fixed height use karna risky kyu hota hai?</div>
+                    <div class="qa-answer">Content zyada hone par overflow issues aa sakte hain.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q25. min-height ka use kab karte hain?</div>
+                    <div class="qa-answer">Minimum height ensure karne ke liye jab content dynamic ho.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q26. max-width responsive design me kyu useful hai?</div>
+                    <div class="qa-answer">Large screens par content ko zyada failne se rokta hai.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q27. box-shadow kya karta hai?</div>
+                    <div class="qa-answer">Element ke neeche shadow add karke depth create karta hai.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q28. Border aur outline me difference?</div>
+                    <div class="qa-answer">Border size affect karta hai, outline layout ko affect nahi karta.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q29. outline-offset ka use kya hai?</div>
+                    <div class="qa-answer">Outline aur element ke beech gap dene ke liye.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q30. aspect-ratio property kya karti hai?</div>
+                    <div class="qa-answer">Element ka width-height ratio maintain karti hai.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q31. object-fit ka use kab hota hai?</div>
+                    <div class="qa-answer">Images aur videos ko container ke andar properly fit karne ke liye.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q32. resize property kya karti hai?</div>
+                    <div class="qa-answer">User ko element resize karne ki permission deti hai.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q33. contain property ka role kya hai?</div>
+                    <div class="qa-answer">Layout aur paint ko isolate karke performance improve karti hai.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q34. Percentage padding kis par depend karti hai?</div>
+                    <div class="qa-answer">Parent element ki width par.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q35. Inline-block elements box model follow karte hain?</div>
+                    <div class="qa-answer">Haan, inline-block elements box model follow karte hain.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q36. Table cell spacing kaise control hoti hai?</div>
+                    <div class="qa-answer">Padding aur border properties se.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q37. Fixed width vs max-width me difference?</div>
+                    <div class="qa-answer">Fixed width constant rehti hai, max-width responsive hoti hai.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q38. Height:auto ka matlab kya hai?</div>
+                    <div class="qa-answer">Height content ke according automatically adjust hoti hai.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q39. Box model SEO ko directly affect karta hai?</div>
+                    <div class="qa-answer">Nahi, lekin UX improve karke indirectly SEO help karta hai.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q40. Global box-sizing best practice kya hai?</div>
+                    <div class="qa-answer">Sab elements par box-sizing: border-box lagana.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q41. Margin-top aur margin-bottom kab kaam nahi karte?</div>
+                    <div class="qa-answer">Inline elements par.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q42. Border-radius 50% kab use hota hai?</div>
+                    <div class="qa-answer">Circle ya rounded images banane ke liye.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q43. Overflow hidden ka nuksaan kya ho sakta hai?</div>
+                    <div class="qa-answer">Important content hide ho sakta hai.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q44. Box model debugging kaise karte hain?</div>
+                    <div class="qa-answer">Browser DevTools ke box model inspector se.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q45. CSS box model interview me kyu important hai?</div>
+                    <div class="qa-answer">Kyuki layout aur spacing ka base concept hai.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q46. Margin vs padding ka simple difference?</div>
+                    <div class="qa-answer">Padding andar ki space, margin bahar ki space.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q47. Fixed height ke badle kya use karein?</div>
+                    <div class="qa-answer">min-height ya auto height use karni chahiye.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q48. Box model ka use responsive design me kaise hota hai?</div>
+                    <div class="qa-answer">Spacing aur sizing control karke layouts flexible banata hai.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q49. Box model ek diagram me kaise explain karoge?</div>
+                    <div class="qa-answer">Content ke bahar padding, uske bahar border, sabse bahar margin.</div>
+                </div>
+
+                <div class="qa-split">
+                    <div class="qa-question">Q50. CSS Box Model ek line me define karo.</div>
+                    <div class="qa-answer">CSS Box Model element ke total visual size aur spacing ko define karta hai.
+                    </div>
+                </div>
+            </section>
+
+
+
+        </main>
+
+    </div>
+
+    <div id="footer"></div>
+
+    <script>
+        function load(id, file, callback) {
+            fetch(file)
+                .then(r => r.text())
+                .then(d => {
+                    document.getElementById(id).innerHTML = d;
+                    if (callback) callback();
+                });
+        }
+
+        function setActiveLink() {
+            const current = location.pathname.split("/").pop();
+            document.querySelectorAll(".sidebar a").forEach(a => {
+                if (a.getAttribute("href") === current) {
+                    a.classList.add("active");
+                }
+            });
+        }
+
+        load("header", "partials/header.html");
+        load("sidebar", "partials/sidebar.html", setActiveLink);
+        load("footer", "partials/footer.html");
+    </script>
+
+</body>
+
+</html>

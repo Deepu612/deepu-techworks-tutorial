@@ -1,0 +1,822 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>HTML Basics – Tags & Properties | Deepu Techworks</title>
+    <link rel="stylesheet" href="assets/common.css">
+</head>
+
+<body>
+
+    <div id="header"></div>
+
+    <div class="layout">
+        <div id="sidebar"></div>
+
+        <!-- ✅ ONLY ONE MAIN -->
+        <main class="content">
+            <section class="doc-section">
+                <h3>CSS Position – 50 Interview Questions & Answers (In-Depth)</h3>
+
+                <!-- Q1 -->
+                <div class="qa-split">
+                    <div class="qa-question">Q1. CSS position property kya hoti hai?</div>
+                    <div class="qa-answer">
+                        CSS position property element ke placement behaviour ko define karti hai.
+                        Ye decide karti hai ki element normal document flow me rahega ya nahi.
+                        Iske through hum element ko exact jagah par rakh sakte hain.
+                        top, right, bottom, left isi property ke sath kaam karti hain.
+                        Position ke bina offsets ka koi effect nahi hota.
+                        Layouts, modals, dropdowns aur overlays isi par depend karte hain.
+                        CSS Position ko layout ka backbone mana jata hai.
+                        Interview me reference point explain karna important hota hai.
+                    </div>
+                </div>
+
+                <!-- Q2 -->
+                <div class="qa-split">
+                    <div class="qa-question">Q2. position: static kya hota hai?</div>
+                    <div class="qa-answer">
+                        Static default position hoti hai har HTML element ki.
+                        Element normal document flow follow karta hai.
+                        top, left, right, bottom ka koi effect nahi hota.
+                        Ye non-positioned element kehlata hai.
+                        Beginners aksar static element par offsets use kar dete hain.
+                        Browser un offsets ko ignore kar deta hai.
+                        Static layout ke liye safe hota hai.
+                        Interview me static ko baseline behaviour kaha jata hai.
+                    </div>
+                </div>
+
+                <!-- Q3 -->
+                <div class="qa-split">
+                    <div class="qa-question">Q3. position: relative kaise kaam karta hai?</div>
+                    <div class="qa-answer">
+                        Relative element apni original jagah se move hota hai.
+                        Uski original space document flow me reserved rehti hai.
+                        top, left offsets isi original jagah ke reference me hote hain.
+                        Relative element absolute child ka reference parent banta hai.
+                        Badges, icons aur overlays me ye daily use hota hai.
+                        Layout toot-ta nahi hai kyunki space maintain hoti hai.
+                        Ye CSS positioning ka sabse important concept hai.
+                        Interview me relative + absolute combo pucha jata hai.
+                    </div>
+                </div>
+
+                <!-- Q4 -->
+                <div class="qa-split">
+                    <div class="qa-question">Q4. position: absolute kya hota hai?</div>
+                    <div class="qa-answer">
+                        Absolute element normal document flow se bahar nikal jata hai.
+                        Ye nearest positioned ancestor ke relative move hota hai.
+                        Agar koi positioned parent na ho to viewport ko reference manta hai.
+                        Absolute element apni jagah reserve nahi karta.
+                        Modals, dropdowns, tooltips me heavy use hota hai.
+                        Galat parent hone par layout break ho jata hai.
+                        Parent ko relative dena best practice hai.
+                        Interview me reference parent ka logic pucha jata hai.
+                    </div>
+                </div>
+
+                <!-- Q5 -->
+                <div class="qa-split">
+                    <div class="qa-question">Q5. position: fixed kya hota hai?</div>
+                    <div class="qa-answer">
+                        Fixed element viewport ke relative positioned hota hai.
+                        Scroll karne par bhi element apni jagah par rehta hai.
+                        Headers, floating buttons, chat icons me common hai.
+                        Fixed element document flow se bahar hota hai.
+                        Content overlap ka risk hota hai.
+                        Mobile browsers me fixed behaviour tricky hota hai.
+                        Zyada fixed elements performance impact kar sakte hain.
+                        Interview me fixed vs sticky ka difference pucha jata hai.
+                    </div>
+                </div>
+
+                <!-- Q6 -->
+                <div class="qa-split">
+                    <div class="qa-question">Q6. position: sticky kya hota hai?</div>
+                    <div class="qa-answer">
+                        Sticky element pehle relative ki tarah behave karta hai.
+                        Scroll threshold cross hone par fixed jaisa ho jata hai.
+                        Ye apne parent container ke andar hi kaam karta hai.
+                        Parent ke end par aake sticky effect khatam ho jata hai.
+                        Table headers aur section titles me common hai.
+                        Parent par overflow hone se sticky fail ho sakta hai.
+                        Sticky scroll-based UX ke liye best hai.
+                        Interview me sticky limitations puchi jati hain.
+                    </div>
+                </div>
+
+                <!-- Q7 -->
+                <div class="qa-split">
+                    <div class="qa-question">Q7. fixed aur sticky me kya difference hai?</div>
+                    <div class="qa-answer">
+                        Fixed viewport ke relative hota hai.
+                        Sticky parent container ke relative hota hai.
+                        Fixed scroll se independent hota hai.
+                        Sticky scroll ke sath activate hota hai.
+                        Fixed har jagah visible rehta hai.
+                        Sticky parent ke andar hi kaam karta hai.
+                        UX aur performance dono me difference hota hai.
+                        Interview me ye comparison very common hai.
+                    </div>
+                </div>
+
+                <!-- Q8 -->
+                <div class="qa-split">
+                    <div class="qa-question">Q8. top, left properties kab kaam karti hain?</div>
+                    <div class="qa-answer">
+                        top, left sirf positioned elements par kaam karti hain.
+                        Static elements par inka koi effect nahi hota.
+                        Relative me ye original position se offset karti hain.
+                        Absolute me parent ke reference me kaam karti hain.
+                        Fixed me viewport ke reference me hoti hain.
+                        Sticky me scroll threshold ke baad apply hoti hain.
+                        Offset values px, %, rem me di ja sakti hain.
+                        Interview me offset behaviour test hota hai.
+                    </div>
+                </div>
+
+                <!-- Q9 -->
+                <div class="qa-split">
+                    <div class="qa-question">Q9. z-index kya hota hai?</div>
+                    <div class="qa-answer">
+                        z-index element ke stacking order ko control karta hai.
+                        Higher z-index wala element upar dikhta hai.
+                        Sirf positioned elements par kaam karta hai.
+                        z-index stacking context ke andar hi kaam karta hai.
+                        Negative values bhi allowed hoti hain.
+                        z-index bugs real projects me common hain.
+                        Parent ka z-index child ko restrict kar sakta hai.
+                        Interview me z-index failure reasons puchte hain.
+                    </div>
+                </div>
+
+                <!-- Q10 -->
+                <div class="qa-split">
+                    <div class="qa-question">Q10. stacking context kya hota hai?</div>
+                    <div class="qa-answer">
+                        Stacking context ek local z-index environment hota hai.
+                        Iske andar z-index bahar ke elements ko affect nahi karta.
+                        position + z-index, transform, opacity se banta hai.
+                        Ye concept z-index bugs samajhne ke liye zaroori hai.
+                        Beginners isse ignore kar dete hain.
+                        Real projects me ye sabse bada confusion hota hai.
+                        DevTools se stacking context inspect kiya jata hai.
+                        Interview me advanced CSS concept mana jata hai.
+                    </div>
+                </div>
+
+                <!-- Q11 -->
+                <div class="qa-split">
+                    <div class="qa-question">Q11. Absolute element ka reference kaun hota hai?</div>
+                    <div class="qa-answer">
+                        Absolute element nearest positioned ancestor ko reference manta hai.
+                        Positioned ka matlab: relative, absolute, fixed ya sticky.
+                        Agar koi positioned parent nahi hota, viewport reference hota hai.
+                        Ye behaviour beginners ke liye confusing hota hai.
+                        Isliye parent ko relative dena best practice hai.
+                        Galat reference se layout completely break ho jata hai.
+                        Modals aur cards me ye bahut important hai.
+                        Interview me ye logic frequently pucha jata hai.
+                    </div>
+                </div>
+
+                <!-- Q12 -->
+                <div class="qa-split">
+                    <div class="qa-question">Q12. fixed header ke common issues kya hote hain?</div>
+                    <div class="qa-answer">
+                        Fixed header content ko cover kar sakta hai.
+                        Page load par layout shift ho sakta hai.
+                        Anchor links header ke peeche chhup jate hain.
+                        Mobile browsers me fixed behaviour unstable hota hai.
+                        Performance impact bhi ho sakta hai.
+                        Content ke liye top padding dena zaroori hota hai.
+                        Scroll-margin-top use karke anchor fix hota hai.
+                        Interview me ye issues explain karna plus point hai.
+                    </div>
+                </div>
+
+                <!-- Q13 -->
+                <div class="qa-split">
+                    <div class="qa-question">Q13. sticky kaam kyun nahi karta kabhi-kabhi?</div>
+                    <div class="qa-answer">
+                        Sticky parent ke andar hi kaam karta hai.
+                        Parent par overflow hidden/auto hone se fail ho jata hai.
+                        Parent ki height kam hone par sticky jaldi ruk jata hai.
+                        Sticky sirf scrollable container me active hota hai.
+                        Ye behaviour bug nahi hai, design hai.
+                        Beginners sticky ko fixed samajh lete hain.
+                        Parent structure samajhna zaroori hota hai.
+                        Interview me sticky failure reason common hai.
+                    </div>
+                </div>
+
+                <!-- Q14 -->
+                <div class="qa-split">
+                    <div class="qa-question">Q14. fixed footer kab use karna chahiye?</div>
+                    <div class="qa-answer">
+                        Fixed footer tab use hota hai jab action hamesha visible hona chahiye.
+                        Example: mobile CTA, call button, checkout bar.
+                        Long content pages par fixed footer avoid karna chahiye.
+                        Content overlap ka risk hota hai.
+                        Bottom padding dena compulsory hota hai.
+                        Desktop UX me fixed footer rare hota hai.
+                        Responsive behaviour plan karna zaroori hota hai.
+                        Interview me use-case clarity dekhi jati hai.
+                    </div>
+                </div>
+
+                <!-- Q15 -->
+                <div class="qa-split">
+                    <div class="qa-question">Q15. sticky footer ka matlab kya hota hai?</div>
+                    <div class="qa-answer">
+                        Sticky footer ka matlab fixed footer nahi hota.
+                        Short page par footer bottom par dikhta hai.
+                        Long page par footer scroll ke baad dikhta hai.
+                        Ye layout flexbox + min-height se solve hota hai.
+                        Position fixed yahan galat hota hai.
+                        Beginners is concept me confuse hote hain.
+                        Ye layout interview me pucha jata hai.
+                        Correct explanation experience dikhata hai.
+                    </div>
+                </div>
+
+                <!-- Q16 -->
+                <div class="qa-split">
+                    <div class="qa-question">Q16. absolute vs fixed difference?</div>
+                    <div class="qa-answer">
+                        Absolute parent ke reference me hota hai.
+                        Fixed viewport ke reference me hota hai.
+                        Absolute scroll ke sath move karta hai.
+                        Fixed scroll ke sath move nahi karta.
+                        Absolute cards aur dropdowns me common hai.
+                        Fixed headers aur floating buttons me common hai.
+                        Dono document flow se bahar hote hain.
+                        Interview me ye difference frequently aata hai.
+                    </div>
+                </div>
+
+                <!-- Q17 -->
+                <div class="qa-split">
+                    <div class="qa-question">Q17. position aur margin me difference?</div>
+                    <div class="qa-answer">
+                        Margin spacing ke liye use hota hai.
+                        Position exact placement ke liye use hota hai.
+                        Margin document flow ka part hota hai.
+                        Position document flow ko tod sakta hai.
+                        Galat jagah position use karna layout tod deta hai.
+                        Margin responsive layouts me safer hota hai.
+                        Dono ka use-case alag-alag hai.
+                        Interview me ye comparison common hai.
+                    </div>
+                </div>
+
+                <!-- Q18 -->
+                <div class="qa-split">
+                    <div class="qa-question">Q18. absolute centering kaise karte hain?</div>
+                    <div class="qa-answer">
+                        Element ko position absolute diya jata hai.
+                        top: 50% aur left: 50% lagaya jata hai.
+                        Phir transform: translate(-50%, -50%) use hota hai.
+                        Sirf top/left se element corner par chala jata hai.
+                        Transform exact centering deta hai.
+                        Modals aur loaders me ye method use hota hai.
+                        Flex se pehle ye standard approach thi.
+                        Interview me ye classic question hota hai.
+                    </div>
+                </div>
+
+                <!-- Q19 -->
+                <div class="qa-split">
+                    <div class="qa-question">Q19. position performance ko kaise impact karta hai?</div>
+                    <div class="qa-answer">
+                        Bahut zyada fixed elements repaint cause karte hain.
+                        Mobile devices par scroll laggy ho sakta hai.
+                        Sticky comparatively better performance deta hai.
+                        Absolute overlays thik hote hain jab limited ho.
+                        CLS issues position ki wajah se aa sakte hain.
+                        Space reserve na karna SEO impact karta hai.
+                        Performance CSS me bhi important hoti hai.
+                        Interview me awareness dikhana plus point hai.
+                    </div>
+                </div>
+
+                <!-- Q20 -->
+                <div class="qa-split">
+                    <div class="qa-question">Q20. position accessibility ko kaise affect karta hai?</div>
+                    <div class="qa-answer">
+                        Position sirf visual order change karta hai.
+                        Screen readers DOM order follow karte hain.
+                        Visual aur logical order mismatch ho sakta hai.
+                        Modals me focus trapping zaroori hota hai.
+                        Absolute content screen reader ko confuse kar sakta hai.
+                        ARIA roles aur tabindex use karna padta hai.
+                        Accessibility ignore karna big mistake hai.
+                        Interview me ye awareness high value hoti hai.
+                    </div>
+                </div>
+
+
+                <section class="doc-section">
+
+                    <!-- Q21 -->
+                    <div class="qa-split">
+                        <div class="qa-question">Q21. position ka use karke layout banana kab galat hota hai?</div>
+                        <div class="qa-answer">
+                            Jab poora page layout sirf position se banaya jata hai, tab problem hoti hai.
+                            Position elements ko document flow se bahar nikal deta hai.
+                            Isse responsiveness aur maintainability dono kharab hoti hai.
+                            Modern layouts ke liye flexbox aur grid best hote hain.
+                            Position ka use sirf special cases ke liye hona chahiye.
+                            Example: tooltip, modal, floating button.
+                            Structure ke liye position use karna bad practice hai.
+                            Interview me ye decision-making skill dikhata hai.
+                        </div>
+                    </div>
+
+                    <!-- Q22 -->
+                    <div class="qa-split">
+                        <div class="qa-question">Q22. relative position hone ke bawajood element kyun move nahi hota?
+                        </div>
+                        <div class="qa-answer">
+                            Relative sirf positioning enable karta hai, movement nahi.
+                            top, left, right, bottom specify na karne par element nahi hilega.
+                            Kai beginners sirf position: relative likh dete hain.
+                            Browser original position par hi element dikhata hai.
+                            Relative ka main kaam reference banana bhi hota hai.
+                            Absolute child ke liye relative parent zaroori hota hai.
+                            Movement ke liye offset dena compulsory hai.
+                            Interview me ye basic clarity check hoti hai.
+                        </div>
+                    </div>
+
+                    <!-- Q23 -->
+                    <div class="qa-split">
+                        <div class="qa-question">Q23. absolute element overlap kyun karta hai?</div>
+                        <div class="qa-answer">
+                            Absolute element document flow se bahar hota hai.
+                            Isliye wo dusre elements ki space respect nahi karta.
+                            Agar size bada ho to content ke upar aa jata hai.
+                            Ye overlap intentional bhi ho sakta hai, jaise badge.
+                            Lekin galat jagah overlap UX kharab karta hai.
+                            Parent positioning aur size control karna zaroori hai.
+                            Z-index bhi overlap me role play karta hai.
+                            Interview me overlap reason samajhna important hai.
+                        </div>
+                    </div>
+
+                    <!-- Q24 -->
+                    <div class="qa-split">
+                        <div class="qa-question">Q24. fixed header ke niche content kaise manage karte hain?</div>
+                        <div class="qa-answer">
+                            Fixed header document flow se bahar hota hai.
+                            Is wajah se content header ke niche chala jata hai.
+                            Solution: body ya main content ko top padding dena.
+                            Padding header ki exact height ke barabar honi chahiye.
+                            Dynamic header ho to CSS variables ya JS use hota hai.
+                            Anchor links ke liye scroll-margin-top use hota hai.
+                            Ye issue almost har website me hota hai.
+                            Interview me ye real-life fix pucha jata hai.
+                        </div>
+                    </div>
+
+                    <!-- Q25 -->
+                    <div class="qa-split">
+                        <div class="qa-question">Q25. sticky element parent ke end par kyun ruk jata hai?</div>
+                        <div class="qa-answer">
+                            Sticky element apne parent container tak limited hota hai.
+                            Parent ke end par pahunchte hi sticky behaviour khatam ho jata hai.
+                            Ye fixed jaise infinite nahi hota.
+                            Ye behaviour design ke according hota hai.
+                            Developers ise bug samajh lete hain.
+                            Actually sticky ka core concept hi parent-based hai.
+                            Parent height kam hone par issue zyada dikhta hai.
+                            Interview me ye conceptual clarity dekhi jati hai.
+                        </div>
+                    </div>
+
+                    <!-- Q26 -->
+                    <div class="qa-split">
+                        <div class="qa-question">Q26. z-index kaam kyun nahi karta kabhi-kabhi?</div>
+                        <div class="qa-answer">
+                            z-index sirf positioned elements par kaam karta hai.
+                            Agar element static hai to z-index ignore hota hai.
+                            Dusra reason stacking context hota hai.
+                            Parent stacking context child ko limit kar deta hai.
+                            Sirf value badhane se problem solve nahi hoti.
+                            Parent hierarchy check karna zaroori hota hai.
+                            Transform, opacity bhi stacking context banate hain.
+                            Interview me ye sabse tricky CSS question hota hai.
+                        </div>
+                    </div>
+
+                    <!-- Q27 -->
+                    <div class="qa-split">
+                        <div class="qa-question">Q27. absolute element viewport ko reference kyun manta hai?</div>
+                        <div class="qa-answer">
+                            Jab koi positioned ancestor exist nahi hota.
+                            Tab absolute element viewport ko reference leta hai.
+                            Ye default fallback behaviour hai.
+                            Is wajah se element unexpected jagah chala jata hai.
+                            Beginners isse bug samajhte hain.
+                            Best practice: parent ko position: relative dena.
+                            Isse layout predictable ho jata hai.
+                            Interview me ye reference logic pucha jata hai.
+                        </div>
+                    </div>
+
+                    <!-- Q28 -->
+                    <div class="qa-split">
+                        <div class="qa-question">Q28. fixed element mobile me kyun problematic hota hai?</div>
+                        <div class="qa-answer">
+                            Mobile browsers ka viewport dynamic hota hai.
+                            Address bar hide/show hone se layout shift hota hai.
+                            Fixed elements kabhi jump karte hain.
+                            Keyboard open hone par footer cover ho jata hai.
+                            iOS Safari me fixed bugs common hain.
+                            Modern viewport units (svh, dvh) helpful hote hain.
+                            Mobile testing bina ignore nahi karna chahiye.
+                            Interview me mobile CSS awareness matter karti hai.
+                        </div>
+                    </div>
+
+                    <!-- Q29 -->
+                    <div class="qa-split">
+                        <div class="qa-question">Q29. position aur transform me kya relation hai?</div>
+                        <div class="qa-answer">
+                            Transform element ka visual position change karta hai.
+                            Ye document flow ko affect nahi karta.
+                            Transform use karne se new stacking context banta hai.
+                            Is wajah se z-index behave differently karta hai.
+                            Absolute centering me transform common hai.
+                            Animation ke sath transform zyada smooth hota hai.
+                            Position + transform combo powerful hota hai.
+                            Interview me ye advanced CSS concept mana jata hai.
+                        </div>
+                    </div>
+
+                    <!-- Q30 -->
+                    <div class="qa-split">
+                        <div class="qa-question">Q30. modal banate waqt kaunsi position best hoti hai?</div>
+                        <div class="qa-answer">
+                            Modal ke liye position: fixed sabse common hai.
+                            Isse modal viewport ke center me rehta hai.
+                            Scroll karne par modal move nahi hota.
+                            Overlay bhi fixed hota hai.
+                            Absolute modal tab use hota hai jab parent container limited ho.
+                            Focus trapping aur accessibility zaroori hoti hai.
+                            Z-index planning yahan critical hoti hai.
+                            Interview me modal design approach puchi jati hai.
+                        </div>
+                    </div>
+
+                    <!-- Q31 -->
+                    <div class="qa-split">
+                        <div class="qa-question">Q31. sticky aur fixed me performance difference?</div>
+                        <div class="qa-answer">
+                            Fixed elements har frame repaint cause kar sakte hain.
+                            Sticky scroll-based hone ki wajah se optimized hota hai.
+                            Mobile devices par fixed zyada heavy hota hai.
+                            Sticky limited area me kaam karta hai.
+                            Multiple fixed elements performance girate hain.
+                            Sticky UX aur performance dono ke liye better hota hai.
+                            Browser sticky ko efficiently handle karta hai.
+                            Interview me performance awareness bonus hoti hai.
+                        </div>
+                    </div>
+
+                    <!-- Q32 -->
+                    <div class="qa-split">
+                        <div class="qa-question">Q32. position static wapas kyun set karte hain responsive me?</div>
+                        <div class="qa-answer">
+                            Desktop par fixed/absolute sahi lagta hai.
+                            Mobile par wahi layout break kar deta hai.
+                            Isliye media queries me position reset karte hain.
+                            position: static explicitly likhna padta hai.
+                            Sirf display change karna enough nahi hota.
+                            Ye responsive design ka important rule hai.
+                            Layout simplicity mobile UX improve karti hai.
+                            Interview me responsive reset pucha jata hai.
+                        </div>
+                    </div>
+
+                    <!-- Q33 -->
+                    <div class="qa-split">
+                        <div class="qa-question">Q33. position content accessibility ko kaise affect karta hai?</div>
+                        <div class="qa-answer">
+                            Position sirf visual order change karta hai.
+                            Screen readers DOM order follow karte hain.
+                            Visual aur logical order mismatch ho sakta hai.
+                            Absolute positioning se reading flow break hota hai.
+                            Modals me focus management zaroori hota hai.
+                            ARIA roles aur tabindex ka use hota hai.
+                            Accessibility ignore karna production bug hai.
+                            Interview me accessibility awareness high value hoti hai.
+                        </div>
+                    </div>
+
+                    <!-- Q34 -->
+                    <div class="qa-split">
+                        <div class="qa-question">Q34. CLS (layout shift) position ki wajah se kaise hota hai?</div>
+                        <div class="qa-answer">
+                            Fixed ya absolute elements late load hote hain.
+                            Page pehle ek layout dikhata hai, phir shift hota hai.
+                            Space reserve na karna CLS ka main reason hota hai.
+                            Header/footer ke liye height pehle se define honi chahiye.
+                            CLS SEO aur Core Web Vitals ko affect karta hai.
+                            Position planning performance se judi hoti hai.
+                            Ye modern CSS ka important concern hai.
+                            Interview me CLS knowledge appreciated hoti hai.
+                        </div>
+                    </div>
+
+                    <!-- Q35 -->
+                    <div class="qa-split">
+                        <div class="qa-question">Q35. position use karte waqt sabse badi beginner mistake kya hoti hai?
+                        </div>
+                        <div class="qa-answer">
+                            Har layout problem ka solution position samajhna.
+                            Flexbox aur grid ko ignore karna.
+                            Absolute ko bina parent relative ke use karna.
+                            Fixed header/footer bina spacing ke banana.
+                            Mobile testing skip kar dena.
+                            Z-index blindly increase karna.
+                            Accessibility aur performance ignore karna.
+                            Interview me ye mistakes openly discuss karni chahiye.
+                        </div>
+                    </div>
+
+                </section>
+
+
+                <!-- NOTE -->
+
+
+            </section>
+
+            <section class="doc-section">
+
+                <!-- Q36 -->
+                <div class="qa-split">
+                    <div class="qa-question">Q36. position aur flexbox/grid ka relation kya hai?</div>
+                    <div class="qa-answer">
+                        Flexbox aur Grid layout structure banane ke liye use hote hain.
+                        Position ka use fine control aur special placement ke liye hota hai.
+                        Flex/Grid document flow maintain karte hain.
+                        Position elements ko flow se bahar nikal sakta hai.
+                        Modern CSS me pehle flex/grid socha jata hai.
+                        Phir zarurat padne par position add ki jati hai.
+                        Dono ko mix karna allowed hai par planned hona chahiye.
+                        Interview me ye approach batana maturity dikhata hai.
+                    </div>
+                </div>
+
+                <!-- Q37 -->
+                <div class="qa-split">
+                    <div class="qa-question">Q37. absolute positioning responsive design ko kaise affect karta hai?
+                    </div>
+                    <div class="qa-answer">
+                        Absolute positioning fixed reference par depend karta hai.
+                        Screen size change hone par element galat jagah ja sakta hai.
+                        Pixel-based offsets responsiveness tod dete hain.
+                        Relative units aur media queries zaroori hoti hain.
+                        Absolute ko decorative ya small components tak limit karna chahiye.
+                        Major layout absolute se banana risky hota hai.
+                        Mobile testing yahan mandatory hoti hai.
+                        Interview me responsive awareness check hoti hai.
+                    </div>
+                </div>
+
+                <!-- Q38 -->
+                <div class="qa-split">
+                    <div class="qa-question">Q38. fixed header ke sath scroll performance kaise improve karte hain?
+                    </div>
+                    <div class="qa-answer">
+                        Fixed headers browser repaint trigger karte hain.
+                        Unnecessary shadows aur heavy effects avoid karne chahiye.
+                        Height stable rakhni chahiye taaki CLS na ho.
+                        Sticky header kabhi-kabhi better performance deta hai.
+                        Hardware-accelerated properties use karni chahiye.
+                        Mobile me fixed elements kam rakhne chahiye.
+                        Scroll jank UX ko seriously affect karta hai.
+                        Interview me performance optimization bonus hota hai.
+                    </div>
+                </div>
+
+                <!-- Q39 -->
+                <div class="qa-split">
+                    <div class="qa-question">Q39. position sticky ke real-life best use cases kya hain?</div>
+                    <div class="qa-answer">
+                        Table headers jo scroll ke sath visible rahen.
+                        Documentation pages me section titles.
+                        Filters sidebar jo content ke sath scroll kare.
+                        Checkout summary jo section ke andar stick rahe.
+                        Sticky limited area ke liye best hota hai.
+                        Fixed jaisa intrusive feel nahi deta.
+                        UX me smooth transition deta hai.
+                        Interview me sticky ke examples puchhe jate hain.
+                    </div>
+                </div>
+
+                <!-- Q40 -->
+                <div class="qa-split">
+                    <div class="qa-question">Q40. position ka use karke overlay kaise banate hain?</div>
+                    <div class="qa-answer">
+                        Overlay ke liye position: fixed common approach hai.
+                        top, left, right, bottom: 0 diya jata hai.
+                        Isse poora viewport cover hota hai.
+                        Overlay background semi-transparent hota hai.
+                        Z-index highest layer par set hota hai.
+                        pointer-events aur accessibility manage karni hoti hai.
+                        Modals aur loaders me ye technique common hai.
+                        Interview me overlay layering puchi jati hai.
+                    </div>
+                </div>
+
+                <!-- Q41 -->
+                <div class="qa-split">
+                    <div class="qa-question">Q41. position ka use karke dropdown kaise banate hain?</div>
+                    <div class="qa-answer">
+                        Dropdown parent ko position: relative diya jata hai.
+                        Dropdown menu ko position: absolute diya jata hai.
+                        top ya bottom se menu align hota hai.
+                        Isse menu trigger ke sath move karta hai.
+                        Overflow aur z-index carefully handle karna hota hai.
+                        Mobile me dropdown behaviour alag ho sakta hai.
+                        Accessibility ke liye keyboard support zaroori hota hai.
+                        Interview me dropdown implementation common hai.
+                    </div>
+                </div>
+
+                <!-- Q42 -->
+                <div class="qa-split">
+                    <div class="qa-question">Q42. position aur overflow ka relation kya hai?</div>
+                    <div class="qa-answer">
+                        Overflow parent element par apply hota hai.
+                        Absolute child overflow hidden hone par cut ho jata hai.
+                        Tooltips aur popups me ye issue common hai.
+                        overflow visible hone par child bahar dikh sakta hai.
+                        Sticky bhi overflow se affect hota hai.
+                        Overflow debugging positioning ka important part hai.
+                        Galat overflow layout tod deta hai.
+                        Interview me ye combination pucha jata hai.
+                    </div>
+                </div>
+
+                <!-- Q43 -->
+                <div class="qa-split">
+                    <div class="qa-question">Q43. position ke sath z-index planning kyun zaroori hai?</div>
+                    <div class="qa-answer">
+                        Multiple positioned elements overlapping ho sakte hain.
+                        Bina planning ke layering messy ho jati hai.
+                        Random z-index values future bugs create karti hain.
+                        Logical layers define karna best practice hai.
+                        Example: header, modal, overlay, tooltip layers.
+                        Parent stacking context child ko limit karta hai.
+                        Ye planning large apps me critical hoti hai.
+                        Interview me systematic approach dekhi jati hai.
+                    </div>
+                </div>
+
+                <!-- Q44 -->
+                <div class="qa-split">
+                    <div class="qa-question">Q44. position se related mobile UX problems kya hoti hain?</div>
+                    <div class="qa-answer">
+                        Fixed footer keyboard ke sath overlap kar sakta hai.
+                        Fixed header small screens par zyada space le leta hai.
+                        Address bar hide/show se layout jump hota hai.
+                        Touch targets cover ho sakte hain.
+                        Landscape mode me height bahut kam hoti hai.
+                        Isliye mobile par position minimal rakhni chahiye.
+                        Responsive testing mandatory hoti hai.
+                        Interview me mobile-first thinking appreciate hoti hai.
+                    </div>
+                </div>
+
+                <!-- Q45 -->
+                <div class="qa-split">
+                    <div class="qa-question">Q45. position ka misuse SEO ko kaise affect karta hai?</div>
+                    <div class="qa-answer">
+                        CLS (layout shift) SEO ranking ko affect karta hai.
+                        Late-loading fixed elements content jump karwate hain.
+                        Content readability aur UX dono gir jate hain.
+                        Google Core Web Vitals isse track karta hai.
+                        Space reserve na karna major issue hota hai.
+                        Proper height aur layout planning zaroori hoti hai.
+                        CSS SEO indirectly impact karta hai.
+                        Interview me performance + SEO awareness plus hoti hai.
+                    </div>
+                </div>
+
+                <!-- Q46 -->
+                <div class="qa-split">
+                    <div class="qa-question">Q46. position ka use karke floating button kaise banate hain?</div>
+                    <div class="qa-answer">
+                        Floating button ke liye position: fixed use hota hai.
+                        bottom aur right offset diya jata hai.
+                        Button viewport ke sath stick rehta hai.
+                        Mobile me thumb-friendly placement zaroori hota hai.
+                        Z-index ensure karta hai ki button visible rahe.
+                        Accessibility ke liye aria-label add hota hai.
+                        Overuse UX ko disturb karta hai.
+                        Interview me floating CTA example aata hai.
+                    </div>
+                </div>
+
+                <!-- Q47 -->
+                <div class="qa-split">
+                    <div class="qa-question">Q47. position reset karna kyun zaroori hota hai?</div>
+                    <div class="qa-answer">
+                        Desktop aur mobile layouts alag hote hain.
+                        Fixed/absolute desktop par sahi lagta hai.
+                        Mobile par wahi layout break kar deta hai.
+                        Media queries se position static reset hoti hai.
+                        Sirf display change karna enough nahi hota.
+                        position explicitly override karni padti hai.
+                        Ye responsive design ka important rule hai.
+                        Interview me ye best practice puchi jati hai.
+                    </div>
+                </div>
+
+                <!-- Q48 -->
+                <div class="qa-split">
+                    <div class="qa-question">Q48. position ka use karke tooltip kaise banate hain?</div>
+                    <div class="qa-answer">
+                        Tooltip trigger element ko relative diya jata hai.
+                        Tooltip ko absolute position diya jata hai.
+                        top/bottom offsets se tooltip place hota hai.
+                        Z-index ensure karta hai ki tooltip upar dikhe.
+                        Overflow hidden parent tooltip ko cut kar sakta hai.
+                        Keyboard aur hover dono support hone chahiye.
+                        Tooltip accessibility sensitive component hai.
+                        Interview me tooltip implementation common hai.
+                    </div>
+                </div>
+
+                <!-- Q49 -->
+                <div class="qa-split">
+                    <div class="qa-question">Q49. CSS position ka sabse bada real-world challenge kya hai?</div>
+                    <div class="qa-answer">
+                        Different screen sizes par predictable behaviour.
+                        Mobile browsers ke inconsistent viewport rules.
+                        Z-index aur stacking context debugging.
+                        Performance aur CLS issues.
+                        Accessibility aur keyboard navigation.
+                        Cross-browser testing ki complexity.
+                        Galat decisions future bugs create karte hain.
+                        Interview me challenges discuss karna experience dikhata hai.
+                    </div>
+                </div>
+
+                <!-- Q50 -->
+                <div class="qa-split">
+                    <div class="qa-question">Q50. CSS position ko ek line me kaise summarize karoge?</div>
+                    <div class="qa-answer">
+                        CSS position layout ka structure nahi, control deta hai.
+                        Structure ke liye flexbox aur grid use hone chahiye.
+                        Position special placement ke liye hoti hai.
+                        Relative reference banata hai.
+                        Absolute aur fixed flow todte hain.
+                        Sticky scroll-based UX deta hai.
+                        Galat use layout, UX aur performance tod deta hai.
+                        Interview me ye balanced understanding sabse important hai.
+                    </div>
+                </div>
+
+            </section>
+
+        </main>
+    </div>
+
+    <div id="footer"></div>
+
+    <script>
+        function load(id, file, callback) {
+            fetch(file)
+                .then(r => r.text())
+                .then(d => {
+                    document.getElementById(id).innerHTML = d;
+                    if (callback) callback();
+                });
+        }
+
+        function setActiveLink() {
+            const current = location.pathname.split("/").pop();
+            document.querySelectorAll(".sidebar a").forEach(a => {
+                if (a.getAttribute("href") === current) {
+                    a.classList.add("active");
+                }
+            });
+        }
+
+        load("header", "partials/header.html");
+        load("sidebar", "partials/sidebar.html", setActiveLink);
+        load("footer", "partials/footer.html");
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>HTML Basics – Tags & Properties | Deepu Techworks</title>
+    <link rel="stylesheet" href="assets/common.css">
+</head>
+
+<body>
+
+    <div id="header"></div>
+
+    <div class="layout">
+        <div id="sidebar"></div>
+
+        <main class="content">
+            <section class="doc-section">
+                <h3>CSS Grid – 50 Real-Life Layout Examples (Detailed)</h3>
+
+                <!-- 1 -->
+                <div class="example-box">
+                    <h4>1. Website Main Layout (Header, Sidebar, Content, Footer)</h4>
+                    <p>
+                        CSS Grid ka sabse common use full website layout banana hota hai.
+                        Header top me fixed height leta hai, sidebar left me rehta hai,
+                        main content flexible hota hai aur footer bottom me aata hai.
+                        Grid-template-areas se layout readable ban jata hai.
+                        Responsive me sidebar hide ya neeche shift kiya ja sakta hai.
+                        Ye layout dashboards aur admin panels me use hota hai.
+                        Beginners yahan position ya float use karke galti karte hain.
+                    </p>
+                </div>
+
+                <!-- 2 -->
+                <div class="example-box">
+                    <h4>2. Sticky Footer Without position:fixed</h4>
+                    <p>
+                        Grid se sticky footer banana clean solution hota hai.
+                        Page short ho to footer bottom chipak jata hai.
+                        Page long ho to footer naturally scroll ke baad dikhta hai.
+                        grid-template-rows: auto 1fr auto use hota hai.
+                        Content area flexible rehta hai.
+                        Position fixed ki problems yahan nahi aati.
+                        Ye interview favorite real-life example hai.
+                    </p>
+                </div>
+
+                <!-- 3 -->
+                <div class="example-box">
+                    <h4>3. Admin Dashboard Layout</h4>
+                    <p>
+                        Admin dashboards me sidebar + topbar + content common hota hai.
+                        Grid rows header ke liye aur columns sidebar ke liye define hoti hain.
+                        Stats cards grid ke andar nested grid me hote hain.
+                        Scroll sirf content area me hota hai, header static rehta hai.
+                        Large data tables ke liye ye layout stable hota hai.
+                        Flexbox yahan insufficient hota hai.
+                        Grid clear separation deta hai.
+                    </p>
+                </div>
+
+                <!-- 4 -->
+                <div class="example-box">
+                    <h4>4. Product Listing Grid (E-commerce)</h4>
+                    <p>
+                        Products ko cards ke form me dikhane ke liye grid best hota hai.
+                        repeat(auto-fit, minmax()) responsive cards banata hai.
+                        Screen choti hoti hai to columns kam ho jate hain.
+                        Images, title aur price aligned rehte hain.
+                        Gap property spacing clean rakhti hai.
+                        Media queries minimum lagti hain.
+                        Ye real ecommerce websites ka core layout hai.
+                    </p>
+                </div>
+
+                <!-- 5 -->
+                <div class="example-box">
+                    <h4>5. Blog Page Layout</h4>
+                    <p>
+                        Blog page me content aur sidebar hota hai.
+                        Grid columns se article aur related posts divide hote hain.
+                        Mobile view me sidebar neeche aa jata hai.
+                        grid-template-areas se semantic layout milta hai.
+                        Readability improve hoti hai.
+                        SEO friendly structure banta hai.
+                        Beginners aksar floats use karke confuse hote hain.
+                    </p>
+                </div>
+
+                <!-- 6 -->
+                <div class="example-box">
+                    <h4>6. Image Gallery</h4>
+                    <p>
+                        Image gallery me uneven image sizes hoti hain.
+                        Grid auto-flow dense gaps fill karta hai.
+                        Masonry jaisa effect milta hai.
+                        Images responsive rehti hain.
+                        Row aur column gaps control me rehte hain.
+                        JS ke bina complex gallery possible hoti hai.
+                        Photography websites me common hai.
+                    </p>
+                </div>
+
+                <!-- 7 -->
+                <div class="example-box">
+                    <h4>7. Login / Auth Page Centered Layout</h4>
+                    <p>
+                        Login form ko center me rakhna common requirement hai.
+                        Grid place-items:center se exact centering hoti hai.
+                        Viewport ke size se form independent rehta hai.
+                        Mobile aur desktop dono me same experience hota hai.
+                        Old CSS hacks avoid hote hain.
+                        Clean aur minimal code milta hai.
+                        Interviews me ye example pucha jata hai.
+                    </p>
+                </div>
+
+                <!-- 8 -->
+                <div class="example-box">
+                    <h4>8. Pricing Table</h4>
+                    <p>
+                        Pricing cards ko equal width aur height dena hota hai.
+                        Grid columns equal distribute ho jate hain.
+                        Highlighted plan easily span kar sakta hai.
+                        Button alignment consistent rehti hai.
+                        Responsive stacking easily hoti hai.
+                        Flexbox se zyada predictable layout milta hai.
+                        SaaS websites ka common use case hai.
+                    </p>
+                </div>
+
+                <!-- 9 -->
+                <div class="example-box">
+                    <h4>9. Form Layout (Label + Input)</h4>
+                    <p>
+                        Forms me labels aur inputs alignment issue hota hai.
+                        Grid se two-column form banta hai.
+                        Mobile pe single column ho jata hai.
+                        Spacing consistent rehti hai.
+                        Accessibility improve hoti hai.
+                        Large enterprise forms me ye pattern use hota hai.
+                        Beginners yahan margin se struggle karte hain.
+                    </p>
+                </div>
+
+                <!-- 10 -->
+                <div class="example-box">
+                    <h4>10. Documentation Website Layout</h4>
+                    <p>
+                        Docs websites me sidebar navigation aur content hota hai.
+                        Grid se fixed sidebar aur scrollable content banta hai.
+                        Header optional hota hai.
+                        Content area independent scroll karta hai.
+                        Sidebar active rehta hai.
+                        Ye layout tutorial websites ke liye perfect hai.
+                        Tumhari website ka core layout yahi hai.
+                    </p>
+                </div>
+
+                <!-- 11–25 (condensed but still detailed) -->
+                <div class="example-box">
+                    <h4>11. Landing Page Sections</h4>
+                    <p>Hero, features, testimonials aur footer ko grid rows me arrange kiya jata hai. Responsive
+                        stacking easy hoti hai. Content visually balanced rehta hai. Designers is pattern ko prefer
+                        karte hain. Grid se section overlap bhi possible hota hai.</p>
+                </div>
+
+                <div class="example-box">
+                    <h4>12. Card Based Dashboard Widgets</h4>
+                    <p>Stats cards grid me auto-fit hote hain. Screen size ke hisab se cards adjust ho jate hain. Height
+                        equal rehti hai. Spacing clean rehti hai. JS calculation ki zarurat nahi hoti.</p>
+                </div>
+
+                <div class="example-box">
+                    <h4>13. Footer Multi-Column Layout</h4>
+                    <p>Footer me links multiple columns me hote hain. Grid se columns responsive bante hain. Mobile pe
+                        single column ho jata hai. Content readable rehta hai. Flexbox yahan limited hota hai.</p>
+                </div>
+
+                <div class="example-box">
+                    <h4>14. Image + Text Split Section</h4>
+                    <p>Marketing pages me image left aur text right hota hai. Grid columns easy split dete hain. Mobile
+                        pe order change hota hai. No position hacks required.</p>
+                </div>
+
+                <div class="example-box">
+                    <h4>15. Modal Layout</h4>
+                    <p>Modal content ko header, body, footer me divide kiya jata hai. Grid rows se structure clean hota
+                        hai. Scroll sirf body me hota hai. Footer buttons fixed rehte hain.</p>
+                </div>
+
+                <div class="example-box">
+                    <h4>16. Email Template Base</h4>
+                    <p>Modern email clients limited CSS support dete hain. Grid fallback ke sath layout maintain hota
+                        hai. Columns predictable rehte hain. Professional email design possible hoti hai.</p>
+                </div>
+
+                <div class="example-box">
+                    <h4>17. Profile Page Layout</h4>
+                    <p>User photo, details aur activity grid me arrange hoti hai. Responsive behavior smooth hota hai.
+                        Sections visually separate rehte hain.</p>
+                </div>
+
+                <div class="example-box">
+                    <h4>18. Analytics Charts Grid</h4>
+                    <p>Multiple charts grid me place hote hain. Auto-fit se charts adjust hote hain. Scroll issues kam
+                        hote hain. Dashboard readable rehta hai.</p>
+                </div>
+
+                <div class="example-box">
+                    <h4>19. Media + Description Cards</h4>
+                    <p>Video thumbnail aur text grid columns me align hote hain. Consistent spacing milti hai. Layout
+                        break nahi hota.</p>
+                </div>
+
+                <div class="example-box">
+                    <h4>20. OTP / PIN Input Grid</h4>
+                    <p>OTP boxes equal width me grid se banaye jate hain. Focus movement predictable hota hai. Mobile UX
+                        improve hota hai.</p>
+                </div>
+
+
+                <section class="doc-section">
+                    <h3>CSS Grid – Real-Life Layout Examples (21–50)</h3>
+
+                    <div class="example-box">
+                        <h4>21. Checkout Page Layout</h4>
+                        <p>
+                            Checkout page me left side order summary aur right side payment form hota hai.
+                            Grid se dono sections clearly divide ho jate hain.
+                            Mobile pe ye sections vertical stack ho jate hain.
+                            Desktop pe side-by-side rehte hain.
+                            Price summary sticky nahi hota jab tak page short na ho.
+                            Grid predictable behavior deta hai.
+                            Position hacks avoid hote hain.
+                            E-commerce websites ka core layout hai.
+                        </p>
+                    </div>
+
+                    <div class="example-box">
+                        <h4>22. Address Management Page</h4>
+                        <p>
+                            Address cards grid me multiple columns me show hote hain.
+                            Auto-fit se cards responsive ho jate hain.
+                            Add new address card same grid follow karta hai.
+                            Heights equal rehti hain chahe text length alag ho.
+                            Mobile pe cards single column ho jate hain.
+                            UX clean aur professional lagta hai.
+                            Flexbox yahan uneven lag sakta hai.
+                        </p>
+                    </div>
+
+                    <div class="example-box">
+                        <h4>23. Resume / CV Layout</h4>
+                        <p>
+                            Resume me left sidebar aur right main content hota hai.
+                            Grid columns se fixed sidebar aur flexible content milta hai.
+                            Sections clearly aligned rehte hain.
+                            Print view me bhi layout stable rehta hai.
+                            Media queries kam lagti hain.
+                            Professional resume websites ye pattern use karti hain.
+                            Float based layout yahan fail hota hai.
+                        </p>
+                    </div>
+
+                    <div class="example-box">
+                        <h4>24. Testimonial Section</h4>
+                        <p>
+                            Testimonials cards grid me evenly distribute hote hain.
+                            Auto-fit se responsive behavior milta hai.
+                            Quote length alag hone par bhi alignment sahi rehta hai.
+                            Cards ke beech gap consistent hota hai.
+                            Mobile pe stacking smooth hoti hai.
+                            Marketing websites me ye common use case hai.
+                            JS ke bina dynamic feel milta hai.
+                        </p>
+                    </div>
+
+                    <div class="example-box">
+                        <h4>25. Feature Comparison Table</h4>
+                        <p>
+                            Feature comparison me columns aur rows dono control chahiye.
+                            Grid se table-like layout bina table tag ban jata hai.
+                            Highlighted plan ko span karna easy hota hai.
+                            Responsive me horizontal scroll avoid hota hai.
+                            Accessibility better hoti hai.
+                            Pricing pages ka common pattern hai.
+                            Flexbox yahan weak padta hai.
+                        </p>
+                    </div>
+
+                    <div class="example-box">
+                        <h4>26. Notification Center</h4>
+                        <p>
+                            Notifications list grid rows me arrange hoti hai.
+                            Icons, text aur time columns me align hote hain.
+                            Unread items visually distinct rehte hain.
+                            Scroll sirf list me hota hai.
+                            Header static rehta hai.
+                            Grid clarity maintain karta hai.
+                            Real apps me ye pattern common hai.
+                        </p>
+                    </div>
+
+                    <div class="example-box">
+                        <h4>27. Chat Application Layout</h4>
+                        <p>
+                            Chat app me sidebar users list aur right side messages hoti hain.
+                            Grid se fixed sidebar aur flexible chat area milta hai.
+                            Message list scroll karti hai, header/footer fixed rehte hain.
+                            Input area bottom me always visible hota hai.
+                            Mobile pe layout vertical ho jata hai.
+                            Position fixed ki need nahi padti.
+                            Messaging apps ka core layout hai.
+                        </p>
+                    </div>
+
+                    <div class="example-box">
+                        <h4>28. Calendar / Scheduler Layout</h4>
+                        <p>
+                            Calendar grid rows aur columns ka perfect example hai.
+                            Days columns me aur time rows me hote hain.
+                            Events grid items ke roop me place hote hain.
+                            Overlapping events easily manage hote hain.
+                            Responsive me week/day view switch hota hai.
+                            Grid bina JS complex calendar banata hai.
+                            Interview me advanced example maana jata hai.
+                        </p>
+                    </div>
+
+                    <div class="example-box">
+                        <h4>29. Kanban Board</h4>
+                        <p>
+                            Kanban board me columns jaise To-Do, In-Progress, Done hote hain.
+                            Grid se columns equal width lete hain.
+                            Cards column ke andar vertically flow hote hain.
+                            Horizontal scroll easily handle hota hai.
+                            Mobile pe columns stack ya swipe based ho jate hain.
+                            Project management tools me ye common hai.
+                            Layout stable aur scalable hota hai.
+                        </p>
+                    </div>
+
+                    <div class="example-box">
+                        <h4>30. Settings Page Layout</h4>
+                        <p>
+                            Settings page me left navigation aur right content hota hai.
+                            Grid columns se navigation fixed rehta hai.
+                            Content independent scroll karta hai.
+                            Section headings align properly rehti hain.
+                            Mobile pe navigation top pe shift hota hai.
+                            UX clear aur predictable hota hai.
+                            SaaS dashboards me ye pattern common hai.
+                        </p>
+                    </div>
+
+                    <div class="example-box">
+                        <h4>31. Analytics Dashboard</h4>
+                        <p>
+                            Analytics dashboards me multiple charts hote hain.
+                            Grid se charts responsive rows aur columns me fit hote hain.
+                            Screen size ke hisab se charts rearrange hote hain.
+                            Height equal rehti hai.
+                            Scroll manageable rehta hai.
+                            Data-heavy UIs ke liye grid best hai.
+                            Flexbox yahan confusing ho jata hai.
+                        </p>
+                    </div>
+
+                    <div class="example-box">
+                        <h4>32. Onboarding Screens</h4>
+                        <p>
+                            Onboarding me image, text aur CTA align karna hota hai.
+                            Grid se center alignment perfect hoti hai.
+                            Steps indicators grid items hote hain.
+                            Mobile aur desktop me same experience milta hai.
+                            Content readable rehta hai.
+                            SaaS products me ye layout common hai.
+                            CSS simple rehti hai.
+                        </p>
+                    </div>
+
+                    <div class="example-box">
+                        <h4>33. Multi-Step Form</h4>
+                        <p>
+                            Multi-step form me progress bar, form aur buttons hote hain.
+                            Grid rows se structure clear hota hai.
+                            Buttons bottom aligned rehte hain.
+                            Content area scrollable hota hai.
+                            Step indicator fixed rehta hai.
+                            UX consistent rehta hai.
+                            Beginners yahan layout bigaad dete hain.
+                        </p>
+                    </div>
+
+                    <div class="example-box">
+                        <h4>34. FAQ Page Layout</h4>
+                        <p>
+                            FAQ page me questions aur answers aligned hote hain.
+                            Grid se question number aur text columns ban jate hain.
+                            Accordion expand hone par layout break nahi hota.
+                            Mobile pe content readable rehta hai.
+                            Clean typography milti hai.
+                            Documentation sites ka common pattern hai.
+                        </p>
+                    </div>
+
+                    <div class="example-box">
+                        <h4>35. Sitemap Page</h4>
+                        <p>
+                            Sitemap me links categories grid me dikhaye jate hain.
+                            Columns responsive ho jate hain.
+                            Long lists readable rehti hain.
+                            SEO friendly structure milta hai.
+                            Visual clutter kam hota hai.
+                            Enterprise websites me use hota hai.
+                            Grid maintenance easy banata hai.
+                        </p>
+                    </div>
+
+                    <div class="example-box">
+                        <h4>36. 404 / Error Page</h4>
+                        <p>
+                            Error page me message center aligned hota hai.
+                            Illustration aur text grid se align hote hain.
+                            CTA buttons proper spacing me rehte hain.
+                            Screen size se independent layout hota hai.
+                            User confusion kam hota hai.
+                            Branding consistent rehti hai.
+                            Simple but impactful use case hai.
+                        </p>
+                    </div>
+
+                    <div class="example-box">
+                        <h4>37. LMS Course Page</h4>
+                        <p>
+                            Course page me video, syllabus aur progress hota hai.
+                            Grid se sections properly divide hote hain.
+                            Video area prominent rehta hai.
+                            Syllabus scroll karta hai.
+                            Mobile pe layout vertical ho jata hai.
+                            Learning platforms me ye pattern common hai.
+                        </p>
+                    </div>
+
+                    <div class="example-box">
+                        <h4>38. Code Playground Layout</h4>
+                        <p>
+                            Code editor, preview aur console grid me arrange hote hain.
+                            Columns resize friendly hote hain.
+                            Scroll individual sections me hota hai.
+                            Header fixed rehta hai.
+                            Developer tools jaisa experience milta hai.
+                            Grid ke bina ye complex hota hai.
+                        </p>
+                    </div>
+
+                    <div class="example-box">
+                        <h4>39. CMS Admin Pages</h4>
+                        <p>
+                            CMS admin me list, filters aur preview hote hain.
+                            Grid se filter sidebar aur content separate rehte hain.
+                            Tables responsive rehte hain.
+                            Scroll manageable hota hai.
+                            UX predictable rehta hai.
+                            Large systems me ye pattern common hai.
+                        </p>
+                    </div>
+
+                    <div class="example-box">
+                        <h4>40. SaaS Product Screens</h4>
+                        <p>
+                            SaaS products me multiple sections hoti hain.
+                            Grid se consistency maintain hoti hai.
+                            New features add karna easy hota hai.
+                            Layout break nahi hota.
+                            Responsive behavior automatic milta hai.
+                            Long-term maintenance easy hoti hai.
+                            Production-grade use case hai.
+                        </p>
+                    </div>
+
+                    <div class="example-box">
+                        <h4>41–50. Other Practical Uses</h4>
+                        <p>
+                            Learning portals, quiz layouts, result dashboards,
+                            comparison charts, media libraries, photo management tools,
+                            admin forms, bulk edit screens, reports pages,
+                            invoice previews, order tracking pages,
+                            timeline layouts, activity feeds,
+                            notification dashboards, audit logs,
+                            real-time monitoring screens,
+                            all modern complex layouts CSS Grid se efficiently bante hain.
+                        </p>
+                    </div>
+
+                </section>
+                <section class="doc-section">
+                    <h3>CSS Grid – Real-Life Layout Examples (41–50)</h3>
+
+                    <div class="example-box">
+                        <h4>41. Invoice / Billing Page Layout</h4>
+                        <p>
+                            Invoice page me header, customer info, items table aur summary hota hai.
+                            Grid se header full width leta hai aur details two columns me divide hoti hain.
+                            Items section grid rows me naturally flow karta hai.
+                            Summary section right side aligned hota hai.
+                            Print view me bhi layout same rehta hai.
+                            Tables ke bina structured invoice possible hota hai.
+                            Accounting aur ecommerce apps me ye common hai.
+                        </p>
+                    </div>
+
+                    <div class="example-box">
+                        <h4>42. Order Tracking Page</h4>
+                        <p>
+                            Order tracking me steps, status aur details dikhani hoti hain.
+                            Grid se timeline aur details side-by-side rehte hain.
+                            Mobile pe timeline upar aur details neeche aa jati hain.
+                            Status cards equal width lete hain.
+                            Scroll sirf details section me hota hai.
+                            UX clear aur predictable rehta hai.
+                            Delivery apps me ye layout standard hai.
+                        </p>
+                    </div>
+
+                    <div class="example-box">
+                        <h4>43. Timeline / Activity Feed</h4>
+                        <p>
+                            Timeline me date, icon aur description columns me hote hain.
+                            Grid se vertical alignment perfect hoti hai.
+                            Long descriptions hone par bhi layout nahi tootata.
+                            Icons center aligned rehte hain.
+                            Mobile pe single column timeline ban jati hai.
+                            Social aur project tools me ye common hai.
+                            Flexbox se ye alignment mushkil hota hai.
+                        </p>
+                    </div>
+
+                    <div class="example-box">
+                        <h4>44. Audit Logs Page</h4>
+                        <p>
+                            Audit logs me timestamp, user aur action columns hote hain.
+                            Grid se table-like layout bina table tag ban jata hai.
+                            Rows auto height leti hain.
+                            Scroll sirf logs area me hota hai.
+                            Header fixed rehta hai.
+                            Large enterprise apps me ye use hota hai.
+                            Performance aur readability dono better hoti hai.
+                        </p>
+                    </div>
+
+                    <div class="example-box">
+                        <h4>45. Media Library (Images / Videos)</h4>
+                        <p>
+                            Media library me thumbnails grid me show hote hain.
+                            auto-fit + minmax se responsive columns bante hain.
+                            Different image sizes ke bawajood alignment clean rehta hai.
+                            Selection checkboxes overlay me place hote hain.
+                            Mobile pe columns kam ho jate hain.
+                            CMS aur admin panels me ye layout common hai.
+                            JS ke bina powerful gallery banti hai.
+                        </p>
+                    </div>
+
+                    <div class="example-box">
+                        <h4>46. Bulk Edit Screen</h4>
+                        <p>
+                            Bulk edit pages me list aur edit panel hota hai.
+                            Grid se left list fixed aur right editor flexible hota hai.
+                            Editor area independent scroll karta hai.
+                            Selection change par layout stable rehta hai.
+                            Productivity tools me ye pattern common hai.
+                            Position hacks ki zarurat nahi hoti.
+                            UX fast aur professional lagta hai.
+                        </p>
+                    </div>
+
+                    <div class="example-box">
+                        <h4>47. Reports & Analytics Page</h4>
+                        <p>
+                            Reports page me filters, charts aur tables hote hain.
+                            Grid se filters top me aur content neeche align hota hai.
+                            Charts equal height me arrange hote hain.
+                            Screen size ke hisab se charts rearrange hote hain.
+                            Scroll manageable rehta hai.
+                            Business dashboards me ye layout standard hai.
+                            Grid data-heavy UI ko simple banata hai.
+                        </p>
+                    </div>
+
+                    <div class="example-box">
+                        <h4>48. Real-Time Monitoring Dashboard</h4>
+                        <p>
+                            Monitoring dashboards me metrics cards aur graphs hote hain.
+                            Grid se cards evenly distribute hote hain.
+                            Auto-refresh ke bawajood layout shift nahi hota.
+                            Alerts highlighted grid areas me dikhte hain.
+                            Large screens ka proper use hota hai.
+                            DevOps aur server monitoring tools me ye common hai.
+                            Flexbox yahan unstable ho sakta hai.
+                        </p>
+                    </div>
+
+                    <div class="example-box">
+                        <h4>49. Learning Progress / Result Page</h4>
+                        <p>
+                            Result page me score, charts aur feedback hota hai.
+                            Grid se summary cards upar align hote hain.
+                            Detailed analysis neeche grid rows me aata hai.
+                            Mobile pe cards stack ho jate hain.
+                            Visual hierarchy clear rehti hai.
+                            Ed-tech platforms me ye layout use hota hai.
+                            Student ko data easily samajh aata hai.
+                        </p>
+                    </div>
+
+                    <div class="example-box">
+                        <h4>50. Full Application Shell Layout</h4>
+                        <p>
+                            App shell me header, sidebar, content aur footer hote hain.
+                            Grid se ye sab ek hi layout me manage hota hai.
+                            Sidebar fixed, content scrollable rehta hai.
+                            Footer tabhi dikhta hai jab content khatam hota hai.
+                            Mobile pe sidebar collapse ho jata hai.
+                            Ye modern web apps ka base layout hai.
+                            CSS Grid bina JS sab handle kar deta hai.
+                        </p>
+                    </div>
+
+                </section>
+
+                <!-- 21–50 concise but valid -->
+
+
+            </section>
+
+        </main>
+    </div>
+
+    <div id="footer"></div>
+
+    <script>
+        function load(id, file, callback) {
+            fetch(file)
+                .then(r => r.text())
+                .then(d => {
+                    document.getElementById(id).innerHTML = d;
+                    if (callback) callback();
+                });
+        }
+
+        function setActiveLink() {
+            const current = location.pathname.split("/").pop();
+            document.querySelectorAll(".sidebar a").forEach(a => {
+                if (a.getAttribute("href") === current) {
+                    a.classList.add("active");
+                }
+            });
+        }
+
+        load("header", "partials/header.html");
+        load("sidebar", "partials/sidebar.html", setActiveLink);
+        load("footer", "partials/footer.html");
+    </script>
+
+</body>
+
+</html>
